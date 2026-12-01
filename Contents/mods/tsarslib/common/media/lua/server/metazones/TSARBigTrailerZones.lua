@@ -1,5 +1,4 @@
-if globalTsarZones then
-    globalTsarZones["bigtrailer"] = {
+return {
       -- bigtrailerparkinglot: ширина зоны 4 кв. Оставлять 5 кв. в направлении задней части прицепа. И 1 кв. в направлении передней части. 
         -- T 1
         { name = "bigtrailerparkinglot", type = "ParkingStall", x = 11853, y = 9801, z = 0, width = 23, height = 4, properties = { Direction = "N", FaceDirection = true } }, -- width=x, height=y
@@ -96,4 +95,3 @@ if globalTsarZones then
       -- { name = "truckparkinglot", type = "ParkingStall", x = 3950, y = 5800, z = 0, width = 10, height = 5 },
      
     }
-end

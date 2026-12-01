@@ -25,10 +25,19 @@ ATA2TuningSpecialSpawnCount["Base.Screws"] = 5
 
 local writeFile = nil
 if getDebug() then
-    writeFile = getFileWriter("console_ata2tuning.txt", true, false)
-    Events.OnGameStart.Add(function()
-        writeFile:close()
-    end)
+    if getModStorage then
+        writeFile = getModStorage():writer("console_ata2tuning.txt")
+    else
+        writeFile = getFileWriter("console_ata2tuning.txt", true, false)
+    end
+    if writeFile then
+        Events.OnGameStart.Add(function()
+            if writeFile then
+                writeFile:close()
+                writeFile = nil
+            end
+        end)
+    end
 end
 
 local function logprint(str)

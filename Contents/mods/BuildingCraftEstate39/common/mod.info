@@ -1,9 +1,9 @@
 author=ShiSan 十叁
-name=BuildingCraft - Estate 39
+name=BuildingCraft - Estate39
 id=BuildingCraftEstate39
 versionMin=42.00
-require=\BuildingCraft,\Estate 39
-description=Unlocks Estate 39's special building materials in your menu.
+require=\BuildingCraft,\Estate39
+description=Unlocks Estate39's special building materials in your menu.
 icon=icon.png
 poster=poster.png
 pack=robinFix
