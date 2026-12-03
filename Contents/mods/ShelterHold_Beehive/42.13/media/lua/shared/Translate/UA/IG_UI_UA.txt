@@ -1,0 +1,8 @@
+IGUI_EN = {
+   IGUI_Hold_Beehive_NoBees = "Немає матки",
+   IGUI_Hold_Beehive_NoQueenBeesFound = "Бджолину матку не знайдено",
+   IGUI_Hold_Beehive_NoHiveFramesFound = "Рамку вулика не знайдено",
+   IGUI_Hold_Beehive_NoFullFrameFound = "Відповідну рамку не знайдено",
+   IGUI_Hold_Beehive_DisassembleComb = "Розібрати дикі стільники",
+   IGUI_Hold_Beehive_AddBait = "Додати принаду у вулик-приманку",
+}

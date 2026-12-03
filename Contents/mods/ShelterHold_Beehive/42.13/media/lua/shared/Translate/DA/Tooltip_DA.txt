@@ -1,0 +1,44 @@
+Tooltip_DA = {
+	/* UI */
+	Tooltip_Beehive_NeedBee = "Dronning mangler",
+	Tooltip_Beehive_NeedBeeInfo = "Bikuben skal have en bidronning for at fungere.",
+	Tooltip_Beehive_BadWeather = "Dårligt vejr",
+	Tooltip_Beehive_TooCold = "For koldt",
+	Tooltip_Beehive_TooHot = "For varmt",
+	Tooltip_Beehive_StopWorkingInfo = "Bierne holder op med at arbejde.",
+	Tooltip_Beehive_WorkingFine = "Alt i orden",
+	Tooltip_Beehive_WorkingFineInfo = "Alt ser ud til at være klar.",
+	Tooltip_Beehive_isNight = "Nat",
+	Tooltip_Beehive_isNightInfo = "Det er tid for bierne at sove.",
+	Tooltip_Beehive_Indoor = "Indre",
+	Tooltip_Beehive_IndoorInfo = "Effektiviteten halveres.",
+	Tooltip_Beehive_Zombee = "De smitter dig ikke.<br>De sover ikke og ignorerer temperatur og dårligt vejr.<br>Til gengæld producerer de mindre.",
+	Tooltip_Beehive_Bumblebee = "En meget arbejdsom bi.<br>Den store krop giver høj temperaturtolerance,<br>men bruger også mere energi.",
+	Tooltip_Beehive_Honeybee = "Den mest almindelige bi.<br>Den skal sove om natten<br>og påvirkes af temperatur og vejr.",
+	Tooltip_Beehive_BaitHive = "Brug honning, bivoks eller sukker som lokkemad<br>for at tiltrække en vild koloni og få en vild bikage.<br>Virker om dagen som almindelige fælder, mens du er væk fra området.",
+	Tooltip_Beehive_HiveFrame = "En del af bikuben.<br>Jo flere rammer, desto hurtigere produceres honning.",
+	Tooltip_Beehive_WildHoneyComb = "Lad os se, hvad der er indeni.",
+
+	Tooltip_Beehive_AffectedByTime = "Bier sover om natten.",
+	Tooltip_Beehive_NotAffectedByTime = "Bier holder sig vågne om natten.",
+	Tooltip_Beehive_AffectedByWeather = "Bier stopper med at arbejde i dårligt vejr.",
+	Tooltip_Beehive_NotAffectedByWeather = "Bier fortsætter med at arbejde selv i dårligt vejr.",
+	Tooltip_Beehive_AffectedByTemperature = "Bier stopper med at arbejde, når det er for varmt eller koldt.",
+	Tooltip_Beehive_NotAffectedByTemperature = "Bier fortsætter med at arbejde trods ubehagelige temperaturer.",
+	Tooltip_Beehive_NearbyPlants = "Afgrøder i nærheden: %1",
+	Tooltip_Beehive_PlantBoostInfo = "Giver afgrøder i et område på %1 x %1 en lille vækstbonus.",
+
+	Tooltip_HoneyExtractor_WouldDamaged = "Rammer kan blive beskadiget under udvinding.",
+	Tooltip_HoneyExtractor_ExtractDetail = "Pr. fuld ramme: 1.5 L rå honning.",
+	Tooltip_Beehive_DisassembleComb = "Kan tilfældigt give bier, bivoks eller honning.",
+	Tooltip_Beehive_BuildBeehive = "Bygning egnet til bier og produktion af biprodukter.",
+	Tooltip_Beehive_HoneyExtractor = "Kan udvinde honning fra bikuberammer.",
+
+	/* Tutorial */
+
+	/* Recipe */
+	Tooltip_HoldRecipe_MakeBeehiveBasicFrame = "Lav en grundramme til bikuben,<br>så bierne kan samle honning.",
+	Tooltip_HoldRecipe_CollectBeeswax = "Advarsel:<br>Al honningfremgang går tabt.",
+	Tooltip_HoldRecipe_UseWaxMaintenanceWeapon = "Chance for at gendanne én reparationsbrug på visse våben.",
+	Tooltip_HoldRecipe_HoneyBandage = "Holder sig ren længere end andre bandager.",
+}

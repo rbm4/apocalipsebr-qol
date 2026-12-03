@@ -1,0 +1,26 @@
+Recipes_PTBR = {
+    /* Entity */
+    Hold_HoneyExtractor = "Extrator de mel",
+    Hold_Hive = "Colmeia",
+
+    /* Beehive */
+    Recipe_MakeBeehiveBasicFrame = "Fazer quadro básico de colmeia",
+    Recipe_CollectBeeswax = "Recolher cera de abelha",
+    Recipe_MakeBaitHive = "Fazer colmeia-isca",
+
+    /* Honey Food */
+    Recipe_PrepareHoneyCake = "Fazer bolo de mel",
+    Recipe_SliceHoneyCake = "Cortar bolo de mel",
+    Recipe_PrepareHoneyMuffins = "Fazer muffins de mel",
+    Recipe_Get6HoneyMuffins = "Obter 6 muffins de mel",
+    Recipe_MakeHoneyLollipop = "Fazer pirulito com mel",
+    Recipe_MakeHoneyIcecreamCone = "Fazer casquinha de sorvete com mel",
+    Recipe_AddHoneyToMeat = "Adicionar mel à carne",
+    Recipe_MakeBottleOfHoney = "Preparar mel",
+    Recipe_MakeBrownSugar = "Fazer açúcar mascavo",
+
+    /* Beeswax */
+    Recipe_MakeCandle = "Fazer vela",
+    Recipe_MaintenanceWeapon = "Fazer manutenção da arma",
+    Recipe_MakeHoneyBandage = "Fazer bandagem com mel",
+}

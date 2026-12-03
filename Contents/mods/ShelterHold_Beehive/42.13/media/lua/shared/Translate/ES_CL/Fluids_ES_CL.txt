@@ -1,0 +1,4 @@
+Fluids_ES_CL = {
+    Fluid_Container_HoneyExtractor = "Extractor de miel",
+    Fluid_Name_RawHoney = "Miel cruda",
+}

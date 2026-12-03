@@ -1,0 +1,10 @@
+{
+    "IGUI_Hold_Beehive_NoBees": "Nessuna regina",
+    "IGUI_Hold_Beehive_NoQueenBeesFound": "Nessuna ape regina trovata",
+    "IGUI_Hold_Beehive_NoHiveFramesFound": "Nessun telaio trovato",
+    "IGUI_Hold_Beehive_NoFullFrameFound": "Nessun telaio compatibile trovato",
+    "IGUI_Hold_Beehive_DisassembleComb": "Smonta favo selvatico",
+    "IGUI_Hold_Beehive_AddBait": "Aggiungi esca all’alveare-esca",
+    "IGUI_Hold_BeeswaxMaintenanceSuccess": "Trattamento con cera riuscito: una riparazione precedente rimossa.",
+    "IGUI_Hold_BeeswaxMaintenanceFailure": "Trattamento con cera fallito: nessuna riparazione rimossa."
+}

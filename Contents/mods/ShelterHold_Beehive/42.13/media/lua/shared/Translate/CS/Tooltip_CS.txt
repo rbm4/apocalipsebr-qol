@@ -1,0 +1,44 @@
+Tooltip_CS = {
+	/* UI */
+	Tooltip_Beehive_NeedBee = "Chybí královna",
+	Tooltip_Beehive_NeedBeeInfo = "Aby úl fungoval, musí v nìm být vèelí královna.",
+	Tooltip_Beehive_BadWeather = "Špatné poèasí",
+	Tooltip_Beehive_TooCold = "Pøíliš chladno",
+	Tooltip_Beehive_TooHot = "Pøíliš horko",
+	Tooltip_Beehive_StopWorkingInfo = "Vèely pøestanou pracovat.",
+	Tooltip_Beehive_WorkingFine = "Vše v poøádku",
+	Tooltip_Beehive_WorkingFineInfo = "Vše vypadá pøipravené k provozu.",
+	Tooltip_Beehive_isNight = "Noc",
+	Tooltip_Beehive_isNightInfo = "Je èas, aby vèely spaly.",
+	Tooltip_Beehive_Indoor = "Interiér",
+	Tooltip_Beehive_IndoorInfo = "Úèinnost se sníží na polovinu.",
+	Tooltip_Beehive_Zombee = "Nenakazí vás.<br>Nespí a ignorují teplotu i špatné poèasí.<br>Jejich produkce je ale nižší.",
+	Tooltip_Beehive_Bumblebee = "Velmi pracovitá vèela.<br>Díky vìtšímu tìlu snáší širší teplotní rozsah,<br>ale spotøebuje více energie.",
+	Tooltip_Beehive_Honeybee = "Nejbìžnìjší druh vèely.<br>V noci musí spát<br>a ovlivòuje ji teplota i poèasí.",
+	Tooltip_Beehive_BaitHive = "Použijte med, vèelí vosk nebo cukr jako návnadu<br>k pøilákání divokého roje a získání divokého plástu.<br>Funguje ve dne jako bìžné pasti, když jste mimo oblast.",
+	Tooltip_Beehive_HiveFrame = "Souèást úlu.<br>Èím více rámkù, tím rychleji úl produkuje med.",
+	Tooltip_Beehive_WildHoneyComb = "Podívejme se, co je uvnitø.",
+
+	Tooltip_Beehive_AffectedByTime = "Vèely v noci spí.",
+	Tooltip_Beehive_NotAffectedByTime = "Vèely zùstávají v noci vzhùru.",
+	Tooltip_Beehive_AffectedByWeather = "Vèely pøi špatném poèasí pøestanou pracovat.",
+	Tooltip_Beehive_NotAffectedByWeather = "Vèely pracují i za špatného poèasí.",
+	Tooltip_Beehive_AffectedByTemperature = "Vèely pøestanou pracovat pøi pøíliš vysoké nebo nízké teplotì.",
+	Tooltip_Beehive_NotAffectedByTemperature = "Vèely pracují i pøi nepøíjemné teplotì.",
+	Tooltip_Beehive_NearbyPlants = "Plodiny poblíž: %1",
+	Tooltip_Beehive_PlantBoostInfo = "Dává plodinám v oblasti %1 x %1 malý bonus k rùstu.",
+
+	Tooltip_HoneyExtractor_WouldDamaged = "Rámky se mohou pøi vytáèení poškodit.",
+	Tooltip_HoneyExtractor_ExtractDetail = "Za plný rámek: 1.5 L syrového medu.",
+	Tooltip_Beehive_DisassembleComb = "Mùže náhodnì dát vèely, vèelí vosk nebo med.",
+	Tooltip_Beehive_BuildBeehive = "Stavba vhodná pro chov vèel a výrobu vèelích produktù.",
+	Tooltip_Beehive_HoneyExtractor = "Umožòuje vytáèet med z rámkù úlu.",
+
+	/* Tutorial */
+
+	/* Recipe */
+	Tooltip_HoldRecipe_MakeBeehiveBasicFrame = "Vyrobte základní rámek do úlu,<br>aby do nìj vèely mohly ukládat med.",
+	Tooltip_HoldRecipe_CollectBeeswax = "Varování:<br>Veškerý postup medu bude ztracen.",
+	Tooltip_HoldRecipe_UseWaxMaintenanceWeapon = "Šance obnovit jedno použití opravy u nìkterých zbraní.",
+	Tooltip_HoldRecipe_HoneyBandage = "Zùstává èistý déle než jiné obvazy.",
+}

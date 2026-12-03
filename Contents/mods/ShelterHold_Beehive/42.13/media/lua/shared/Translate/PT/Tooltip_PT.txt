@@ -1,0 +1,44 @@
+Tooltip_PT = {
+	/* UI */
+	Tooltip_Beehive_NeedBee = "Falta uma rainha",
+	Tooltip_Beehive_NeedBeeInfo = "A colmeia precisa de uma abelha-rainha para funcionar.",
+	Tooltip_Beehive_BadWeather = "Mau tempo",
+	Tooltip_Beehive_TooCold = "Demasiado frio",
+	Tooltip_Beehive_TooHot = "Demasiado quente",
+	Tooltip_Beehive_StopWorkingInfo = "As abelhas vão parar de trabalhar.",
+	Tooltip_Beehive_WorkingFine = "Tudo bem",
+	Tooltip_Beehive_WorkingFineInfo = "Parece estar tudo pronto para funcionar.",
+	Tooltip_Beehive_isNight = "Noite",
+	Tooltip_Beehive_isNightInfo = "É hora de as abelhas dormirem.",
+	Tooltip_Beehive_Indoor = "Interior",
+	Tooltip_Beehive_IndoorInfo = "A eficiência é reduzida para metade.",
+	Tooltip_Beehive_Zombee = "Não o vão infetar.<br>Não dormem e ignoram temperatura e mau tempo.<br>No entanto, produzem menos.",
+	Tooltip_Beehive_Bumblebee = "Uma abelha muito trabalhadora.<br>O corpo grande permite tolerar uma amplitude térmica maior,<br>mas também consome mais energia.",
+	Tooltip_Beehive_Honeybee = "O tipo de abelha mais comum.<br>Precisa de dormir à noite<br>e é afetada pela temperatura e pelo tempo.",
+	Tooltip_Beehive_BaitHive = "Use mel, cera de abelha ou açúcar como isco<br>para atrair uma colónia selvagem e obter um favo selvagem.<br>Funciona de dia, como as armadilhas normais, enquanto está longe da área.",
+	Tooltip_Beehive_HiveFrame = "Componente da colmeia.<br>Quanto mais quadros, mais depressa produz mel.",
+	Tooltip_Beehive_WildHoneyComb = "Vamos ver o que está lá dentro.",
+
+	Tooltip_Beehive_AffectedByTime = "As abelhas dormem à noite.",
+	Tooltip_Beehive_NotAffectedByTime = "As abelhas ficam acordadas à noite.",
+	Tooltip_Beehive_AffectedByWeather = "As abelhas param de trabalhar com mau tempo.",
+	Tooltip_Beehive_NotAffectedByWeather = "As abelhas continuam a trabalhar mesmo com mau tempo.",
+	Tooltip_Beehive_AffectedByTemperature = "As abelhas param de trabalhar quando está demasiado quente ou frio.",
+	Tooltip_Beehive_NotAffectedByTemperature = "As abelhas continuam a trabalhar apesar de temperaturas desconfortáveis.",
+	Tooltip_Beehive_NearbyPlants = "Plantações próximas: %1",
+	Tooltip_Beehive_PlantBoostInfo = "Dá um pequeno bónus de crescimento às plantações numa área de %1 x %1.",
+
+	Tooltip_HoneyExtractor_WouldDamaged = "Os quadros podem ser danificados durante a extração.",
+	Tooltip_HoneyExtractor_ExtractDetail = "Por quadro cheio: 1.5 L de mel cru.",
+	Tooltip_Beehive_DisassembleComb = "Pode dar aleatoriamente abelhas, cera de abelha ou mel.",
+	Tooltip_Beehive_BuildBeehive = "Construção adequada para criar abelhas e produzir produtos apícolas.",
+	Tooltip_Beehive_HoneyExtractor = "Permite extrair mel dos quadros da colmeia.",
+
+	/* Tutorial */
+
+	/* Recipe */
+	Tooltip_HoldRecipe_MakeBeehiveBasicFrame = "Faça um quadro básico para a colmeia<br>para as abelhas recolherem mel.",
+	Tooltip_HoldRecipe_CollectBeeswax = "Aviso:<br>Todo o progresso de mel será perdido.",
+	Tooltip_HoldRecipe_UseWaxMaintenanceWeapon = "Probabilidade de restaurar uma utilização de reparação em determinadas armas.",
+	Tooltip_HoldRecipe_HoneyBandage = "Mantém-se limpa durante mais tempo do que outras ligaduras.",
+}

@@ -1,0 +1,4 @@
+Fluids_CS = {
+    Fluid_Container_HoneyExtractor = "Medomet",
+    Fluid_Name_RawHoney = "Syrový med",
+}

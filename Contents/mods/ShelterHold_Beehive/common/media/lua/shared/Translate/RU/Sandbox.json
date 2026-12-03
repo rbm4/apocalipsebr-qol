@@ -1,0 +1,23 @@
+{
+    "Sandbox_ShelterHoldBeehive": "ShelterHold: Beehive",
+    "Sandbox_ShelterHoldBeehive_EnableZombees": "Включить зомбипчёл",
+    "Sandbox_ShelterHoldBeehive_EnableZombees_tooltip": "Позволяет зомбипчёлам появляться при собирательстве и разборе диких сот. Если отключено, существующие зомбипчёлы сохраняются для совместимости сохранения, но после извлечения их нельзя снова поместить в улей.",
+    "Sandbox_ShelterHoldBeehive_EnableBeeStingPain": "Включить боль от укусов пчёл",
+    "Sandbox_ShelterHoldBeehive_EnableBeeStingPain_tooltip": "Если включено, укусы пчёл кроме лёгкой царапины вызывают временную боль в повреждённой части тела. Отключение не меняет шанс укуса, царапины, звук, защиту одежды и другие правила укусов. По умолчанию: включено.",
+    "Sandbox_ShelterHoldBeehive_HideInvalidBaitHiveBaits": "Скрывать неподходящие приманки для улья-приманки",
+    "Sandbox_ShelterHoldBeehive_HideInvalidBaitHiveBaits_tooltip": "Если включено, Улей-приманка > Добавить наживку показывает только приманки, способные привлечь дикие соты: мёд, пчелиный воск, сахар, коричневый сахар, кубики сахара и пакетик сахара. По умолчанию отключено для сохранения стандартного поведения меню ловушек.",
+    "Sandbox_ShelterHoldBeehive_HoneybeeMinTemperature": "Минимальная рабочая температура медоносной пчелы (°C)",
+    "Sandbox_ShelterHoldBeehive_HoneybeeMinTemperature_tooltip": "Минимальная местная температура воздуха на клетке улья, при которой матки медоносной пчелы производят мёд. По умолчанию: 12 °C.",
+    "Sandbox_ShelterHoldBeehive_HoneybeeMaxTemperature": "Максимальная рабочая температура медоносной пчелы (°C)",
+    "Sandbox_ShelterHoldBeehive_HoneybeeMaxTemperature_tooltip": "Максимальная местная температура воздуха на клетке улья, при которой матки медоносной пчелы производят мёд. По умолчанию: 32 °C.",
+    "Sandbox_ShelterHoldBeehive_BumblebeeMinTemperature": "Минимальная рабочая температура шмеля (°C)",
+    "Sandbox_ShelterHoldBeehive_BumblebeeMinTemperature_tooltip": "Минимальная местная температура воздуха на клетке улья для маток шмеля. Шмели переносят более широкий диапазон, чем медоносные пчёлы. По умолчанию: 5 °C.",
+    "Sandbox_ShelterHoldBeehive_BumblebeeMaxTemperature": "Максимальная рабочая температура шмеля (°C)",
+    "Sandbox_ShelterHoldBeehive_BumblebeeMaxTemperature_tooltip": "Максимальная местная температура воздуха на клетке улья для маток шмеля. Шмели переносят более широкий диапазон, чем медоносные пчёлы. По умолчанию: 35 °C.",
+    "Sandbox_ShelterHoldBeehive_HoneyProductionSpeedMultiplier": "Множитель скорости производства мёда",
+    "Sandbox_ShelterHoldBeehive_HoneyProductionSpeedMultiplier_tooltip": "Умножает скорость производства мёда в рамках после модификаторов матки, рамок, сезона и помещения/улицы. По умолчанию: 1.0x.",
+    "Sandbox_ShelterHoldBeehive_PlantGrowthBoostRadius": "Радиус бонуса роста растений",
+    "Sandbox_ShelterHoldBeehive_PlantGrowthBoostRadius_tooltip": "Радиус в клетках вокруг улья, на который действует ежедневный бонус роста растений. По умолчанию: 2 клетки, область 5x5.",
+    "Sandbox_ShelterHoldBeehive_BeeForagingAbundanceMultiplier": "Множитель встречаемости пчёл при собирательстве",
+    "Sandbox_ShelterHoldBeehive_BeeForagingAbundanceMultiplier_tooltip": "Умножает веса встречаемости по биомам для маток медоносной пчелы, шмеля, зомбипчелы и диких сот при собирательстве. Не меняет шанс ловли улья-приманки. По умолчанию: 1.0x."
+}

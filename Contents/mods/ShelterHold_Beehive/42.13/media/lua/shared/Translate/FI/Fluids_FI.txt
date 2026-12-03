@@ -1,0 +1,4 @@
+Fluids_FI = {
+    Fluid_Container_HoneyExtractor = "Hunajalinko",
+    Fluid_Name_RawHoney = "Raakahunaja",
+}

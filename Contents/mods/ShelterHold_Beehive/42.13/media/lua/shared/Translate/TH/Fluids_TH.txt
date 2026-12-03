@@ -1,0 +1,4 @@
+Fluids_TH = {
+    Fluid_Container_HoneyExtractor = "เครื่องสกัดน้ำผึ้ง",
+    Fluid_Name_RawHoney = "น้ำผึ้งดิบ",
+}

@@ -1,0 +1,23 @@
+{
+    "Sandbox_ShelterHoldBeehive": "ShelterHold: Beehive",
+    "Sandbox_ShelterHoldBeehive_EnableZombees": "Ativar abelhas zombie",
+    "Sandbox_ShelterHoldBeehive_EnableZombees_tooltip": "Permite que abelhas zombie apareçam durante o forrageio e ao desmontar favos selvagens. Quando desativado, as existentes são mantidas por compatibilidade com o jogo guardado, mas não podem voltar a ser inseridas numa colmeia depois de removidas.",
+    "Sandbox_ShelterHoldBeehive_EnableBeeStingPain": "Ativar dor de picada de abelha",
+    "Sandbox_ShelterHoldBeehive_EnableBeeStingPain_tooltip": "Quando ativado, as picadas de abelha causam dor temporária na parte do corpo ferida, além do arranhão ligeiro. Desativar esta opção não altera a probabilidade de picada, os arranhões, o som, a proteção da roupa nem outras regras das picadas. Predefinição: ativado.",
+    "Sandbox_ShelterHoldBeehive_HideInvalidBaitHiveBaits": "Ocultar iscos inválidos das colmeias-isca",
+    "Sandbox_ShelterHoldBeehive_HideInvalidBaitHiveBaits_tooltip": "Quando ativado, Colmeia-isca > Iscar mostra apenas iscos capazes de atrair um favo selvagem: mel, cera de abelha, açúcar, açúcar mascavado, cubos de açúcar e pacotes de açúcar. Desativado por defeito para manter o comportamento padrão do menu de armadilhas.",
+    "Sandbox_ShelterHoldBeehive_HoneybeeMinTemperature": "Temperatura mínima de trabalho da abelha melífera (°C)",
+    "Sandbox_ShelterHoldBeehive_HoneybeeMinTemperature_tooltip": "Temperatura local mínima do ar na quadrícula da colmeia para as rainhas de abelha melífera produzirem mel. Padrão: 12 °C.",
+    "Sandbox_ShelterHoldBeehive_HoneybeeMaxTemperature": "Temperatura máxima de trabalho da abelha melífera (°C)",
+    "Sandbox_ShelterHoldBeehive_HoneybeeMaxTemperature_tooltip": "Temperatura local máxima do ar na quadrícula da colmeia para as rainhas de abelha melífera produzirem mel. Padrão: 32 °C.",
+    "Sandbox_ShelterHoldBeehive_BumblebeeMinTemperature": "Temperatura mínima de trabalho do abelhão (°C)",
+    "Sandbox_ShelterHoldBeehive_BumblebeeMinTemperature_tooltip": "Temperatura local mínima do ar na quadrícula da colmeia para as rainhas de abelhão produzirem mel. Os abelhões toleram uma amplitude maior que as abelhas melíferas. Padrão: 5 °C.",
+    "Sandbox_ShelterHoldBeehive_BumblebeeMaxTemperature": "Temperatura máxima de trabalho do abelhão (°C)",
+    "Sandbox_ShelterHoldBeehive_BumblebeeMaxTemperature_tooltip": "Temperatura local máxima do ar na quadrícula da colmeia para as rainhas de abelhão produzirem mel. Os abelhões toleram uma amplitude maior que as abelhas melíferas. Padrão: 35 °C.",
+    "Sandbox_ShelterHoldBeehive_HoneyProductionSpeedMultiplier": "Multiplicador de velocidade de produção de mel",
+    "Sandbox_ShelterHoldBeehive_HoneyProductionSpeedMultiplier_tooltip": "Multiplica a velocidade de produção de mel dos quadros após os modificadores de rainha, quadros, estação e interior/exterior. Padrão: 1.0x.",
+    "Sandbox_ShelterHoldBeehive_PlantGrowthBoostRadius": "Raio do bónus de crescimento das plantas",
+    "Sandbox_ShelterHoldBeehive_PlantGrowthBoostRadius_tooltip": "Raio em quadrículas à volta da colmeia afetado pelo bónus diário de crescimento das plantas. Padrão: 2 quadrículas, área 5x5 centrada na colmeia.",
+    "Sandbox_ShelterHoldBeehive_BeeForagingAbundanceMultiplier": "Multiplicador de abundância de abelhas no forrageio",
+    "Sandbox_ShelterHoldBeehive_BeeForagingAbundanceMultiplier_tooltip": "Multiplica os pesos de abundância por bioma de rainhas de abelha melífera, abelhão, abelha zombie e favos selvagens encontrados durante o forrageio. Não altera a probabilidade de captura da colmeia-isca. Padrão: 1.0x."
+}

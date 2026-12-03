@@ -1,0 +1,44 @@
+Tooltip_TH = {
+	/* UI */
+	Tooltip_Beehive_NeedBee = "ขาดนางพญาผึ้ง",
+	Tooltip_Beehive_NeedBeeInfo = "รังต้องมีนางพญาผึ้งอยู่ภายในจึงจะทำงานได้",
+	Tooltip_Beehive_BadWeather = "สภาพอากาศเลวร้าย",
+	Tooltip_Beehive_TooCold = "หนาวเกินไป",
+	Tooltip_Beehive_TooHot = "ร้อนเกินไป",
+	Tooltip_Beehive_StopWorkingInfo = "ผึ้งจะหยุดทำงาน",
+	Tooltip_Beehive_WorkingFine = "ทุกอย่างปกติ",
+	Tooltip_Beehive_WorkingFineInfo = "ทุกอย่างพร้อมทำงาน",
+	Tooltip_Beehive_isNight = "กลางคืน",
+	Tooltip_Beehive_isNightInfo = "ถึงเวลาที่ผึ้งต้องนอน",
+	Tooltip_Beehive_Indoor = "ภายใน",
+	Tooltip_Beehive_IndoorInfo = "ประสิทธิภาพจะลดลงครึ่งหนึ่ง",
+	Tooltip_Beehive_Zombee = "พวกมันจะไม่แพร่เชื้อให้คุณ<br>ไม่หลับและไม่สนอุณหภูมิหรือสภาพอากาศเลวร้าย<br>แต่ผลิตได้น้อยกว่า",
+	Tooltip_Beehive_Bumblebee = "ผึ้งที่ขยันมาก<br>ลำตัวใหญ่ทำให้ทนช่วงอุณหภูมิได้กว้างกว่า<br>แต่ก็ใช้พลังงานมากขึ้น",
+	Tooltip_Beehive_Honeybee = "ผึ้งชนิดที่พบได้ทั่วไปที่สุด<br>ต้องนอนตอนกลางคืน<br>และได้รับผลจากอุณหภูมิและสภาพอากาศ",
+	Tooltip_Beehive_BaitHive = "ใช้น้ำผึ้ง ขี้ผึ้ง หรือน้ำตาลเป็นเหยื่อ<br>เพื่อดึงดูดฝูงผึ้งป่าและรับรวงผึ้งป่า<br>ทำงานตอนกลางวันเหมือนกับดักทั่วไป ขณะที่คุณอยู่ห่างจากพื้นที่",
+	Tooltip_Beehive_HiveFrame = "ส่วนประกอบของรังผึ้ง<br>ยิ่งมีกรอบมาก ยิ่งผลิตน้ำผึ้งได้เร็ว",
+	Tooltip_Beehive_WildHoneyComb = "มาดูกันว่าข้างในมีอะไร",
+
+	Tooltip_Beehive_AffectedByTime = "ผึ้งจะนอนตอนกลางคืน",
+	Tooltip_Beehive_NotAffectedByTime = "ผึ้งจะตื่นอยู่ตอนกลางคืน",
+	Tooltip_Beehive_AffectedByWeather = "ผึ้งจะหยุดทำงานเมื่อสภาพอากาศเลวร้าย",
+	Tooltip_Beehive_NotAffectedByWeather = "ผึ้งยังทำงานต่อแม้สภาพอากาศเลวร้าย",
+	Tooltip_Beehive_AffectedByTemperature = "ผึ้งจะหยุดทำงานเมื่อร้อนหรือหนาวเกินไป",
+	Tooltip_Beehive_NotAffectedByTemperature = "ผึ้งยังทำงานต่อแม้อุณหภูมิไม่สบาย",
+	Tooltip_Beehive_NearbyPlants = "พืชผลใกล้เคียง: %1",
+	Tooltip_Beehive_PlantBoostInfo = "ให้โบนัสการเติบโตเล็กน้อยแก่พืชผลในพื้นที่ %1 x %1",
+
+	Tooltip_HoneyExtractor_WouldDamaged = "กรอบอาจเสียหายระหว่างการสกัด",
+	Tooltip_HoneyExtractor_ExtractDetail = "ต่อกรอบเต็ม: น้ำผึ้งดิบ 1.5 L",
+	Tooltip_Beehive_DisassembleComb = "อาจสุ่มได้รับผึ้ง ขี้ผึ้ง หรือน้ำผึ้ง",
+	Tooltip_Beehive_BuildBeehive = "สิ่งก่อสร้างสำหรับเลี้ยงผึ้งและผลิตผลิตภัณฑ์จากผึ้ง",
+	Tooltip_Beehive_HoneyExtractor = "สามารถสกัดน้ำผึ้งจากกรอบรังผึ้งได้",
+
+	/* Tutorial */
+
+	/* Recipe */
+	Tooltip_HoldRecipe_MakeBeehiveBasicFrame = "สร้างกรอบพื้นฐานสำหรับรัง<br>เพื่อให้ผึ้งเก็บน้ำผึ้ง",
+	Tooltip_HoldRecipe_CollectBeeswax = "คำเตือน:<br>ความคืบหน้าของน้ำผึ้งทั้งหมดจะหายไป",
+	Tooltip_HoldRecipe_UseWaxMaintenanceWeapon = "มีโอกาสคืนจำนวนครั้งการซ่อม 1 ครั้งให้กับอาวุธบางชนิด",
+	Tooltip_HoldRecipe_HoneyBandage = "คงความสะอาดได้นานกว่าผ้าพันแผลอื่น",
+}

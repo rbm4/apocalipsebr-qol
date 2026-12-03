@@ -1,0 +1,26 @@
+Recipes_CA = {
+    /* Entity */
+    Hold_HoneyExtractor = "Extractor de mel",
+    Hold_Hive = "Rusc",
+
+    /* Beehive */
+    Recipe_MakeBeehiveBasicFrame = "Fabricar quadre de rusc bàsic",
+    Recipe_CollectBeeswax = "Recollir cera d'abella",
+    Recipe_MakeBaitHive = "Fabricar rusc esquer",
+
+    /* Honey Food */
+    Recipe_PrepareHoneyCake = "Preparar pastís de mel",
+    Recipe_SliceHoneyCake = "Tallar pastís de mel",
+    Recipe_PrepareHoneyMuffins = "Preparar magdalenes de mel",
+    Recipe_Get6HoneyMuffins = "Obtenir 6 magdalenes de mel",
+    Recipe_MakeHoneyLollipop = "Preparar piruleta de mel",
+    Recipe_MakeHoneyIcecreamCone = "Preparar con de gelat amb mel",
+    Recipe_AddHoneyToMeat = "Afegir mel a la carn",
+    Recipe_MakeBottleOfHoney = "Preparar mel",
+    Recipe_MakeBrownSugar = "Preparar sucre moreno",
+
+    /* Beeswax */
+    Recipe_MakeCandle = "Fabricar ciri",
+    Recipe_MaintenanceWeapon = "Mantenir arma",
+    Recipe_MakeHoneyBandage = "Preparar embenat amb mel",
+}

@@ -1,0 +1,10 @@
+{
+    "IGUI_Hold_Beehive_NoBees": "Tidak Ada Ratu",
+    "IGUI_Hold_Beehive_NoQueenBeesFound": "Ratu Lebah Tidak Ditemukan",
+    "IGUI_Hold_Beehive_NoHiveFramesFound": "Bingkai Sarang Tidak Ditemukan",
+    "IGUI_Hold_Beehive_NoFullFrameFound": "Bingkai yang Cocok Tidak Ditemukan",
+    "IGUI_Hold_Beehive_DisassembleComb": "Bongkar Sarang Madu Liar",
+    "IGUI_Hold_Beehive_AddBait": "Tambah Umpan ke Sarang Umpan",
+    "IGUI_Hold_BeeswaxMaintenanceSuccess": "Perawatan lilin berhasil: satu perbaikan sebelumnya dihapus.",
+    "IGUI_Hold_BeeswaxMaintenanceFailure": "Perawatan lilin gagal: jumlah perbaikan tidak berubah."
+}

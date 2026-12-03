@@ -1,0 +1,26 @@
+Recipes_NL = {
+    /* Entity */
+    Hold_HoneyExtractor = "Honingslinger",
+    Hold_Hive = "Bijenkorf",
+
+    /* Beehive */
+    Recipe_MakeBeehiveBasicFrame = "Basis bijenraam maken",
+    Recipe_CollectBeeswax = "Bijenwas verzamelen",
+    Recipe_MakeBaitHive = "Lokkorf maken",
+
+    /* Honey Food */
+    Recipe_PrepareHoneyCake = "Honingcake maken",
+    Recipe_SliceHoneyCake = "Honingcake snijden",
+    Recipe_PrepareHoneyMuffins = "Honingmuffins maken",
+    Recipe_Get6HoneyMuffins = "6 honingmuffins nemen",
+    Recipe_MakeHoneyLollipop = "Honinglolly maken",
+    Recipe_MakeHoneyIcecreamCone = "IJshoorntje met honing maken",
+    Recipe_AddHoneyToMeat = "Honing aan vlees toevoegen",
+    Recipe_MakeBottleOfHoney = "Honing bereiden",
+    Recipe_MakeBrownSugar = "Bruine suiker maken",
+
+    /* Beeswax */
+    Recipe_MakeCandle = "Kaars maken",
+    Recipe_MaintenanceWeapon = "Wapen onderhouden",
+    Recipe_MakeHoneyBandage = "Verband met honing maken",
+}

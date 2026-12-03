@@ -1,0 +1,8 @@
+IGUI_EN = {
+   IGUI_Hold_Beehive_NoBees = "여왕벌 없음",
+   IGUI_Hold_Beehive_NoQueenBeesFound = "여왕벌을 찾지 못함",
+   IGUI_Hold_Beehive_NoHiveFramesFound = "벌통 틀을 찾지 못함",
+   IGUI_Hold_Beehive_NoFullFrameFound = "사용 가능한 틀을 찾지 못함",
+   IGUI_Hold_Beehive_DisassembleComb = "야생 벌집 분해",
+   IGUI_Hold_Beehive_AddBait = "유인 벌통에 미끼 추가",
+}

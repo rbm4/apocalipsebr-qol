@@ -1,0 +1,26 @@
+Recipes_JP = {
+    /* Entity */
+    Hold_HoneyExtractor = "採蜜器",
+    Hold_Hive = "養蜂箱",
+
+    /* Beehive */
+    Recipe_MakeBeehiveBasicFrame = "基本巣枠を作る",
+    Recipe_CollectBeeswax = "蜜蝋を採取",
+    Recipe_MakeBaitHive = "誘引巣箱を作る",
+
+    /* Honey Food */
+    Recipe_PrepareHoneyCake = "はちみつケーキを作る",
+    Recipe_SliceHoneyCake = "はちみつケーキを切る",
+    Recipe_PrepareHoneyMuffins = "はちみつマフィンを作る",
+    Recipe_Get6HoneyMuffins = "はちみつマフィンを6個取り出す",
+    Recipe_MakeHoneyLollipop = "はちみつロリポップを作る",
+    Recipe_MakeHoneyIcecreamCone = "はちみつアイスクリームコーンを作る",
+    Recipe_AddHoneyToMeat = "肉にはちみつを加える",
+    Recipe_MakeBottleOfHoney = "はちみつを作る",
+    Recipe_MakeBrownSugar = "ブラウンシュガーを作る",
+
+    /* Beeswax */
+    Recipe_MakeCandle = "ろうそくを作る",
+    Recipe_MaintenanceWeapon = "武器を整備する",
+    Recipe_MakeHoneyBandage = "はちみつ包帯を作る",
+}

@@ -1,0 +1,23 @@
+{
+    "Sandbox_ShelterHoldBeehive": "ShelterHold: Beehive",
+    "Sandbox_ShelterHoldBeehive_EnableZombees": "Aktifkan Lebah Zombi",
+    "Sandbox_ShelterHoldBeehive_EnableZombees_tooltip": "Memungkinkan Lebah Zombi muncul saat meramu dan ketika membongkar sarang madu liar. Jika dinonaktifkan, Lebah Zombi yang sudah ada tetap disimpan untuk kompatibilitas penyimpanan, tetapi tidak dapat dimasukkan kembali ke sarang setelah dikeluarkan.",
+    "Sandbox_ShelterHoldBeehive_EnableBeeStingPain": "Aktifkan Rasa Sakit Sengatan Lebah",
+    "Sandbox_ShelterHoldBeehive_EnableBeeStingPain_tooltip": "Saat diaktifkan, sengatan lebah menyebabkan rasa sakit sementara pada bagian tubuh yang terluka selain goresan ringan. Menonaktifkannya tidak mengubah peluang sengatan, goresan, suara, perlindungan pakaian, atau aturan sengatan lainnya. Bawaan: aktif.",
+    "Sandbox_ShelterHoldBeehive_HideInvalidBaitHiveBaits": "Sembunyikan Umpan Tidak Valid untuk Sarang Umpan",
+    "Sandbox_ShelterHoldBeehive_HideInvalidBaitHiveBaits_tooltip": "Saat aktif, Sarang Umpan > Tambah Umpan hanya menampilkan umpan yang dapat menarik Sarang Madu Liar: madu, lilin lebah, gula, gula merah, gula batu, dan paket gula. Nonaktif secara bawaan untuk mempertahankan perilaku standar menu perangkap.",
+    "Sandbox_ShelterHoldBeehive_HoneybeeMinTemperature": "Suhu Kerja Minimum Lebah Madu (°C)",
+    "Sandbox_ShelterHoldBeehive_HoneybeeMinTemperature_tooltip": "Suhu udara lokal minimum pada kotak sarang agar Ratu Lebah Madu menghasilkan madu. Bawaan: 12 °C.",
+    "Sandbox_ShelterHoldBeehive_HoneybeeMaxTemperature": "Suhu Kerja Maksimum Lebah Madu (°C)",
+    "Sandbox_ShelterHoldBeehive_HoneybeeMaxTemperature_tooltip": "Suhu udara lokal maksimum pada kotak sarang agar Ratu Lebah Madu menghasilkan madu. Bawaan: 32 °C.",
+    "Sandbox_ShelterHoldBeehive_BumblebeeMinTemperature": "Suhu Kerja Minimum Lebah Bumble (°C)",
+    "Sandbox_ShelterHoldBeehive_BumblebeeMinTemperature_tooltip": "Suhu udara lokal minimum pada kotak sarang untuk Ratu Lebah Bumble. Lebah Bumble tahan pada rentang yang lebih luas. Bawaan: 5 °C.",
+    "Sandbox_ShelterHoldBeehive_BumblebeeMaxTemperature": "Suhu Kerja Maksimum Lebah Bumble (°C)",
+    "Sandbox_ShelterHoldBeehive_BumblebeeMaxTemperature_tooltip": "Suhu udara lokal maksimum pada kotak sarang untuk Ratu Lebah Bumble. Lebah Bumble tahan pada rentang yang lebih luas. Bawaan: 35 °C.",
+    "Sandbox_ShelterHoldBeehive_HoneyProductionSpeedMultiplier": "Pengali Kecepatan Produksi Madu",
+    "Sandbox_ShelterHoldBeehive_HoneyProductionSpeedMultiplier_tooltip": "Mengalikan kecepatan produksi madu bingkai setelah pengubah ratu, bingkai, musim, dan dalam/luar ruangan. Bawaan: 1.0x.",
+    "Sandbox_ShelterHoldBeehive_PlantGrowthBoostRadius": "Radius Bonus Pertumbuhan Tanaman",
+    "Sandbox_ShelterHoldBeehive_PlantGrowthBoostRadius_tooltip": "Radius kotak di sekitar sarang yang terkena bonus pertumbuhan tanaman harian. Bawaan: 2 kotak, area 5x5.",
+    "Sandbox_ShelterHoldBeehive_BeeForagingAbundanceMultiplier": "Pengali Kelimpahan Lebah Saat Meramu",
+    "Sandbox_ShelterHoldBeehive_BeeForagingAbundanceMultiplier_tooltip": "Mengalikan bobot kelimpahan bioma untuk Ratu Lebah Madu, Lebah Bumble, Lebah Zombi, dan Sarang Madu Liar yang ditemukan saat meramu. Tidak mengubah peluang tangkapan Sarang Umpan. Bawaan: 1.0x."
+}

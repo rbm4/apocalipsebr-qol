@@ -1,0 +1,10 @@
+{
+    "IGUI_Hold_Beehive_NoBees": "Немає матки",
+    "IGUI_Hold_Beehive_NoQueenBeesFound": "Бджолину матку не знайдено",
+    "IGUI_Hold_Beehive_NoHiveFramesFound": "Рамку вулика не знайдено",
+    "IGUI_Hold_Beehive_NoFullFrameFound": "Відповідну рамку не знайдено",
+    "IGUI_Hold_Beehive_DisassembleComb": "Розібрати дикі стільники",
+    "IGUI_Hold_Beehive_AddBait": "Додати принаду у вулик-приманку",
+    "IGUI_Hold_BeeswaxMaintenanceSuccess": "Обробка воском успішна: на один попередній ремонт менше.",
+    "IGUI_Hold_BeeswaxMaintenanceFailure": "Обробка воском невдала: кількість ремонтів не змінилася."
+}

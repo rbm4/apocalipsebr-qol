@@ -1,0 +1,44 @@
+Tooltip_ES_CL = {
+	/* UI */
+	Tooltip_Beehive_NeedBee = "Falta una reina",
+	Tooltip_Beehive_NeedBeeInfo = "La colmena necesita una abeja reina para funcionar.",
+	Tooltip_Beehive_BadWeather = "Mal tiempo",
+	Tooltip_Beehive_TooCold = "Demasiado frío",
+	Tooltip_Beehive_TooHot = "Demasiado calor",
+	Tooltip_Beehive_StopWorkingInfo = "Las abejas dejarán de trabajar.",
+	Tooltip_Beehive_WorkingFine = "Todo correcto",
+	Tooltip_Beehive_WorkingFineInfo = "Todo parece estar en condiciones para funcionar.",
+	Tooltip_Beehive_isNight = "Noche",
+	Tooltip_Beehive_isNightInfo = "Es hora de que las abejas duerman.",
+	Tooltip_Beehive_Indoor = "Interior",
+	Tooltip_Beehive_IndoorInfo = "La eficiencia se reduce a la mitad.",
+	Tooltip_Beehive_Zombee = "No te infectarán.<br>No duermen y no les afectan la temperatura ni el mal tiempo.<br>Sin embargo, su producción es menor.",
+	Tooltip_Beehive_Bumblebee = "Una abeja muy trabajadora.<br>Gracias a su gran cuerpo tolera un rango de temperaturas más amplio,<br>pero también consume más energía.",
+	Tooltip_Beehive_Honeybee = "El tipo de abeja más común.<br>Necesita dormir por la noche<br>y le afectan la temperatura y el tiempo.",
+	Tooltip_Beehive_BaitHive = "Usa miel, cera de abeja o azúcar como cebo<br>para atraer una colonia silvestre y obtener un panal silvestre.<br>Funciona de día, como las trampas del juego base, mientras estás lejos de la zona.",
+	Tooltip_Beehive_HiveFrame = "Componente de la colmena.<br>Cuantos más cuadros haya, más rápido produce miel.",
+	Tooltip_Beehive_WildHoneyComb = "Veamos qué hay dentro.",
+
+	Tooltip_Beehive_AffectedByTime = "Las abejas duermen por la noche.",
+	Tooltip_Beehive_NotAffectedByTime = "Las abejas permanecen despiertas por la noche.",
+	Tooltip_Beehive_AffectedByWeather = "Las abejas dejan de trabajar con mal tiempo.",
+	Tooltip_Beehive_NotAffectedByWeather = "Las abejas siguen trabajando incluso con mal tiempo.",
+	Tooltip_Beehive_AffectedByTemperature = "Las abejas dejan de trabajar si hace demasiado frío o calor.",
+	Tooltip_Beehive_NotAffectedByTemperature = "Las abejas siguen trabajando aunque la temperatura sea incómoda.",
+	Tooltip_Beehive_NearbyPlants = "Cultivos cercanos: %1",
+	Tooltip_Beehive_PlantBoostInfo = "Proporciona una pequeña bonificación de crecimiento a los cultivos en un área de %1 x %1.",
+
+	Tooltip_HoneyExtractor_WouldDamaged = "Los cuadros pueden dañarse durante la extracción.",
+	Tooltip_HoneyExtractor_ExtractDetail = "Por cada cuadro lleno: 1.5 L de miel cruda.",
+	Tooltip_Beehive_DisassembleComb = "Puede proporcionar al azar abejas, cera de abeja o miel.",
+	Tooltip_Beehive_BuildBeehive = "Construcción adecuada para criar abejas y producir productos apícolas.",
+	Tooltip_Beehive_HoneyExtractor = "Permite extraer miel de los cuadros de colmena.",
+
+	/* Tutorial */
+
+	/* Recipe */
+	Tooltip_HoldRecipe_MakeBeehiveBasicFrame = "Fabrica un cuadro básico para la colmena<br>para que las abejas recojan miel.",
+	Tooltip_HoldRecipe_CollectBeeswax = "Advertencia:<br>Se perderá todo el progreso de miel.",
+	Tooltip_HoldRecipe_UseWaxMaintenanceWeapon = "Posibilidad de restaurar un uso de reparación de determinadas armas.",
+	Tooltip_HoldRecipe_HoneyBandage = "Permanece limpia durante más tiempo que otras vendas.",
+}

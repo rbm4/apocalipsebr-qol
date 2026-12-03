@@ -1,0 +1,4 @@
+Entity_CS = {
+    EC_Hold_Hive = "Vèelí úl",
+    EC_Hold_HoneyExtractor = "Medomet",
+}

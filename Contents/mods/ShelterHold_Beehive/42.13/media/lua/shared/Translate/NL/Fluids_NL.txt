@@ -1,0 +1,4 @@
+Fluids_NL = {
+    Fluid_Container_HoneyExtractor = "Honingslinger",
+    Fluid_Name_RawHoney = "Rauwe honing",
+}

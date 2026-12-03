@@ -1,0 +1,26 @@
+Recipes_CS = {
+    /* Entity */
+    Hold_HoneyExtractor = "Medomet",
+    Hold_Hive = "Vèelí úl",
+
+    /* Beehive */
+    Recipe_MakeBeehiveBasicFrame = "Vyrobit základní rámek úlu",
+    Recipe_CollectBeeswax = "Sebrat vèelí vosk",
+    Recipe_MakeBaitHive = "Vyrobit lákací úl",
+
+    /* Honey Food */
+    Recipe_PrepareHoneyCake = "Pøipravit medový dort",
+    Recipe_SliceHoneyCake = "Nakrájet medový dort",
+    Recipe_PrepareHoneyMuffins = "Pøipravit medové muffiny",
+    Recipe_Get6HoneyMuffins = "Získat 6 medových muffinù",
+    Recipe_MakeHoneyLollipop = "Vyrobit medové lízátko",
+    Recipe_MakeHoneyIcecreamCone = "Pøipravit zmrzlinový kornout s medem",
+    Recipe_AddHoneyToMeat = "Pøidat med k masu",
+    Recipe_MakeBottleOfHoney = "Pøipravit med",
+    Recipe_MakeBrownSugar = "Vyrobit tøtinový cukr",
+
+    /* Beeswax */
+    Recipe_MakeCandle = "Vyrobit svíèku",
+    Recipe_MaintenanceWeapon = "Provést údržbu zbranì",
+    Recipe_MakeHoneyBandage = "Vyrobit obvaz s medem",
+}

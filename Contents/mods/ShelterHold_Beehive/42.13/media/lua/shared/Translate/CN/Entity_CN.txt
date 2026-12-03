@@ -1,0 +1,4 @@
+Entity_CN = {
+    EC_Hold_Hive = "蜂箱",
+    EC_Hold_HoneyExtractor = "摇蜜机",
+}

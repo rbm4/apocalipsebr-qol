@@ -1,0 +1,10 @@
+{
+    "IGUI_Hold_Beehive_NoBees": "Kraliçe Arı Yok",
+    "IGUI_Hold_Beehive_NoQueenBeesFound": "Kraliçe Arı Bulunamadı",
+    "IGUI_Hold_Beehive_NoHiveFramesFound": "Kovan Çerçevesi Bulunamadı",
+    "IGUI_Hold_Beehive_NoFullFrameFound": "Uygun Çerçeve Bulunamadı",
+    "IGUI_Hold_Beehive_DisassembleComb": "Yabani Bal Peteğini Sök",
+    "IGUI_Hold_Beehive_AddBait": "Yem Kovanına Yem Ekle",
+    "IGUI_Hold_BeeswaxMaintenanceSuccess": "Balmumu işlemi başarılı: önceki onarımlardan biri silindi.",
+    "IGUI_Hold_BeeswaxMaintenanceFailure": "Balmumu işlemi başarısız: onarım sayısı değişmedi."
+}

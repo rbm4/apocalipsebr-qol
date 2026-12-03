@@ -1,0 +1,23 @@
+{
+    "Sandbox_ShelterHoldBeehive": "ShelterHold: Beehive",
+    "Sandbox_ShelterHoldBeehive_EnableZombees": "Aktiver zombiebier",
+    "Sandbox_ShelterHoldBeehive_EnableZombees_tooltip": "Lar zombiebier dukke opp under sanking og når ville bikaker demonteres. Når den er slått av, beholdes eksisterende zombiebier for lagringskompatibilitet, men kan ikke settes tilbake i en bikube etter at de er tatt ut.",
+    "Sandbox_ShelterHoldBeehive_EnableBeeStingPain": "Aktiver smerte fra bistikk",
+    "Sandbox_ShelterHoldBeehive_EnableBeeStingPain_tooltip": "Når aktivert gir bistikk midlertidig smerte i den skadde kroppsdelen i tillegg til det mindre rispet. Deaktivering endrer ikke stikk-sjanse, riper, lyd, klesbeskyttelse eller andre regler for bistikk. Standard: aktivert.",
+    "Sandbox_ShelterHoldBeehive_HideInvalidBaitHiveBaits": "Skjul ugyldig agn for lokkebikuber",
+    "Sandbox_ShelterHoldBeehive_HideInvalidBaitHiveBaits_tooltip": "Når aktivert viser Lokkebikube > Legg til agn bare agn som kan tiltrekke en vill bikake: honning, bivoks, sukker, brunt sukker, sukkerbiter og sukkerpakker. Av som standard for å bevare standardatferden i fellemenyen.",
+    "Sandbox_ShelterHoldBeehive_HoneybeeMinTemperature": "Minimum arbeidstemperatur for honningbie (°C)",
+    "Sandbox_ShelterHoldBeehive_HoneybeeMinTemperature_tooltip": "Laveste lokale lufttemperatur ved bikuben der honningbiedronninger kan produsere honning. Standard: 12 °C.",
+    "Sandbox_ShelterHoldBeehive_HoneybeeMaxTemperature": "Maksimum arbeidstemperatur for honningbie (°C)",
+    "Sandbox_ShelterHoldBeehive_HoneybeeMaxTemperature_tooltip": "Høyeste lokale lufttemperatur ved bikuben der honningbiedronninger kan produsere honning. Standard: 32 °C.",
+    "Sandbox_ShelterHoldBeehive_BumblebeeMinTemperature": "Minimum arbeidstemperatur for humlebie (°C)",
+    "Sandbox_ShelterHoldBeehive_BumblebeeMinTemperature_tooltip": "Laveste lokale lufttemperatur ved bikuben for humlebiedronninger. Humlebier tåler et bredere område enn honningbier. Standard: 5 °C.",
+    "Sandbox_ShelterHoldBeehive_BumblebeeMaxTemperature": "Maksimum arbeidstemperatur for humlebie (°C)",
+    "Sandbox_ShelterHoldBeehive_BumblebeeMaxTemperature_tooltip": "Høyeste lokale lufttemperatur ved bikuben for humlebiedronninger. Humlebier tåler et bredere område enn honningbier. Standard: 35 °C.",
+    "Sandbox_ShelterHoldBeehive_HoneyProductionSpeedMultiplier": "Multiplikator for honningproduksjonshastighet",
+    "Sandbox_ShelterHoldBeehive_HoneyProductionSpeedMultiplier_tooltip": "Ganger rammenes honningproduksjon etter modifikatorer for dronning, rammer, sesong og inne/ute. Standard: 1.0x.",
+    "Sandbox_ShelterHoldBeehive_PlantGrowthBoostRadius": "Radius for plantevekstbonus",
+    "Sandbox_ShelterHoldBeehive_PlantGrowthBoostRadius_tooltip": "Radius i ruter rundt en bikube som påvirkes av den daglige plantevekstbonusen. Standard: 2 ruter, område 5x5.",
+    "Sandbox_ShelterHoldBeehive_BeeForagingAbundanceMultiplier": "Multiplikator for bieforekomst ved sanking",
+    "Sandbox_ShelterHoldBeehive_BeeForagingAbundanceMultiplier_tooltip": "Ganger biomets forekomstvekter for honningbie-, humlebie- og zombiebiedronninger samt ville bikaker funnet ved sanking. Endrer ikke fangstsjansen til lokkebikuben. Standard: 1.0x."
+}

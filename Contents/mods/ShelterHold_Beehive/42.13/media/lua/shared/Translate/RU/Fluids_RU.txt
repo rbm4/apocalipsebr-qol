@@ -1,0 +1,4 @@
+Fluids_RU = {
+    Fluid_Container_HoneyExtractor = "Медогонка",
+    Fluid_Name_RawHoney = "Сырой мёд",
+}

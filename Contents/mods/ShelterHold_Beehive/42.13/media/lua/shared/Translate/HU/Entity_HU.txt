@@ -1,0 +1,4 @@
+Entity_HU = {
+    EC_Hold_Hive = "Méhkas",
+    EC_Hold_HoneyExtractor = "Mézpergető",
+}

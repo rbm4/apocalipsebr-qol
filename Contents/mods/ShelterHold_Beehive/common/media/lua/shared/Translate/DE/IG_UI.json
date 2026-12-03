@@ -1,0 +1,10 @@
+{
+    "IGUI_Hold_Beehive_NoBees": "Keine Königin",
+    "IGUI_Hold_Beehive_NoQueenBeesFound": "Keine Bienenkönigin gefunden",
+    "IGUI_Hold_Beehive_NoHiveFramesFound": "Kein Bienenstockrahmen gefunden",
+    "IGUI_Hold_Beehive_NoFullFrameFound": "Kein passender Rahmen gefunden",
+    "IGUI_Hold_Beehive_DisassembleComb": "Wilde Honigwabe zerlegen",
+    "IGUI_Hold_Beehive_AddBait": "Köder zur Lockbeute hinzufügen",
+    "IGUI_Hold_BeeswaxMaintenanceSuccess": "Wachsbehandlung erfolgreich: eine frühere Reparatur entfernt.",
+    "IGUI_Hold_BeeswaxMaintenanceFailure": "Wachsbehandlung fehlgeschlagen: keine Reparatur entfernt."
+}

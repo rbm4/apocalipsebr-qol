@@ -1,0 +1,26 @@
+Recipes_ID = {
+    /* Entity */
+    Hold_HoneyExtractor = "Ekstraktor Madu",
+    Hold_Hive = "Sarang Lebah",
+
+    /* Beehive */
+    Recipe_MakeBeehiveBasicFrame = "Buat Bingkai Sarang Dasar",
+    Recipe_CollectBeeswax = "Kumpulkan Lilin Lebah",
+    Recipe_MakeBaitHive = "Buat Sarang Umpan",
+
+    /* Honey Food */
+    Recipe_PrepareHoneyCake = "Buat Kue Madu",
+    Recipe_SliceHoneyCake = "Iris Kue Madu",
+    Recipe_PrepareHoneyMuffins = "Buat Muffin Madu",
+    Recipe_Get6HoneyMuffins = "Ambil 6 Muffin Madu",
+    Recipe_MakeHoneyLollipop = "Buat Lolipop Madu",
+    Recipe_MakeHoneyIcecreamCone = "Buat Es Krim Cone Madu",
+    Recipe_AddHoneyToMeat = "Tambahkan Madu ke Daging",
+    Recipe_MakeBottleOfHoney = "Siapkan Madu",
+    Recipe_MakeBrownSugar = "Buat Gula Merah",
+
+    /* Beeswax */
+    Recipe_MakeCandle = "Buat Lilin",
+    Recipe_MaintenanceWeapon = "Rawat Senjata",
+    Recipe_MakeHoneyBandage = "Buat Perban Madu",
+}

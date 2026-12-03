@@ -1,0 +1,23 @@
+{
+    "Sandbox_ShelterHoldBeehive": "ShelterHold: Beehive",
+    "Sandbox_ShelterHoldBeehive_EnableZombees": "Enable Zombees",
+    "Sandbox_ShelterHoldBeehive_EnableZombees_tooltip": "Allows Zombees to appear while foraging and when disassembling wild honeycombs. When disabled, existing Zombees are kept for save compatibility but cannot be inserted into a hive again after removal.",
+    "Sandbox_ShelterHoldBeehive_EnableBeeStingPain": "Enable Bee Sting Pain",
+    "Sandbox_ShelterHoldBeehive_EnableBeeStingPain_tooltip": "When enabled, bee stings cause temporary pain in the injured body part in addition to the minor scratch. Disabling this option does not change sting chance, scratches, sound, clothing protection or other bee-sting rules. Default: enabled.",
+    "Sandbox_ShelterHoldBeehive_HideInvalidBaitHiveBaits": "Hide Invalid Bait for Bait Hives",
+    "Sandbox_ShelterHoldBeehive_HideInvalidBaitHiveBaits_tooltip": "When enabled, Bait Hive > Add Bait only shows bait that can attract a Wild Honeycomb: Honey, Beeswax, Sugar, Brown Sugar, Sugar Cubes and Sugar Packet. Disabled by default to preserve standard trapping-menu behavior, which may allow other foods to be added even when they cannot catch anything in this trap.",
+    "Sandbox_ShelterHoldBeehive_HoneybeeMinTemperature": "Honeybee Minimum Working Temperature (°C)",
+    "Sandbox_ShelterHoldBeehive_HoneybeeMinTemperature_tooltip": "Minimum local air temperature at the Beehive square for Honeybee Queens to produce honey. Default: 12 °C.",
+    "Sandbox_ShelterHoldBeehive_HoneybeeMaxTemperature": "Honeybee Maximum Working Temperature (°C)",
+    "Sandbox_ShelterHoldBeehive_HoneybeeMaxTemperature_tooltip": "Maximum local air temperature at the Beehive square for Honeybee Queens to produce honey. Default: 32 °C.",
+    "Sandbox_ShelterHoldBeehive_BumblebeeMinTemperature": "Bumblebee Minimum Working Temperature (°C)",
+    "Sandbox_ShelterHoldBeehive_BumblebeeMinTemperature_tooltip": "Minimum local air temperature at the Beehive square for Bumblebee Queens to produce honey. Bumblebees tolerate a wider range than Honeybees. Default: 5 °C.",
+    "Sandbox_ShelterHoldBeehive_BumblebeeMaxTemperature": "Bumblebee Maximum Working Temperature (°C)",
+    "Sandbox_ShelterHoldBeehive_BumblebeeMaxTemperature_tooltip": "Maximum local air temperature at the Beehive square for Bumblebee Queens to produce honey. Bumblebees tolerate a wider range than Honeybees. Default: 35 °C.",
+    "Sandbox_ShelterHoldBeehive_HoneyProductionSpeedMultiplier": "Hive Honey Production Speed Multiplier",
+    "Sandbox_ShelterHoldBeehive_HoneyProductionSpeedMultiplier_tooltip": "Multiplies Hive Frame honey production speed after queen, frame, season and indoor/outdoor modifiers. Default: 1.0x.",
+    "Sandbox_ShelterHoldBeehive_PlantGrowthBoostRadius": "Plant Growth Boost Radius",
+    "Sandbox_ShelterHoldBeehive_PlantGrowthBoostRadius_tooltip": "Radius in squares around a Beehive affected by its daily plant growth bonus. Default: 2 squares, producing a 5x5 area centered on the hive.",
+    "Sandbox_ShelterHoldBeehive_BeeForagingAbundanceMultiplier": "Bee Foraging Abundance Multiplier",
+    "Sandbox_ShelterHoldBeehive_BeeForagingAbundanceMultiplier_tooltip": "Multiplies biome abundance weights for Honeybee Queens, Bumblebee Queens, Zombee Queens and Wild Honeycombs found through foraging. Does not change Bait Hive capture chances. Default: 1.0x."
+}

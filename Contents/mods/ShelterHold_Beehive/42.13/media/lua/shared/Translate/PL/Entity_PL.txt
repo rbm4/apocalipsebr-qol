@@ -1,0 +1,4 @@
+Entity_PL = {
+    EC_Hold_Hive = "Ul",
+    EC_Hold_HoneyExtractor = "Miodarka",
+}

@@ -1,0 +1,23 @@
+{
+    "Sandbox_ShelterHoldBeehive": "ShelterHold: Beehive",
+    "Sandbox_ShelterHoldBeehive_EnableZombees": "啟用殭屍蜂",
+    "Sandbox_ShelterHoldBeehive_EnableZombees_tooltip": "允許在搜尋時或拆解野生蜂巢時出現殭屍蜂。停用後，現有殭屍蜂會為了存檔相容性而保留，但從蜂箱取出後無法再次放入。",
+    "Sandbox_ShelterHoldBeehive_EnableBeeStingPain": "啟用蜂螫疼痛",
+    "Sandbox_ShelterHoldBeehive_EnableBeeStingPain_tooltip": "啟用時，蜂螫除了造成輕微抓傷外，還會讓受傷部位暫時疼痛。停用此選項不會改變蜂螫機率、抓傷、音效、衣物防護或其他蜂螫規則。預設：啟用。",
+    "Sandbox_ShelterHoldBeehive_HideInvalidBaitHiveBaits": "隱藏誘蜂箱的無效誘餌",
+    "Sandbox_ShelterHoldBeehive_HideInvalidBaitHiveBaits_tooltip": "啟用後，「誘蜂箱 > 加入誘餌」只會顯示能吸引野生蜂巢的誘餌：蜂蜜、蜂蠟、糖、紅糖、方糖和砂糖包。預設停用，以保留原版陷阱選單的行為。",
+    "Sandbox_ShelterHoldBeehive_HoneybeeMinTemperature": "蜜蜂最低工作溫度 (°C)",
+    "Sandbox_ShelterHoldBeehive_HoneybeeMinTemperature_tooltip": "蜜蜂蜂后產蜜時，蜂箱所在格子的最低局部氣溫。預設：12 °C。",
+    "Sandbox_ShelterHoldBeehive_HoneybeeMaxTemperature": "蜜蜂最高工作溫度 (°C)",
+    "Sandbox_ShelterHoldBeehive_HoneybeeMaxTemperature_tooltip": "蜜蜂蜂后產蜜時，蜂箱所在格子的最高局部氣溫。預設：32 °C。",
+    "Sandbox_ShelterHoldBeehive_BumblebeeMinTemperature": "熊蜂最低工作溫度 (°C)",
+    "Sandbox_ShelterHoldBeehive_BumblebeeMinTemperature_tooltip": "熊蜂蜂后產蜜時，蜂箱所在格子的最低局部氣溫。熊蜂比普通蜜蜂能適應更寬的溫度範圍。預設：5 °C。",
+    "Sandbox_ShelterHoldBeehive_BumblebeeMaxTemperature": "熊蜂最高工作溫度 (°C)",
+    "Sandbox_ShelterHoldBeehive_BumblebeeMaxTemperature_tooltip": "熊蜂蜂后產蜜時，蜂箱所在格子的最高局部氣溫。熊蜂比普通蜜蜂能適應更寬的溫度範圍。預設：35 °C。",
+    "Sandbox_ShelterHoldBeehive_HoneyProductionSpeedMultiplier": "蜂箱蜂蜜生產速度倍率",
+    "Sandbox_ShelterHoldBeehive_HoneyProductionSpeedMultiplier_tooltip": "在套用蜂后、巢框、季節及室內/室外修正後，乘算巢框的蜂蜜生產速度。預設：1.0x。",
+    "Sandbox_ShelterHoldBeehive_PlantGrowthBoostRadius": "植物生長加成半徑",
+    "Sandbox_ShelterHoldBeehive_PlantGrowthBoostRadius_tooltip": "蜂箱每日植物生長加成影響的格數半徑。預設：2 格，即以蜂箱為中心的 5x5 區域。",
+    "Sandbox_ShelterHoldBeehive_BeeForagingAbundanceMultiplier": "搜尋蜜蜂豐度倍率",
+    "Sandbox_ShelterHoldBeehive_BeeForagingAbundanceMultiplier_tooltip": "乘算搜尋時蜜蜂蜂后、熊蜂蜂后、殭屍蜂蜂后及野生蜂巢的生物群系豐度權重。不影響誘蜂箱捕獲機率。預設：1.0x。"
+}

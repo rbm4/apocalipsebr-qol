@@ -1,0 +1,26 @@
+Recipes_ES_MX = {
+    /* Entity */
+    Hold_HoneyExtractor = "Extractor de miel",
+    Hold_Hive = "Colmena",
+
+    /* Beehive */
+    Recipe_MakeBeehiveBasicFrame = "Fabricar cuadro de colmena básico",
+    Recipe_CollectBeeswax = "Recoger cera de abeja",
+    Recipe_MakeBaitHive = "Fabricar colmena cebo",
+
+    /* Honey Food */
+    Recipe_PrepareHoneyCake = "Preparar pastel de miel",
+    Recipe_SliceHoneyCake = "Cortar pastel de miel",
+    Recipe_PrepareHoneyMuffins = "Preparar muffins de miel",
+    Recipe_Get6HoneyMuffins = "Obtener 6 muffins de miel",
+    Recipe_MakeHoneyLollipop = "Preparar paleta de miel",
+    Recipe_MakeHoneyIcecreamCone = "Preparar cono de helado con miel",
+    Recipe_AddHoneyToMeat = "Añadir miel a la carne",
+    Recipe_MakeBottleOfHoney = "Preparar miel",
+    Recipe_MakeBrownSugar = "Preparar azúcar morena",
+
+    /* Beeswax */
+    Recipe_MakeCandle = "Fabricar vela",
+    Recipe_MaintenanceWeapon = "Mantener arma",
+    Recipe_MakeHoneyBandage = "Preparar venda con miel",
+}

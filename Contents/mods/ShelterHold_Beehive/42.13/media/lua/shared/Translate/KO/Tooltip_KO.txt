@@ -1,0 +1,44 @@
+Tooltip_KO = {
+	/* UI */
+	Tooltip_Beehive_NeedBee = "여왕벌이 없습니다",
+	Tooltip_Beehive_NeedBeeInfo = "벌통이 작동하려면 여왕벌이 있어야 합니다.",
+	Tooltip_Beehive_BadWeather = "나쁜 날씨",
+	Tooltip_Beehive_TooCold = "너무 추움",
+	Tooltip_Beehive_TooHot = "너무 더움",
+	Tooltip_Beehive_StopWorkingInfo = "벌이 일을 멈춥니다.",
+	Tooltip_Beehive_WorkingFine = "정상",
+	Tooltip_Beehive_WorkingFineInfo = "모든 조건이 정상입니다.",
+	Tooltip_Beehive_isNight = "밤",
+	Tooltip_Beehive_isNightInfo = "벌이 잠들 시간입니다.",
+	Tooltip_Beehive_Indoor = "실내",
+	Tooltip_Beehive_IndoorInfo = "효율이 절반으로 감소합니다.",
+	Tooltip_Beehive_Zombee = "감염시키지 않습니다.<br>잠들지 않으며 온도와 나쁜 날씨의 영향을 받지 않습니다.<br>대신 생산량이 낮습니다.",
+	Tooltip_Beehive_Bumblebee = "매우 부지런한 벌입니다.<br>큰 몸집 덕분에 더 넓은 온도 범위를 견디지만,<br>에너지도 더 많이 소모합니다.",
+	Tooltip_Beehive_Honeybee = "가장 흔한 벌입니다.<br>밤에는 잠을 자야 하며<br>온도와 날씨의 영향을 받습니다.",
+	Tooltip_Beehive_BaitHive = "꿀, 밀랍 또는 설탕을 미끼로 사용해<br>야생 군체를 유인하고 야생 벌집을 얻습니다.<br>일반 덫처럼 낮에, 해당 지역에서 떨어져 있을 때 작동합니다.",
+	Tooltip_Beehive_HiveFrame = "벌통 구성품입니다.<br>틀이 많을수록 꿀 생산이 빨라집니다.",
+	Tooltip_Beehive_WildHoneyComb = "안에 무엇이 있는지 확인해 봅시다.",
+
+	Tooltip_Beehive_AffectedByTime = "벌은 밤에 잠듭니다.",
+	Tooltip_Beehive_NotAffectedByTime = "벌은 밤에도 깨어 있습니다.",
+	Tooltip_Beehive_AffectedByWeather = "나쁜 날씨에는 벌이 일을 멈춥니다.",
+	Tooltip_Beehive_NotAffectedByWeather = "나쁜 날씨에도 벌이 계속 일합니다.",
+	Tooltip_Beehive_AffectedByTemperature = "너무 덥거나 추우면 벌이 일을 멈춥니다.",
+	Tooltip_Beehive_NotAffectedByTemperature = "불편한 온도에서도 벌이 계속 일합니다.",
+	Tooltip_Beehive_NearbyPlants = "주변 작물: %1",
+	Tooltip_Beehive_PlantBoostInfo = "%1 x %1 영역의 작물에 약간의 성장 보너스를 줍니다.",
+
+	Tooltip_HoneyExtractor_WouldDamaged = "추출 중 벌집 틀이 손상될 수 있습니다.",
+	Tooltip_HoneyExtractor_ExtractDetail = "가득 찬 틀 하나당: 생꿀 1.5 L.",
+	Tooltip_Beehive_DisassembleComb = "벌, 밀랍 또는 꿀을 무작위로 얻을 수 있습니다.",
+	Tooltip_Beehive_BuildBeehive = "벌을 기르고 양봉 제품을 생산하기 위한 건축물입니다.",
+	Tooltip_Beehive_HoneyExtractor = "벌통 틀에서 꿀을 추출할 수 있습니다.",
+
+	/* Tutorial */
+
+	/* Recipe */
+	Tooltip_HoldRecipe_MakeBeehiveBasicFrame = "벌통용 기본 틀을 만들어<br>벌이 꿀을 모을 수 있게 합니다.",
+	Tooltip_HoldRecipe_CollectBeeswax = "경고:<br>모든 꿀 진행도가 사라집니다.",
+	Tooltip_HoldRecipe_UseWaxMaintenanceWeapon = "일부 무기의 수리 횟수를 1회 복구할 확률이 있습니다.",
+	Tooltip_HoldRecipe_HoneyBandage = "다른 붕대보다 더 오래 깨끗하게 유지됩니다.",
+}

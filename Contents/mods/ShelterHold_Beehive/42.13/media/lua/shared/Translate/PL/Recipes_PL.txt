@@ -1,0 +1,26 @@
+Recipes_PL = {
+    /* Entity */
+    Hold_HoneyExtractor = "Miodarka",
+    Hold_Hive = "Ul",
+
+    /* Beehive */
+    Recipe_MakeBeehiveBasicFrame = "Wykonaj podstawową ramkę ula",
+    Recipe_CollectBeeswax = "Zbierz wosk pszczeli",
+    Recipe_MakeBaitHive = "Wykonaj ul-wabik",
+
+    /* Honey Food */
+    Recipe_PrepareHoneyCake = "Przygotuj ciasto z miodem",
+    Recipe_SliceHoneyCake = "Pokrój ciasto z miodem",
+    Recipe_PrepareHoneyMuffins = "Przygotuj muffinki z miodem",
+    Recipe_Get6HoneyMuffins = "Weź 6 muffinek z miodem",
+    Recipe_MakeHoneyLollipop = "Przygotuj lizak z miodem",
+    Recipe_MakeHoneyIcecreamCone = "Przygotuj rożek z lodami i miodem",
+    Recipe_AddHoneyToMeat = "Dodaj miód do mięsa",
+    Recipe_MakeBottleOfHoney = "Przygotuj miód",
+    Recipe_MakeBrownSugar = "Przygotuj cukier brązowy",
+
+    /* Beeswax */
+    Recipe_MakeCandle = "Wykonaj świeczkę",
+    Recipe_MaintenanceWeapon = "Konserwuj broń",
+    Recipe_MakeHoneyBandage = "Przygotuj bandaż z miodem",
+}

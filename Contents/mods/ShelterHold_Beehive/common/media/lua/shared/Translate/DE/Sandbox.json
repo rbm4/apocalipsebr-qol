@@ -1,0 +1,23 @@
+{
+    "Sandbox_ShelterHoldBeehive": "ShelterHold: Beehive",
+    "Sandbox_ShelterHoldBeehive_EnableZombees": "Zombienen aktivieren",
+    "Sandbox_ShelterHoldBeehive_EnableZombees_tooltip": "Erlaubt Zombienen bei der Nahrungssuche und beim Zerlegen wilder Honigwaben. Ist die Option deaktiviert, bleiben vorhandene Zombienen aus Speicherkompatibilitätsgründen erhalten, können nach dem Entfernen aber nicht erneut in einen Bienenstock eingesetzt werden.",
+    "Sandbox_ShelterHoldBeehive_EnableBeeStingPain": "Schmerz durch Bienenstiche aktivieren",
+    "Sandbox_ShelterHoldBeehive_EnableBeeStingPain_tooltip": "Wenn aktiviert, verursachen Bienenstiche zusätzlich zum leichten Kratzer vorübergehend Schmerzen am verletzten Körperteil. Das Deaktivieren ändert weder Stichchance, Kratzer, Geräusch, Kleidungsschutz noch andere Stichregeln. Standard: aktiviert.",
+    "Sandbox_ShelterHoldBeehive_HideInvalidBaitHiveBaits": "Ungültige Köder für Lockbeuten ausblenden",
+    "Sandbox_ShelterHoldBeehive_HideInvalidBaitHiveBaits_tooltip": "Wenn aktiviert, zeigt Lockbeute > Köder hinzufügen nur Köder, die eine wilde Honigwabe anlocken können: Honig, Bienenwachs, Zucker, brauner Zucker, Zuckerwürfel und Zuckerpäckchen. Standardmäßig deaktiviert, um das Standardverhalten des Fallenmenüs beizubehalten.",
+    "Sandbox_ShelterHoldBeehive_HoneybeeMinTemperature": "Minimale Arbeitstemperatur der Honigbiene (°C)",
+    "Sandbox_ShelterHoldBeehive_HoneybeeMinTemperature_tooltip": "Minimale lokale Lufttemperatur am Feld des Bienenstocks, bei der Honigbienenköniginnen Honig produzieren. Standard: 12 °C.",
+    "Sandbox_ShelterHoldBeehive_HoneybeeMaxTemperature": "Maximale Arbeitstemperatur der Honigbiene (°C)",
+    "Sandbox_ShelterHoldBeehive_HoneybeeMaxTemperature_tooltip": "Maximale lokale Lufttemperatur am Feld des Bienenstocks, bei der Honigbienenköniginnen Honig produzieren. Standard: 32 °C.",
+    "Sandbox_ShelterHoldBeehive_BumblebeeMinTemperature": "Minimale Arbeitstemperatur der Hummel (°C)",
+    "Sandbox_ShelterHoldBeehive_BumblebeeMinTemperature_tooltip": "Minimale lokale Lufttemperatur am Feld des Bienenstocks für Hummelköniginnen. Hummeln vertragen einen größeren Bereich als Honigbienen. Standard: 5 °C.",
+    "Sandbox_ShelterHoldBeehive_BumblebeeMaxTemperature": "Maximale Arbeitstemperatur der Hummel (°C)",
+    "Sandbox_ShelterHoldBeehive_BumblebeeMaxTemperature_tooltip": "Maximale lokale Lufttemperatur am Feld des Bienenstocks für Hummelköniginnen. Hummeln vertragen einen größeren Bereich als Honigbienen. Standard: 35 °C.",
+    "Sandbox_ShelterHoldBeehive_HoneyProductionSpeedMultiplier": "Multiplikator der Honigproduktion",
+    "Sandbox_ShelterHoldBeehive_HoneyProductionSpeedMultiplier_tooltip": "Multipliziert die Honigproduktion der Rahmen nach Königin-, Rahmen-, Saison- und Innen/Außen-Modifikatoren. Standard: 1.0x.",
+    "Sandbox_ShelterHoldBeehive_PlantGrowthBoostRadius": "Radius des Pflanzenwachstumsbonus",
+    "Sandbox_ShelterHoldBeehive_PlantGrowthBoostRadius_tooltip": "Radius in Feldern um einen Bienenstock, der vom täglichen Wachstumsbonus betroffen ist. Standard: 2 Felder, also 5x5 um den Bienenstock.",
+    "Sandbox_ShelterHoldBeehive_BeeForagingAbundanceMultiplier": "Abundanzmultiplikator für Bienen bei der Nahrungssuche",
+    "Sandbox_ShelterHoldBeehive_BeeForagingAbundanceMultiplier_tooltip": "Multipliziert die Biom-Abundanzwerte für Honigbienen-, Hummel- und Zombienenköniginnen sowie wilde Honigwaben bei der Nahrungssuche. Ändert nicht die Fangchance der Lockbeute. Standard: 1.0x."
+}

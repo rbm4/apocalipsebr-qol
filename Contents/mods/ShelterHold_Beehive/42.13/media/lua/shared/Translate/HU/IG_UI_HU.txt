@@ -1,0 +1,8 @@
+IGUI_EN = {
+   IGUI_Hold_Beehive_NoBees = "Nincs királynő",
+   IGUI_Hold_Beehive_NoQueenBeesFound = "Nem található méhkirálynő",
+   IGUI_Hold_Beehive_NoHiveFramesFound = "Nem található kaptárkeret",
+   IGUI_Hold_Beehive_NoFullFrameFound = "Nem található megfelelő keret",
+   IGUI_Hold_Beehive_DisassembleComb = "Vad méhsejt szétszedése",
+   IGUI_Hold_Beehive_AddBait = "Csali behelyezése a csalikaptárba",
+}

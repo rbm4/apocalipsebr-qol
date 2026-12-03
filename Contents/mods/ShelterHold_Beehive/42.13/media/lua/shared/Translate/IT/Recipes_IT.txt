@@ -1,0 +1,26 @@
+Recipes_IT = {
+    /* Entity */
+    Hold_HoneyExtractor = "Smielatore",
+    Hold_Hive = "Alveare",
+
+    /* Beehive */
+    Recipe_MakeBeehiveBasicFrame = "Crea telaio base per alveare",
+    Recipe_CollectBeeswax = "Raccogli cera d’api",
+    Recipe_MakeBaitHive = "Crea alveare-esca",
+
+    /* Honey Food */
+    Recipe_PrepareHoneyCake = "Prepara torta al miele",
+    Recipe_SliceHoneyCake = "Taglia torta al miele",
+    Recipe_PrepareHoneyMuffins = "Prepara muffin al miele",
+    Recipe_Get6HoneyMuffins = "Ottieni 6 muffin al miele",
+    Recipe_MakeHoneyLollipop = "Prepara lecca-lecca al miele",
+    Recipe_MakeHoneyIcecreamCone = "Prepara cono gelato al miele",
+    Recipe_AddHoneyToMeat = "Aggiungi miele alla carne",
+    Recipe_MakeBottleOfHoney = "Prepara miele",
+    Recipe_MakeBrownSugar = "Prepara zucchero di canna",
+
+    /* Beeswax */
+    Recipe_MakeCandle = "Crea candela",
+    Recipe_MaintenanceWeapon = "Manutenzione arma",
+    Recipe_MakeHoneyBandage = "Prepara fasciatura al miele",
+}

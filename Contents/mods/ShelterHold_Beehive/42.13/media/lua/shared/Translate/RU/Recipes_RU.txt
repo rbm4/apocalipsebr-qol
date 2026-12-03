@@ -1,0 +1,26 @@
+Recipes_RU = {
+    /* Entity */
+    Hold_HoneyExtractor = "Медогонка",
+    Hold_Hive = "Улей",
+
+    /* Beehive */
+    Recipe_MakeBeehiveBasicFrame = "Сделать базовую рамку улья",
+    Recipe_CollectBeeswax = "Собрать пчелиный воск",
+    Recipe_MakeBaitHive = "Сделать улей-приманку",
+
+    /* Honey Food */
+    Recipe_PrepareHoneyCake = "Приготовить медовый торт",
+    Recipe_SliceHoneyCake = "Нарезать медовый торт",
+    Recipe_PrepareHoneyMuffins = "Приготовить медовые кексы",
+    Recipe_Get6HoneyMuffins = "Получить 6 медовых кексов",
+    Recipe_MakeHoneyLollipop = "Сделать медовый леденец",
+    Recipe_MakeHoneyIcecreamCone = "Приготовить мороженое в вафельном рожке с мёдом",
+    Recipe_AddHoneyToMeat = "Добавить мёд к мясу",
+    Recipe_MakeBottleOfHoney = "Приготовить мёд",
+    Recipe_MakeBrownSugar = "Приготовить коричневый сахар",
+
+    /* Beeswax */
+    Recipe_MakeCandle = "Сделать свечу",
+    Recipe_MaintenanceWeapon = "Обслужить оружие",
+    Recipe_MakeHoneyBandage = "Сделать бинт с мёдом",
+}

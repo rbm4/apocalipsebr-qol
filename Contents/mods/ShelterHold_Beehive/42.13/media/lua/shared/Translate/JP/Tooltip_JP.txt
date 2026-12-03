@@ -1,0 +1,44 @@
+Tooltip_JP = {
+	/* UI */
+	Tooltip_Beehive_NeedBee = "女王蜂がいません",
+	Tooltip_Beehive_NeedBeeInfo = "巣箱を機能させるには女王蜂が必要です。",
+	Tooltip_Beehive_BadWeather = "悪天候",
+	Tooltip_Beehive_TooCold = "寒すぎます",
+	Tooltip_Beehive_TooHot = "暑すぎます",
+	Tooltip_Beehive_StopWorkingInfo = "ハチは活動を停止します。",
+	Tooltip_Beehive_WorkingFine = "問題なし",
+	Tooltip_Beehive_WorkingFineInfo = "すべて正常に動作できる状態です。",
+	Tooltip_Beehive_isNight = "夜",
+	Tooltip_Beehive_isNightInfo = "ハチが眠る時間です。",
+	Tooltip_Beehive_Indoor = "屋内",
+	Tooltip_Beehive_IndoorInfo = "効率が半分になります。",
+	Tooltip_Beehive_Zombee = "感染させることはありません。<br>眠らず、温度や悪天候の影響も受けません。<br>ただし生産量は低くなります。",
+	Tooltip_Beehive_Bumblebee = "とても働き者のハチです。<br>大きな体のおかげで広い温度範囲に適応できますが、<br>より多くのエネルギーを消費します。",
+	Tooltip_Beehive_Honeybee = "最も一般的なハチです。<br>夜は眠る必要があり、<br>温度と天候の影響を受けます。",
+	Tooltip_Beehive_BaitHive = "はちみつ、蜜蝋、砂糖をエサにして<br>野生の群れを引き寄せ、野生のハチの巣を入手します。<br>通常の罠と同様、昼間に周辺から離れていると機能します。",
+	Tooltip_Beehive_HiveFrame = "巣箱の部品です。<br>巣枠が多いほど、はちみつの生産が速くなります。",
+	Tooltip_Beehive_WildHoneyComb = "中身を見てみましょう。",
+
+	Tooltip_Beehive_AffectedByTime = "ハチは夜に眠ります。",
+	Tooltip_Beehive_NotAffectedByTime = "ハチは夜も起きています。",
+	Tooltip_Beehive_AffectedByWeather = "悪天候ではハチは活動を停止します。",
+	Tooltip_Beehive_NotAffectedByWeather = "悪天候でもハチは活動を続けます。",
+	Tooltip_Beehive_AffectedByTemperature = "暑すぎたり寒すぎたりするとハチは活動を停止します。",
+	Tooltip_Beehive_NotAffectedByTemperature = "不快な温度でもハチは活動を続けます。",
+	Tooltip_Beehive_NearbyPlants = "近くの作物：%1",
+	Tooltip_Beehive_PlantBoostInfo = "%1 x %1 の範囲にある作物にわずかな成長ボーナスを与えます。",
+
+	Tooltip_HoneyExtractor_WouldDamaged = "採蜜中に巣枠が損傷することがあります。",
+	Tooltip_HoneyExtractor_ExtractDetail = "満杯の巣枠1枚：生はちみつ 1.5 L。",
+	Tooltip_Beehive_DisassembleComb = "ハチ、蜜蝋、はちみつのいずれかをランダムで入手できます。",
+	Tooltip_Beehive_BuildBeehive = "ハチを飼育し、養蜂製品を生産するための建物です。",
+	Tooltip_Beehive_HoneyExtractor = "巣枠からはちみつを抽出できます。",
+
+	/* Tutorial */
+
+	/* Recipe */
+	Tooltip_HoldRecipe_MakeBeehiveBasicFrame = "巣箱用の基本巣枠を作り、<br>ハチにはちみつを集めてもらいます。",
+	Tooltip_HoldRecipe_CollectBeeswax = "警告：<br>はちみつの進捗はすべて失われます。",
+	Tooltip_HoldRecipe_UseWaxMaintenanceWeapon = "一部の武器で修理回数を1回分回復する可能性があります。",
+	Tooltip_HoldRecipe_HoneyBandage = "他の包帯より長く清潔な状態を保ちます。",
+}

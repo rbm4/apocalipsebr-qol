@@ -1,0 +1,23 @@
+{
+    "Sandbox_ShelterHoldBeehive": "ShelterHold: Beehive",
+    "Sandbox_ShelterHoldBeehive_EnableZombees": "Povolit zombie včely",
+    "Sandbox_ShelterHoldBeehive_EnableZombees_tooltip": "Umožní zombie včelám objevovat se při sběru a při rozebírání divokých plástů. Po vypnutí zůstanou existující zombie včely kvůli kompatibilitě uložené hry, ale po vyjmutí je nelze znovu vložit do úlu.",
+    "Sandbox_ShelterHoldBeehive_EnableBeeStingPain": "Povolit bolest po včelím bodnutí",
+    "Sandbox_ShelterHoldBeehive_EnableBeeStingPain_tooltip": "Je-li zapnuto, včelí bodnutí způsobí kromě lehkého škrábnutí také dočasnou bolest v poraněné části těla. Vypnutí nemění šanci na bodnutí, škrábnutí, zvuk, ochranu oděvem ani další pravidla bodnutí. Výchozí: zapnuto.",
+    "Sandbox_ShelterHoldBeehive_HideInvalidBaitHiveBaits": "Skrýt neplatné návnady lákacích úlů",
+    "Sandbox_ShelterHoldBeehive_HideInvalidBaitHiveBaits_tooltip": "Když je zapnuto, Lákací úl > Přidat návnadu zobrazí jen návnady, které mohou přilákat divoký plást: med, včelí vosk, cukr, třtinový cukr, kostky cukru a sáček cukru. Ve výchozím stavu vypnuto, aby zůstalo zachováno běžné chování nabídky pastí.",
+    "Sandbox_ShelterHoldBeehive_HoneybeeMinTemperature": "Minimální pracovní teplota včely medonosné (°C)",
+    "Sandbox_ShelterHoldBeehive_HoneybeeMinTemperature_tooltip": "Nejnižší místní teplota vzduchu na políčku úlu, při které královny včely medonosné produkují med. Výchozí: 12 °C.",
+    "Sandbox_ShelterHoldBeehive_HoneybeeMaxTemperature": "Maximální pracovní teplota včely medonosné (°C)",
+    "Sandbox_ShelterHoldBeehive_HoneybeeMaxTemperature_tooltip": "Nejvyšší místní teplota vzduchu na políčku úlu, při které královny včely medonosné produkují med. Výchozí: 32 °C.",
+    "Sandbox_ShelterHoldBeehive_BumblebeeMinTemperature": "Minimální pracovní teplota čmeláka (°C)",
+    "Sandbox_ShelterHoldBeehive_BumblebeeMinTemperature_tooltip": "Nejnižší místní teplota vzduchu na políčku úlu pro čmeláčí královny. Čmeláci snesou širší rozsah než včely medonosné. Výchozí: 5 °C.",
+    "Sandbox_ShelterHoldBeehive_BumblebeeMaxTemperature": "Maximální pracovní teplota čmeláka (°C)",
+    "Sandbox_ShelterHoldBeehive_BumblebeeMaxTemperature_tooltip": "Nejvyšší místní teplota vzduchu na políčku úlu pro čmeláčí královny. Čmeláci snesou širší rozsah než včely medonosné. Výchozí: 35 °C.",
+    "Sandbox_ShelterHoldBeehive_HoneyProductionSpeedMultiplier": "Násobitel rychlosti produkce medu",
+    "Sandbox_ShelterHoldBeehive_HoneyProductionSpeedMultiplier_tooltip": "Násobí rychlost produkce medu v rámcích po modifikátorech královny, rámků, ročního období a interiéru/exteriéru. Výchozí: 1.0x.",
+    "Sandbox_ShelterHoldBeehive_PlantGrowthBoostRadius": "Poloměr bonusu růstu rostlin",
+    "Sandbox_ShelterHoldBeehive_PlantGrowthBoostRadius_tooltip": "Poloměr v políčkách kolem úlu ovlivněný denním bonusem růstu rostlin. Výchozí: 2 políčka, tedy oblast 5x5.",
+    "Sandbox_ShelterHoldBeehive_BeeForagingAbundanceMultiplier": "Násobitel výskytu včel při sběru",
+    "Sandbox_ShelterHoldBeehive_BeeForagingAbundanceMultiplier_tooltip": "Násobí biomové váhy výskytu královen včely medonosné, čmeláka, zombie včely a divokých plástů nalezených při sběru. Nemění šanci lákacího úlu. Výchozí: 1.0x."
+}

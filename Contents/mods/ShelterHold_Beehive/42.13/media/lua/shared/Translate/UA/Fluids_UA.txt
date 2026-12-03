@@ -1,0 +1,4 @@
+Fluids_UA = {
+    Fluid_Container_HoneyExtractor = "Медогонка",
+    Fluid_Name_RawHoney = "Сирий мед",
+}

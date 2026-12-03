@@ -1,0 +1,26 @@
+Recipes_RO = {
+    /* Entity */
+    Hold_HoneyExtractor = "Extractor de miere",
+    Hold_Hive = "Stup",
+
+    /* Beehive */
+    Recipe_MakeBeehiveBasicFrame = "Fabrică ramă de stup de bază",
+    Recipe_CollectBeeswax = "Colectează ceară de albine",
+    Recipe_MakeBaitHive = "Fabrică stup-momeală",
+
+    /* Honey Food */
+    Recipe_PrepareHoneyCake = "Prepară tort cu miere",
+    Recipe_SliceHoneyCake = "Taie tortul cu miere",
+    Recipe_PrepareHoneyMuffins = "Prepară brioșe cu miere",
+    Recipe_Get6HoneyMuffins = "Obține 6 brioșe cu miere",
+    Recipe_MakeHoneyLollipop = "Prepară acadea cu miere",
+    Recipe_MakeHoneyIcecreamCone = "Prepară cornet cu înghețată și miere",
+    Recipe_AddHoneyToMeat = "Adaugă miere la carne",
+    Recipe_MakeBottleOfHoney = "Prepară miere",
+    Recipe_MakeBrownSugar = "Prepară zahăr brun",
+
+    /* Beeswax */
+    Recipe_MakeCandle = "Fabrică lumânare",
+    Recipe_MaintenanceWeapon = "Întreține arma",
+    Recipe_MakeHoneyBandage = "Prepară bandaj cu miere",
+}

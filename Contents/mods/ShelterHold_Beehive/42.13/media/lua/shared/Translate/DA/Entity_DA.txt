@@ -1,0 +1,4 @@
+Entity_DA = {
+    EC_Hold_Hive = "Bikube",
+    EC_Hold_HoneyExtractor = "Honningslynge",
+}

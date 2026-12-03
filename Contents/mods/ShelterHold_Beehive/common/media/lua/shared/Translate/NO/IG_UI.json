@@ -1,0 +1,10 @@
+{
+    "IGUI_Hold_Beehive_NoBees": "Ingen dronning",
+    "IGUI_Hold_Beehive_NoQueenBeesFound": "Ingen biedronning funnet",
+    "IGUI_Hold_Beehive_NoHiveFramesFound": "Ingen bikuberamme funnet",
+    "IGUI_Hold_Beehive_NoFullFrameFound": "Ingen passende ramme funnet",
+    "IGUI_Hold_Beehive_DisassembleComb": "Demonter vill bikake",
+    "IGUI_Hold_Beehive_AddBait": "Legg agn i lokkebikube",
+    "IGUI_Hold_BeeswaxMaintenanceSuccess": "Voksbehandling lyktes: én tidligere reparasjon fjernet.",
+    "IGUI_Hold_BeeswaxMaintenanceFailure": "Voksbehandling mislyktes: ingen reparasjon fjernet."
+}

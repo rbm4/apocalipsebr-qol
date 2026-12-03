@@ -1,0 +1,4 @@
+Entity_FR = {
+    EC_Hold_Hive = "Ruche",
+    EC_Hold_HoneyExtractor = "Extracteur de miel",
+}

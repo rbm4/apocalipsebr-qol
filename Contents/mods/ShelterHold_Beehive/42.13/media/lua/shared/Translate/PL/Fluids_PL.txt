@@ -1,0 +1,4 @@
+Fluids_PL = {
+    Fluid_Container_HoneyExtractor = "Miodarka",
+    Fluid_Name_RawHoney = "Surowy miód",
+}

@@ -1,0 +1,26 @@
+Recipes_DE = {
+    /* Entity */
+    Hold_HoneyExtractor = "Honigschleuder",
+    Hold_Hive = "Bienenstock",
+
+    /* Beehive */
+    Recipe_MakeBeehiveBasicFrame = "Einfachen Bienenstockrahmen herstellen",
+    Recipe_CollectBeeswax = "Bienenwachs sammeln",
+    Recipe_MakeBaitHive = "Lockbeute herstellen",
+
+    /* Honey Food */
+    Recipe_PrepareHoneyCake = "Honigkuchen zubereiten",
+    Recipe_SliceHoneyCake = "Honigkuchen schneiden",
+    Recipe_PrepareHoneyMuffins = "Honigmuffins zubereiten",
+    Recipe_Get6HoneyMuffins = "6 Honigmuffins entnehmen",
+    Recipe_MakeHoneyLollipop = "Honiglutscher herstellen",
+    Recipe_MakeHoneyIcecreamCone = "Eistüte mit Honig zubereiten",
+    Recipe_AddHoneyToMeat = "Honig zum Fleisch geben",
+    Recipe_MakeBottleOfHoney = "Honig zubereiten",
+    Recipe_MakeBrownSugar = "Braunen Zucker herstellen",
+
+    /* Beeswax */
+    Recipe_MakeCandle = "Kerze herstellen",
+    Recipe_MaintenanceWeapon = "Waffe warten",
+    Recipe_MakeHoneyBandage = "Honigbandage herstellen",
+}

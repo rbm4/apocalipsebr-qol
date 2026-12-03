@@ -1,0 +1,26 @@
+Recipes_NO = {
+    /* Entity */
+    Hold_HoneyExtractor = "Honningslynge",
+    Hold_Hive = "Bikube",
+
+    /* Beehive */
+    Recipe_MakeBeehiveBasicFrame = "Lag grunnramme til bikube",
+    Recipe_CollectBeeswax = "Samle bivoks",
+    Recipe_MakeBaitHive = "Lag lokkebikube",
+
+    /* Honey Food */
+    Recipe_PrepareHoneyCake = "Lag honningkake",
+    Recipe_SliceHoneyCake = "Skjær honningkake",
+    Recipe_PrepareHoneyMuffins = "Lag honningmuffins",
+    Recipe_Get6HoneyMuffins = "Ta 6 honningmuffins",
+    Recipe_MakeHoneyLollipop = "Lag honninglollipop",
+    Recipe_MakeHoneyIcecreamCone = "Lag iskrem med honning",
+    Recipe_AddHoneyToMeat = "Tilsett honning i kjøtt",
+    Recipe_MakeBottleOfHoney = "Tilbered honning",
+    Recipe_MakeBrownSugar = "Lag brunt sukker",
+
+    /* Beeswax */
+    Recipe_MakeCandle = "Lag stearinlys",
+    Recipe_MaintenanceWeapon = "Vedlikehold våpen",
+    Recipe_MakeHoneyBandage = "Lag bandasje med honning",
+}

@@ -1,0 +1,26 @@
+Recipes_HU = {
+    /* Entity */
+    Hold_HoneyExtractor = "Mézpergető",
+    Hold_Hive = "Méhkas",
+
+    /* Beehive */
+    Recipe_MakeBeehiveBasicFrame = "Alap kaptárkeret készítése",
+    Recipe_CollectBeeswax = "Méhviasz begyűjtése",
+    Recipe_MakeBaitHive = "Csalikaptár készítése",
+
+    /* Honey Food */
+    Recipe_PrepareHoneyCake = "Mézes sütemény készítése",
+    Recipe_SliceHoneyCake = "Mézes sütemény felszeletelése",
+    Recipe_PrepareHoneyMuffins = "Mézes muffin készítése",
+    Recipe_Get6HoneyMuffins = "6 mézes muffin kivétele",
+    Recipe_MakeHoneyLollipop = "Mézes nyalóka készítése",
+    Recipe_MakeHoneyIcecreamCone = "Mézes fagylalttölcsér készítése",
+    Recipe_AddHoneyToMeat = "Méz hozzáadása a húshoz",
+    Recipe_MakeBottleOfHoney = "Méz készítése",
+    Recipe_MakeBrownSugar = "Barna cukor készítése",
+
+    /* Beeswax */
+    Recipe_MakeCandle = "Gyertya készítése",
+    Recipe_MaintenanceWeapon = "Fegyver karbantartása",
+    Recipe_MakeHoneyBandage = "Mézes kötszer készítése",
+}

@@ -1,0 +1,26 @@
+Recipes_TR = {
+    /* Entity */
+    Hold_HoneyExtractor = "Bal Süzme Makinesi",
+    Hold_Hive = "Arı Kovanı",
+
+    /* Beehive */
+    Recipe_MakeBeehiveBasicFrame = "Temel Kovan Çerçevesi Yap",
+    Recipe_CollectBeeswax = "Balmumu Topla",
+    Recipe_MakeBaitHive = "Yem Kovanı Yap",
+
+    /* Honey Food */
+    Recipe_PrepareHoneyCake = "Ballı Kek Yap",
+    Recipe_SliceHoneyCake = "Ballı Keki Dilimle",
+    Recipe_PrepareHoneyMuffins = "Ballı Muffin Yap",
+    Recipe_Get6HoneyMuffins = "6 Ballı Muffin Al",
+    Recipe_MakeHoneyLollipop = "Ballı Lolipop Yap",
+    Recipe_MakeHoneyIcecreamCone = "Ballı Dondurma Külahı Yap",
+    Recipe_AddHoneyToMeat = "Ete Bal Ekle",
+    Recipe_MakeBottleOfHoney = "Bal Hazırla",
+    Recipe_MakeBrownSugar = "Kahverengi Şeker Yap",
+
+    /* Beeswax */
+    Recipe_MakeCandle = "Mum Yap",
+    Recipe_MaintenanceWeapon = "Silah Bakımı Yap",
+    Recipe_MakeHoneyBandage = "Ballı Bandaj Yap",
+}

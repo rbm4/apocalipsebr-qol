@@ -1,0 +1,13 @@
+name=ShelterHold: Beehive
+id=ShelterHold_Beehive
+poster=poster.png
+icon=icon.png
+author=Rocco, Afyrmo
+modversion=1.1.15
+pack=Hold_BeehiveTiles
+tiledef=Hold_BeehiveDef 7924
+versionMin=42.13.0
+require=\NeatUI_Framework
+category=features
+incompatible=\ShelterHold_Beehive_SafeUninstallSupport
+description=Adds a full beekeeping system for Project Zomboid Build 42.13+, including beehives, bee queens, hive frames, honey extraction, honey-based foods/items, foraging and bait hives. Adds an optional Zombee sandbox toggle, MP wild-honeycomb inventory sync, B42.15+ translation fixes and improved bait-hive support. Safe to add to existing saves. To remove the main mod from an existing save/server, enable ShelterHold: Beehive - Safe Uninstall Support instead of removing all SHB definitions at once.

@@ -1,0 +1,10 @@
+{
+    "IGUI_Hold_Beehive_NoBees": "Aucune reine",
+    "IGUI_Hold_Beehive_NoQueenBeesFound": "Aucune reine des abeilles trouvée",
+    "IGUI_Hold_Beehive_NoHiveFramesFound": "Aucun cadre de ruche trouvé",
+    "IGUI_Hold_Beehive_NoFullFrameFound": "Aucun cadre compatible trouvé",
+    "IGUI_Hold_Beehive_DisassembleComb": "Démonter le rayon sauvage",
+    "IGUI_Hold_Beehive_AddBait": "Ajouter un appât à la ruche-appât",
+    "IGUI_Hold_BeeswaxMaintenanceSuccess": "Traitement à la cire réussi : une réparation antérieure en moins.",
+    "IGUI_Hold_BeeswaxMaintenanceFailure": "Traitement à la cire échoué : aucune réparation retirée."
+}

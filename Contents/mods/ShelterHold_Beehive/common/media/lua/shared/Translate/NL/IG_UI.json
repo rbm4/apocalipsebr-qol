@@ -1,0 +1,10 @@
+{
+    "IGUI_Hold_Beehive_NoBees": "Geen koningin",
+    "IGUI_Hold_Beehive_NoQueenBeesFound": "Geen bijenkoningin gevonden",
+    "IGUI_Hold_Beehive_NoHiveFramesFound": "Geen bijenraam gevonden",
+    "IGUI_Hold_Beehive_NoFullFrameFound": "Geen geschikt raam gevonden",
+    "IGUI_Hold_Beehive_DisassembleComb": "Wilde honingraat demonteren",
+    "IGUI_Hold_Beehive_AddBait": "Aas aan lokkorf toevoegen",
+    "IGUI_Hold_BeeswaxMaintenanceSuccess": "Wasbehandeling geslaagd: één eerdere reparatie verwijderd.",
+    "IGUI_Hold_BeeswaxMaintenanceFailure": "Wasbehandeling mislukt: geen reparatie verwijderd."
+}

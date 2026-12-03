@@ -1,0 +1,8 @@
+IGUI_EN = {
+   IGUI_Hold_Beehive_NoBees = "Brak królowej",
+   IGUI_Hold_Beehive_NoQueenBeesFound = "Nie znaleziono królowej pszczół",
+   IGUI_Hold_Beehive_NoHiveFramesFound = "Nie znaleziono ramki ula",
+   IGUI_Hold_Beehive_NoFullFrameFound = "Nie znaleziono pasującej ramki",
+   IGUI_Hold_Beehive_DisassembleComb = "Rozmontuj dziki plaster miodu",
+   IGUI_Hold_Beehive_AddBait = "Podłóż przynętę do ula-wabika",
+}

@@ -1,0 +1,4 @@
+Entity_TR = {
+    EC_Hold_Hive = "Arı Kovanı",
+    EC_Hold_HoneyExtractor = "Bal Süzme Makinesi",
+}

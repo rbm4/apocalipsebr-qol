@@ -1,0 +1,8 @@
+IGUI_EN = {
+   IGUI_Hold_Beehive_NoBees = "No Queen",
+   IGUI_Hold_Beehive_NoQueenBeesFound = "No Queen Found",
+   IGUI_Hold_Beehive_NoHiveFramesFound = "No Hive Frame Found",
+   IGUI_Hold_Beehive_NoFullFrameFound = "No Suitable Frame Found",
+   IGUI_Hold_Beehive_DisassembleComb = "Disassemble Wild Honeycomb",
+   IGUI_Hold_Beehive_AddBait = "Add Bait to Bait Hive",
+}

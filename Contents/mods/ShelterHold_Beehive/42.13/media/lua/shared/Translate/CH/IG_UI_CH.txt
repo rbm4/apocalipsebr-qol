@@ -1,0 +1,8 @@
+IGUI_EN = {
+   IGUI_Hold_Beehive_NoBees = "沒有蜂后",
+   IGUI_Hold_Beehive_NoQueenBeesFound = "沒有找到蜂后",
+   IGUI_Hold_Beehive_NoHiveFramesFound = "沒有找到巢框",
+   IGUI_Hold_Beehive_NoFullFrameFound = "沒有找到可用的巢框",
+   IGUI_Hold_Beehive_DisassembleComb = "拆解野生蜂巢",
+   IGUI_Hold_Beehive_AddBait = "向誘蜂箱加入誘餌",
+}

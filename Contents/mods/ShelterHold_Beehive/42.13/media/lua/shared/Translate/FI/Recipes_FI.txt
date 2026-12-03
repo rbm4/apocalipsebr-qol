@@ -1,0 +1,26 @@
+Recipes_FI = {
+    /* Entity */
+    Hold_HoneyExtractor = "Hunajalinko",
+    Hold_Hive = "Mehiläispesä",
+
+    /* Beehive */
+    Recipe_MakeBeehiveBasicFrame = "Valmista peruskehys",
+    Recipe_CollectBeeswax = "Kerää mehiläisvahaa",
+    Recipe_MakeBaitHive = "Valmista houkutuspesä",
+
+    /* Honey Food */
+    Recipe_PrepareHoneyCake = "Valmista hunajakakku",
+    Recipe_SliceHoneyCake = "Leikkaa hunajakakku",
+    Recipe_PrepareHoneyMuffins = "Valmista hunajamuffinsseja",
+    Recipe_Get6HoneyMuffins = "Ota 6 hunajamuffinssia",
+    Recipe_MakeHoneyLollipop = "Valmista hunajatikkari",
+    Recipe_MakeHoneyIcecreamCone = "Valmista hunajajäätelötötterö",
+    Recipe_AddHoneyToMeat = "Lisää hunajaa lihaan",
+    Recipe_MakeBottleOfHoney = "Valmista hunajaa",
+    Recipe_MakeBrownSugar = "Valmista ruskeaa sokeria",
+
+    /* Beeswax */
+    Recipe_MakeCandle = "Valmista kynttilä",
+    Recipe_MaintenanceWeapon = "Huolla ase",
+    Recipe_MakeHoneyBandage = "Valmista hunajaside",
+}

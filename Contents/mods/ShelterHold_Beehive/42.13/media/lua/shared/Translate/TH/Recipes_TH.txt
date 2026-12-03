@@ -1,0 +1,26 @@
+Recipes_TH = {
+    /* Entity */
+    Hold_HoneyExtractor = "เครื่องสกัดน้ำผึ้ง",
+    Hold_Hive = "รังผึ้ง",
+
+    /* Beehive */
+    Recipe_MakeBeehiveBasicFrame = "สร้างกรอบรังผึ้งพื้นฐาน",
+    Recipe_CollectBeeswax = "เก็บขี้ผึ้ง",
+    Recipe_MakeBaitHive = "สร้างรังล่อผึ้ง",
+
+    /* Honey Food */
+    Recipe_PrepareHoneyCake = "ทำเค้กน้ำผึ้ง",
+    Recipe_SliceHoneyCake = "หั่นเค้กน้ำผึ้ง",
+    Recipe_PrepareHoneyMuffins = "ทำมัฟฟินน้ำผึ้ง",
+    Recipe_Get6HoneyMuffins = "นำมัฟฟินน้ำผึ้งออก 6 ชิ้น",
+    Recipe_MakeHoneyLollipop = "ทำอมยิ้มน้ำผึ้ง",
+    Recipe_MakeHoneyIcecreamCone = "ทำไอศกรีมโคนน้ำผึ้ง",
+    Recipe_AddHoneyToMeat = "เติมน้ำผึ้งลงในเนื้อ",
+    Recipe_MakeBottleOfHoney = "เตรียมน้ำผึ้ง",
+    Recipe_MakeBrownSugar = "ทำน้ำตาลทรายแดง",
+
+    /* Beeswax */
+    Recipe_MakeCandle = "ทำเทียน",
+    Recipe_MaintenanceWeapon = "บำรุงรักษาอาวุธ",
+    Recipe_MakeHoneyBandage = "ทำผ้าพันแผลน้ำผึ้ง",
+}

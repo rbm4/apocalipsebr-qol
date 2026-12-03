@@ -1,0 +1,8 @@
+IGUI_EN = {
+   IGUI_Hold_Beehive_NoBees = "女王蜂なし",
+   IGUI_Hold_Beehive_NoQueenBeesFound = "女王蜂が見つかりません",
+   IGUI_Hold_Beehive_NoHiveFramesFound = "巣枠が見つかりません",
+   IGUI_Hold_Beehive_NoFullFrameFound = "使用できる巣枠が見つかりません",
+   IGUI_Hold_Beehive_DisassembleComb = "野生のハチの巣を解体",
+   IGUI_Hold_Beehive_AddBait = "誘引巣箱に餌を追加する",
+}

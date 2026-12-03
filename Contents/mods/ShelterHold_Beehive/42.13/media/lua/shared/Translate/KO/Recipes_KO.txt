@@ -1,0 +1,26 @@
+Recipes_KO = {
+    /* Entity */
+    Hold_HoneyExtractor = "꿀 추출기",
+    Hold_Hive = "벌통",
+
+    /* Beehive */
+    Recipe_MakeBeehiveBasicFrame = "기본 벌통 틀 만들기",
+    Recipe_CollectBeeswax = "밀랍 채취",
+    Recipe_MakeBaitHive = "유인 벌통 만들기",
+
+    /* Honey Food */
+    Recipe_PrepareHoneyCake = "꿀 케이크 만들기",
+    Recipe_SliceHoneyCake = "꿀 케이크 자르기",
+    Recipe_PrepareHoneyMuffins = "꿀 머핀 만들기",
+    Recipe_Get6HoneyMuffins = "꿀 머핀 6개 꺼내기",
+    Recipe_MakeHoneyLollipop = "꿀 롤리팝 만들기",
+    Recipe_MakeHoneyIcecreamCone = "꿀 아이스크림 콘 만들기",
+    Recipe_AddHoneyToMeat = "고기에 꿀 추가",
+    Recipe_MakeBottleOfHoney = "꿀 만들기",
+    Recipe_MakeBrownSugar = "흑설탕 만들기",
+
+    /* Beeswax */
+    Recipe_MakeCandle = "양초 만들기",
+    Recipe_MaintenanceWeapon = "무기 정비",
+    Recipe_MakeHoneyBandage = "꿀 붕대 만들기",
+}

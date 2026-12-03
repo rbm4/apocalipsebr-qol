@@ -1,0 +1,44 @@
+Tooltip_HU = {
+	/* UI */
+	Tooltip_Beehive_NeedBee = "Hiányzik a királynő",
+	Tooltip_Beehive_NeedBeeInfo = "A kaptár működéséhez méhkirálynőnek kell lennie benne.",
+	Tooltip_Beehive_BadWeather = "Rossz idő",
+	Tooltip_Beehive_TooCold = "Túl hideg",
+	Tooltip_Beehive_TooHot = "Túl meleg",
+	Tooltip_Beehive_StopWorkingInfo = "A méhek abbahagyják a munkát.",
+	Tooltip_Beehive_WorkingFine = "Minden rendben",
+	Tooltip_Beehive_WorkingFineInfo = "Minden készen áll a működésre.",
+	Tooltip_Beehive_isNight = "Éjszaka",
+	Tooltip_Beehive_isNightInfo = "Ideje a méheknek aludni.",
+	Tooltip_Beehive_Indoor = "Beltér",
+	Tooltip_Beehive_IndoorInfo = "A hatékonyság a felére csökken.",
+	Tooltip_Beehive_Zombee = "Nem fertőznek meg.<br>Nem alszanak, és figyelmen kívül hagyják a hőmérsékletet és a rossz időt.<br>Viszont kevesebbet termelnek.",
+	Tooltip_Beehive_Bumblebee = "Nagyon szorgalmas méh.<br>Nagy teste miatt szélesebb hőmérsékleti tartományt visel el,<br>de több energiát is fogyaszt.",
+	Tooltip_Beehive_Honeybee = "A leggyakoribb méhfajta.<br>Éjszaka aludnia kell,<br>és hat rá a hőmérséklet és az időjárás.",
+	Tooltip_Beehive_BaitHive = "Használj mézet, méhviaszt vagy cukrot csaliként,<br>hogy vad kolóniát vonzz és vad méhsejtet szerezz.<br>Nappal működik, mint a hagyományos csapdák, amíg távol vagy a területtől.",
+	Tooltip_Beehive_HiveFrame = "A kaptár része.<br>Minél több keret van, annál gyorsabb a méztermelés.",
+	Tooltip_Beehive_WildHoneyComb = "Nézzük, mi van benne.",
+
+	Tooltip_Beehive_AffectedByTime = "A méhek éjszaka alszanak.",
+	Tooltip_Beehive_NotAffectedByTime = "A méhek éjszaka is ébren maradnak.",
+	Tooltip_Beehive_AffectedByWeather = "A méhek rossz időben nem dolgoznak.",
+	Tooltip_Beehive_NotAffectedByWeather = "A méhek rossz időben is dolgoznak.",
+	Tooltip_Beehive_AffectedByTemperature = "A méhek túl nagy melegben vagy hidegben nem dolgoznak.",
+	Tooltip_Beehive_NotAffectedByTemperature = "A méhek kellemetlen hőmérsékleten is dolgoznak.",
+	Tooltip_Beehive_NearbyPlants = "Közeli termények: %1",
+	Tooltip_Beehive_PlantBoostInfo = "Kis növekedési bónuszt ad a terményeknek egy %1 x %1 területen.",
+
+	Tooltip_HoneyExtractor_WouldDamaged = "A keretek megsérülhetnek pergetés közben.",
+	Tooltip_HoneyExtractor_ExtractDetail = "Teljes keretenként: 1.5 L nyers méz.",
+	Tooltip_Beehive_DisassembleComb = "Véletlenszerűen méhet, méhviaszt vagy mézet adhat.",
+	Tooltip_Beehive_BuildBeehive = "Méhtartásra és méhészeti termékek előállítására alkalmas építmény.",
+	Tooltip_Beehive_HoneyExtractor = "Mézet perget ki a kaptárkeretekből.",
+
+	/* Tutorial */
+
+	/* Recipe */
+	Tooltip_HoldRecipe_MakeBeehiveBasicFrame = "Készíts alapkeretet a kaptárhoz,<br>hogy a méhek mézet gyűjthessenek.",
+	Tooltip_HoldRecipe_CollectBeeswax = "Figyelem:<br>Minden mézhaladás elveszik.",
+	Tooltip_HoldRecipe_UseWaxMaintenanceWeapon = "Esély egy javítási használat visszaállítására bizonyos fegyvereknél.",
+	Tooltip_HoldRecipe_HoneyBandage = "Tovább marad tiszta, mint más kötszerek.",
+}

@@ -1,0 +1,23 @@
+{
+    "Sandbox_ShelterHoldBeehive": "ShelterHold: Beehive",
+    "Sandbox_ShelterHoldBeehive_EnableZombees": "Activar abejas zombi",
+    "Sandbox_ShelterHoldBeehive_EnableZombees_tooltip": "Permite que aparezcan abejas zombi al rebuscar y al desmontar panales silvestres. Si se desactiva, las abejas zombi existentes se conservan por compatibilidad con la partida, pero no pueden volver a introducirse en una colmena después de retirarlas.",
+    "Sandbox_ShelterHoldBeehive_EnableBeeStingPain": "Activar dolor por picadura de abeja",
+    "Sandbox_ShelterHoldBeehive_EnableBeeStingPain_tooltip": "Al activarlo, las picaduras de abeja causan dolor temporal en la parte del cuerpo herida además del arañazo leve. Desactivar esta opción no cambia la probabilidad de picadura, los arañazos, el sonido, la protección de la ropa ni otras reglas de las picaduras. Predeterminado: activado.",
+    "Sandbox_ShelterHoldBeehive_HideInvalidBaitHiveBaits": "Ocultar cebos no válidos de las colmenas cebo",
+    "Sandbox_ShelterHoldBeehive_HideInvalidBaitHiveBaits_tooltip": "Al activarlo, Colmena cebo > Poner cebo solo muestra cebos que pueden atraer un panal silvestre: miel, cera de abeja, azúcar, azúcar moreno, terrones de azúcar y sobres de azúcar. Está desactivado de forma predeterminada para conservar el comportamiento del menú de trampas del juego base, que puede permitir otros alimentos aunque no puedan capturar nada con esta trampa.",
+    "Sandbox_ShelterHoldBeehive_HoneybeeMinTemperature": "Temperatura mínima de trabajo de la abeja melífera (°C)",
+    "Sandbox_ShelterHoldBeehive_HoneybeeMinTemperature_tooltip": "Temperatura local mínima del aire en la casilla de la colmena para que las reinas de abeja melífera produzcan miel. Predeterminado: 12 °C.",
+    "Sandbox_ShelterHoldBeehive_HoneybeeMaxTemperature": "Temperatura máxima de trabajo de la abeja melífera (°C)",
+    "Sandbox_ShelterHoldBeehive_HoneybeeMaxTemperature_tooltip": "Temperatura local máxima del aire en la casilla de la colmena para que las reinas de abeja melífera produzcan miel. Predeterminado: 32 °C.",
+    "Sandbox_ShelterHoldBeehive_BumblebeeMinTemperature": "Temperatura mínima de trabajo del abejorro (°C)",
+    "Sandbox_ShelterHoldBeehive_BumblebeeMinTemperature_tooltip": "Temperatura local mínima del aire en la casilla de la colmena para que las reinas de abejorro produzcan miel. Los abejorros toleran un rango mayor que las abejas melíferas. Predeterminado: 5 °C.",
+    "Sandbox_ShelterHoldBeehive_BumblebeeMaxTemperature": "Temperatura máxima de trabajo del abejorro (°C)",
+    "Sandbox_ShelterHoldBeehive_BumblebeeMaxTemperature_tooltip": "Temperatura local máxima del aire en la casilla de la colmena para que las reinas de abejorro produzcan miel. Los abejorros toleran un rango mayor que las abejas melíferas. Predeterminado: 35 °C.",
+    "Sandbox_ShelterHoldBeehive_HoneyProductionSpeedMultiplier": "Multiplicador de velocidad de producción de miel",
+    "Sandbox_ShelterHoldBeehive_HoneyProductionSpeedMultiplier_tooltip": "Multiplica la velocidad de producción de miel de los cuadros después de aplicar los modificadores de reina, cuadros, estación e interior/exterior. Predeterminado: 1.0x.",
+    "Sandbox_ShelterHoldBeehive_PlantGrowthBoostRadius": "Radio de bonificación al crecimiento de plantas",
+    "Sandbox_ShelterHoldBeehive_PlantGrowthBoostRadius_tooltip": "Radio en casillas alrededor de una colmena afectado por su bonificación diaria al crecimiento de plantas. Predeterminado: 2 casillas, un área de 5x5 centrada en la colmena.",
+    "Sandbox_ShelterHoldBeehive_BeeForagingAbundanceMultiplier": "Multiplicador de abundancia de abejas al rebuscar",
+    "Sandbox_ShelterHoldBeehive_BeeForagingAbundanceMultiplier_tooltip": "Multiplica los pesos de abundancia por bioma de reinas de abeja melífera, abejorro, abeja zombi y panales silvestres encontrados al rebuscar. No cambia las probabilidades de captura de la colmena cebo. Predeterminado: 1.0x."
+}

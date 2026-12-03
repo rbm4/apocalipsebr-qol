@@ -1,0 +1,8 @@
+IGUI_EN = {
+   IGUI_Hold_Beehive_NoBees = "Ingen dronning",
+   IGUI_Hold_Beehive_NoQueenBeesFound = "Ingen bidronning fundet",
+   IGUI_Hold_Beehive_NoHiveFramesFound = "Ingen bikuberamme fundet",
+   IGUI_Hold_Beehive_NoFullFrameFound = "Ingen passende ramme fundet",
+   IGUI_Hold_Beehive_DisassembleComb = "Skil vild bikage ad",
+   IGUI_Hold_Beehive_AddBait = "Tilføj Lokkemad til lokkebikube",
+}

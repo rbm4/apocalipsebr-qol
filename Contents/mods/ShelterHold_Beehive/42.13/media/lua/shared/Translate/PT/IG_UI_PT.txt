@@ -1,0 +1,8 @@
+IGUI_EN = {
+   IGUI_Hold_Beehive_NoBees = "Sem rainha",
+   IGUI_Hold_Beehive_NoQueenBeesFound = "Nenhuma abelha-rainha encontrada",
+   IGUI_Hold_Beehive_NoHiveFramesFound = "Nenhum quadro encontrado",
+   IGUI_Hold_Beehive_NoFullFrameFound = "Nenhum quadro compatível encontrado",
+   IGUI_Hold_Beehive_DisassembleComb = "Desmontar favo selvagem",
+   IGUI_Hold_Beehive_AddBait = "Iscar a colmeia-isca",
+}

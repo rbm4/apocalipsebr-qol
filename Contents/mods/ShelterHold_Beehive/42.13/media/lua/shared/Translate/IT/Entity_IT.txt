@@ -1,0 +1,4 @@
+Entity_IT = {
+    EC_Hold_Hive = "Alveare",
+    EC_Hold_HoneyExtractor = "Smielatore",
+}

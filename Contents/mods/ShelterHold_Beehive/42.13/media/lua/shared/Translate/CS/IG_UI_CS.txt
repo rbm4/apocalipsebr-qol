@@ -1,0 +1,8 @@
+IGUI_EN = {
+   IGUI_Hold_Beehive_NoBees = "Bez královny",
+   IGUI_Hold_Beehive_NoQueenBeesFound = "Nebyla nalezena žádná vèelí královna",
+   IGUI_Hold_Beehive_NoHiveFramesFound = "Nebyl nalezen žádný rámek",
+   IGUI_Hold_Beehive_NoFullFrameFound = "Nebyl nalezen žádný vhodný rámek",
+   IGUI_Hold_Beehive_DisassembleComb = "Rozebrat divoký plást",
+   IGUI_Hold_Beehive_AddBait = "Pøidat návnadu do lákacího úlu",
+}

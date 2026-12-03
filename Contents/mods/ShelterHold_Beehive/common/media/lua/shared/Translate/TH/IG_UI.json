@@ -1,0 +1,10 @@
+{
+    "IGUI_Hold_Beehive_NoBees": "ไม่มีนางพญาผึ้ง",
+    "IGUI_Hold_Beehive_NoQueenBeesFound": "ไม่พบนางพญาผึ้ง",
+    "IGUI_Hold_Beehive_NoHiveFramesFound": "ไม่พบกรอบรังผึ้ง",
+    "IGUI_Hold_Beehive_NoFullFrameFound": "ไม่พบกรอบที่ใช้ได้",
+    "IGUI_Hold_Beehive_DisassembleComb": "แยกรวงผึ้งป่า",
+    "IGUI_Hold_Beehive_AddBait": "ใส่เหยื่อในรังล่อผึ้ง",
+    "IGUI_Hold_BeeswaxMaintenanceSuccess": "ดูแลด้วยขี้ผึ้งสำเร็จ: ลดจำนวนครั้งซ่อมก่อนหน้า 1 ครั้ง",
+    "IGUI_Hold_BeeswaxMaintenanceFailure": "ดูแลด้วยขี้ผึ้งล้มเหลว: จำนวนครั้งซ่อมไม่เปลี่ยน"
+}

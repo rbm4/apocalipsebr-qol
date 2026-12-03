@@ -1,0 +1,4 @@
+Entity_NL = {
+    EC_Hold_Hive = "Bijenkorf",
+    EC_Hold_HoneyExtractor = "Honingslinger",
+}

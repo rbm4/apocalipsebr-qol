@@ -1,0 +1,23 @@
+{
+    "Sandbox_ShelterHoldBeehive": "ShelterHold: Beehive",
+    "Sandbox_ShelterHoldBeehive_EnableZombees": "Abilita api zombi",
+    "Sandbox_ShelterHoldBeehive_EnableZombees_tooltip": "Consente alle api zombi di apparire durante la ricerca di risorse e smontando i favi selvatici. Se disabilitato, le api zombi esistenti restano per compatibilità con i salvataggi, ma dopo la rimozione non possono essere reinserite in un alveare.",
+    "Sandbox_ShelterHoldBeehive_EnableBeeStingPain": "Attiva dolore da puntura d’ape",
+    "Sandbox_ShelterHoldBeehive_EnableBeeStingPain_tooltip": "Se attivo, le punture d’ape causano dolore temporaneo nella parte del corpo ferita oltre al lieve graffio. Disattivare questa opzione non modifica probabilità di puntura, graffi, suono, protezione degli indumenti o altre regole delle punture. Predefinito: attivo.",
+    "Sandbox_ShelterHoldBeehive_HideInvalidBaitHiveBaits": "Nascondi esche non valide per gli alveari-esca",
+    "Sandbox_ShelterHoldBeehive_HideInvalidBaitHiveBaits_tooltip": "Se attivo, Alveare-esca > Aggiungi esca mostra solo esche che possono attirare un favo selvatico: miele, cera d’api, zucchero, zucchero di canna, zollette e bustine di zucchero. Disattivato per impostazione predefinita per mantenere il comportamento standard del menu delle trappole.",
+    "Sandbox_ShelterHoldBeehive_HoneybeeMinTemperature": "Temperatura minima di lavoro dell’ape mellifera (°C)",
+    "Sandbox_ShelterHoldBeehive_HoneybeeMinTemperature_tooltip": "Temperatura locale minima dell’aria sulla casella dell’alveare perché le regine di ape mellifera producano miele. Predefinita: 12 °C.",
+    "Sandbox_ShelterHoldBeehive_HoneybeeMaxTemperature": "Temperatura massima di lavoro dell’ape mellifera (°C)",
+    "Sandbox_ShelterHoldBeehive_HoneybeeMaxTemperature_tooltip": "Temperatura locale massima dell’aria sulla casella dell’alveare perché le regine di ape mellifera producano miele. Predefinita: 32 °C.",
+    "Sandbox_ShelterHoldBeehive_BumblebeeMinTemperature": "Temperatura minima di lavoro del bombo (°C)",
+    "Sandbox_ShelterHoldBeehive_BumblebeeMinTemperature_tooltip": "Temperatura locale minima dell’aria sulla casella dell’alveare perché le regine di bombo producano miele. I bombi tollerano un intervallo più ampio delle api mellifere. Predefinita: 5 °C.",
+    "Sandbox_ShelterHoldBeehive_BumblebeeMaxTemperature": "Temperatura massima di lavoro del bombo (°C)",
+    "Sandbox_ShelterHoldBeehive_BumblebeeMaxTemperature_tooltip": "Temperatura locale massima dell’aria sulla casella dell’alveare perché le regine di bombo producano miele. I bombi tollerano un intervallo più ampio delle api mellifere. Predefinita: 35 °C.",
+    "Sandbox_ShelterHoldBeehive_HoneyProductionSpeedMultiplier": "Moltiplicatore velocità di produzione del miele",
+    "Sandbox_ShelterHoldBeehive_HoneyProductionSpeedMultiplier_tooltip": "Moltiplica la velocità di produzione del miele dei telai dopo i modificatori di regina, telai, stagione e interno/esterno. Predefinito: 1.0x.",
+    "Sandbox_ShelterHoldBeehive_PlantGrowthBoostRadius": "Raggio bonus crescita piante",
+    "Sandbox_ShelterHoldBeehive_PlantGrowthBoostRadius_tooltip": "Raggio in caselle attorno all’alveare interessato dal bonus giornaliero alla crescita delle piante. Predefinito: 2 caselle, area 5x5 centrata sull’alveare.",
+    "Sandbox_ShelterHoldBeehive_BeeForagingAbundanceMultiplier": "Moltiplicatore abbondanza api nella ricerca di risorse",
+    "Sandbox_ShelterHoldBeehive_BeeForagingAbundanceMultiplier_tooltip": "Moltiplica i pesi di abbondanza per bioma di regine di ape mellifera, bombo, ape zombi e favi selvatici trovati durante la ricerca di risorse. Non cambia le probabilità di cattura dell’alveare-esca. Predefinito: 1.0x."
+}

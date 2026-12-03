@@ -1,0 +1,4 @@
+Entity_KO = {
+    EC_Hold_Hive = "벌통",
+    EC_Hold_HoneyExtractor = "꿀 추출기",
+}

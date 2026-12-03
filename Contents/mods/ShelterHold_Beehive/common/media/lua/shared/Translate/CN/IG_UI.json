@@ -1,0 +1,10 @@
+{
+    "IGUI_Hold_Beehive_NoBees": "没有蜂后",
+    "IGUI_Hold_Beehive_NoQueenBeesFound": "没有找到蜂后",
+    "IGUI_Hold_Beehive_NoHiveFramesFound": "没找到巢框",
+    "IGUI_Hold_Beehive_NoFullFrameFound": "没有找到合适的巢框",
+    "IGUI_Hold_Beehive_DisassembleComb": "拆解野生蜂巢",
+    "IGUI_Hold_Beehive_AddBait": "向诱蜂箱添加诱饵",
+    "IGUI_Hold_BeeswaxMaintenanceSuccess": "蜂蜡保养成功：减少一次以往修理。",
+    "IGUI_Hold_BeeswaxMaintenanceFailure": "蜂蜡保养失败：修理次数未改变。"
+}

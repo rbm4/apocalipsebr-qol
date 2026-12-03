@@ -1,0 +1,4 @@
+Fluids_TR = {
+    Fluid_Container_HoneyExtractor = "Bal Süzme Makinesi",
+    Fluid_Name_RawHoney = "Ham Bal",
+}

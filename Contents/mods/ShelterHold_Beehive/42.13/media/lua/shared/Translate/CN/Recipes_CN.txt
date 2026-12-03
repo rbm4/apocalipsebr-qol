@@ -1,0 +1,26 @@
+Recipes_CN = {
+    /* Entity */
+    Hold_HoneyExtractor = "摇蜜机",
+    Hold_Hive = "蜂箱",
+    
+    /* Beehive */
+    Recipe_MakeBeehiveBasicFrame = "制作基础巢框",
+    Recipe_CollectBeeswax = "收集蜂蜡",
+    Recipe_MakeBaitHive = "制作诱蜂箱",
+
+    /* Honey Food */
+    Recipe_PrepareHoneyCake = "制作蜂蜜蛋糕",
+    Recipe_SliceHoneyCake = "切分蜂蜜蛋糕",
+    Recipe_PrepareHoneyMuffins = "制作蜂蜜玛芬蛋糕",
+    Recipe_Get6HoneyMuffins = "取出 6 个蜂蜜玛芬蛋糕",
+    Recipe_MakeHoneyLollipop = "制作蜂蜜棒棒糖",
+    Recipe_MakeHoneyIcecreamCone = "制作蜂蜜甜筒冰淇淋",
+    Recipe_AddHoneyToMeat = "制作蜜汁肉",
+    Recipe_MakeBottleOfHoney = "制作蜂蜜",
+    Recipe_MakeBrownSugar = "制作红糖",
+
+    /* Beeswax */
+    Recipe_MakeCandle = "制作蜡烛",
+    Recipe_MaintenanceWeapon = "维护武器",
+    Recipe_MakeHoneyBandage = "制作蜂蜜绷带",
+}

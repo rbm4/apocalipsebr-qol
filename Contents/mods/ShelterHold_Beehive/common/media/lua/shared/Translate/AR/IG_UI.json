@@ -1,0 +1,10 @@
+{
+    "IGUI_Hold_Beehive_NoBees": "Sin reina",
+    "IGUI_Hold_Beehive_NoQueenBeesFound": "No se ha encontrado ninguna abeja reina",
+    "IGUI_Hold_Beehive_NoHiveFramesFound": "No se ha encontrado ningún cuadro",
+    "IGUI_Hold_Beehive_NoFullFrameFound": "No se ha encontrado ningún cuadro válido",
+    "IGUI_Hold_Beehive_DisassembleComb": "Desmontar panal silvestre",
+    "IGUI_Hold_Beehive_AddBait": "Agregar carnada a la colmena de carnada",
+    "IGUI_Hold_BeeswaxMaintenanceSuccess": "Tratamiento con cera exitoso: una reparación previa menos.",
+    "IGUI_Hold_BeeswaxMaintenanceFailure": "Falló el tratamiento con cera: no se redujo ninguna reparación."
+}

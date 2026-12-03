@@ -1,0 +1,8 @@
+IGUI_EN = {
+   IGUI_Hold_Beehive_NoBees = "Fără regină",
+   IGUI_Hold_Beehive_NoQueenBeesFound = "Nu s-a găsit nicio regină de albine",
+   IGUI_Hold_Beehive_NoHiveFramesFound = "Nu s-a găsit nicio ramă",
+   IGUI_Hold_Beehive_NoFullFrameFound = "Nu s-a găsit nicio ramă compatibilă",
+   IGUI_Hold_Beehive_DisassembleComb = "Dezasamblează fagurele sălbatic",
+   IGUI_Hold_Beehive_AddBait = "Adaugă Momeală în stupul-momeală",
+}

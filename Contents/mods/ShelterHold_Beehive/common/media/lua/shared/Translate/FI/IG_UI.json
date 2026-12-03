@@ -1,0 +1,10 @@
+{
+    "IGUI_Hold_Beehive_NoBees": "Ei kuningatarta",
+    "IGUI_Hold_Beehive_NoQueenBeesFound": "Mehiläiskuningatarta ei löytynyt",
+    "IGUI_Hold_Beehive_NoHiveFramesFound": "Kehystä ei löytynyt",
+    "IGUI_Hold_Beehive_NoFullFrameFound": "Sopivaa kehystä ei löytynyt",
+    "IGUI_Hold_Beehive_DisassembleComb": "Pura villi hunajakenno",
+    "IGUI_Hold_Beehive_AddBait": "Lisää syötti houkutuspesään",
+    "IGUI_Hold_BeeswaxMaintenanceSuccess": "Vahakäsittely onnistui: yksi aiempi korjaus poistettu.",
+    "IGUI_Hold_BeeswaxMaintenanceFailure": "Vahakäsittely epäonnistui: korjausmäärä ei muuttunut."
+}

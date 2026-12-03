@@ -1,0 +1,182 @@
+module Hold
+{
+    imports
+    {
+        Base
+    }
+
+    /* Bees */
+
+    item Zombee
+    {
+        DisplayName  = Zombee Queen,
+        DisplayCategory = Bug,
+        ItemType = base:food,
+        Icon  = ZomBee,
+        Weight  = 0.05,
+        HungerChange = -1.0,
+        UnhappyChange = 20,
+        Calories = 50.0,
+        Carbohydrates = 0.0,
+        Lipids = 0.1,
+        Proteins = 0.5,
+        FoodType = Insect,
+        Tooltip = Tooltip_Beehive_Zombee,
+	    WorldStaticModel = WorkerBee,
+    }
+
+    item Honeybee
+    {
+        DisplayName  = Honeybee Queen,
+        DisplayCategory = Bug,
+        ItemType = base:food,
+        Icon  = QueenBee,
+        Weight  = 0.05,
+        HungerChange = -1.0,
+        UnhappyChange = 20,
+        Calories = 50.0,
+        Carbohydrates = 0.0,
+        Lipids = 0.1,
+        Proteins = 0.5,
+        FoodType = Insect,
+        Tooltip = Tooltip_Beehive_Honeybee,
+	    WorldStaticModel = WorkerBee,
+    }
+
+    item Bumblebee
+    {
+        DisplayName  = Bumblebee Queen,
+        DisplayCategory = Bug,
+        ItemType = base:food,
+        Icon  = BumbleBee,
+        Weight  = 0.05,
+        HungerChange = -1.0,
+        UnhappyChange = 20,
+        Calories = 50.0,
+        Carbohydrates = 0.0,
+        Lipids = 0.1,
+        Proteins = 0.5,
+        FoodType = Insect,
+        Tooltip = Tooltip_Beehive_Bumblebee,
+        WorldStaticModel = WorkerBee,
+    }
+
+    item BaitHive
+    {
+        DisplayCategory = Trapping,
+        ItemType = base:normal,
+        Weight = 5.0,
+        Icon = BaitHive,
+        Tooltip = Tooltip_Beehive_BaitHive,
+        Trap = true,
+    }
+
+    /* Beehive Frame */
+
+	item HiveFrame_Basic
+	{
+		ItemType = base:drainable,
+		Icon 				= HiveFrameEmpty,
+		Weight 				= 3,
+		WeightEmpty 		= 1,
+		DisplayName 		= BasicHiveFrame,
+		displayCategory 	= Gardening,
+		UseDelta 			= 0.001,
+		UseWhileEquipped 	= FALSE,
+		cantBeConsolided 	= TRUE,
+		KeepOnDeplete 		= TRUE,
+		WorldStaticModel 	= HiveFrameEmpty,
+        Tooltip = Tooltip_Beehive_HiveFrame,
+	}
+
+	item HiveFrame_Wax
+	{
+		ItemType = base:drainable,
+		Icon 				= HiveFrameWax,
+		Weight 				= 3,
+		WeightEmpty 		= 1,
+		DisplayName 		= HiveFrameWithWax,
+		displayCategory 	= Gardening,
+		UseDelta 			= 0.001,
+		UseWhileEquipped 	= FALSE,
+		cantBeConsolided 	= TRUE,
+		KeepOnDeplete 		= TRUE,
+		WorldStaticModel 	= HiveFrameWax,
+
+	}
+
+	item HiveFrame_Full
+	{
+		ItemType = base:drainable,
+		Icon 				= HiveFrameFull,
+		Weight 				= 3,
+		WeightEmpty 		= 1,
+		DisplayName 		= HiveFrameFull,
+		displayCategory 	= Gardening,
+		UseDelta 			= 0.001,
+		UseWhileEquipped 	= FALSE,
+		cantBeConsolided 	= TRUE,
+		KeepOnDeplete 		= TRUE,
+		WorldStaticModel 	= HiveFrameFull,
+
+	}
+
+    /* Product */
+
+	item Beeswax
+	{
+		DisplayCategory  = Material,
+		ItemType = base:normal,
+		Icon  = BeeWax,
+		Weight  = 0.3,
+		WorldStaticModel = Beeswax,
+	}
+
+	item WildHoneyComb
+	{
+		DisplayCategory  = Material,
+		ItemType = base:normal,
+		Icon  = WildHoneyComb,
+		Weight  = 1.0,
+        Tooltip = Tooltip_Beehive_WildHoneyComb,
+		WorldStaticModel = WildHoneyComb,
+	}
+
+    fluid RawHoney
+    {
+        ColorReference = Khaki,
+        DisplayName = Fluid_Name_RawHoney,
+        Categories
+        {
+            Beverage,
+        }
+        Properties
+        {
+            fatigueChange = 0.0,
+            HungerChange = -40.0,
+            StressChange = 0.0,
+            ThirstChange = 0.0,
+            UnhappyChange = 0.0,
+            Calories = 1320.0,
+            Carbohydrates = 374.0,
+            Lipids = 0.0,
+            Proteins = 0.0,
+        }
+    }
+
+    /* Book */
+    item BeeKeeperMag
+    {
+        DisplayCategory = Literature,
+        ItemType = base:literature,
+        Weight = 0.5,
+        Icon = BeeKeeperMag,
+        BoredomChange = -20,
+        StressChange = -15,
+        StaticModel = Magazine,
+        WorldStaticModel = WeaponMag1,
+        magazine_subject = base:hobby,
+        Tags = base:magazine,
+        OnCreate = ItemCodeOnCreate.onCreateSubjectMagazine,
+    }
+}

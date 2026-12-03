@@ -1,0 +1,10 @@
+{
+    "IGUI_Hold_Beehive_NoBees": "여왕벌 없음",
+    "IGUI_Hold_Beehive_NoQueenBeesFound": "여왕벌을 찾지 못함",
+    "IGUI_Hold_Beehive_NoHiveFramesFound": "벌통 틀을 찾지 못함",
+    "IGUI_Hold_Beehive_NoFullFrameFound": "사용 가능한 틀을 찾지 못함",
+    "IGUI_Hold_Beehive_DisassembleComb": "야생 벌집 분해",
+    "IGUI_Hold_Beehive_AddBait": "유인 벌통에 미끼 추가",
+    "IGUI_Hold_BeeswaxMaintenanceSuccess": "밀랍 관리 성공: 이전 수리 횟수가 1 감소했습니다.",
+    "IGUI_Hold_BeeswaxMaintenanceFailure": "밀랍 관리 실패: 수리 횟수가 변경되지 않았습니다."
+}

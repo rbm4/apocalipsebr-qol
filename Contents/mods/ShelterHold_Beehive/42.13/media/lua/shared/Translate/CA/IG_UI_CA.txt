@@ -1,0 +1,8 @@
+IGUI_EN = {
+   IGUI_Hold_Beehive_NoBees = "Sense reina",
+   IGUI_Hold_Beehive_NoQueenBeesFound = "No s'ha trobat cap abella reina",
+   IGUI_Hold_Beehive_NoHiveFramesFound = "No s'ha trobat cap quadre de rusc",
+   IGUI_Hold_Beehive_NoFullFrameFound = "No s'ha trobat cap quadre vàlid",
+   IGUI_Hold_Beehive_DisassembleComb = "Desmuntar bresca salvatge",
+   IGUI_Hold_Beehive_AddBait = "Afegir esquer al rusc esquer",
+}

@@ -1,0 +1,23 @@
+{
+    "Sandbox_ShelterHoldBeehive": "ShelterHold: Beehive",
+    "Sandbox_ShelterHoldBeehive_EnableZombees": "Salli zombimehiläiset",
+    "Sandbox_ShelterHoldBeehive_EnableZombees_tooltip": "Sallii zombimehiläisten löytymisen luonnonkeräilyssä ja villejä hunajakennoja purettaessa. Jos pois käytöstä, olemassa olevat zombimehiläiset säilyvät tallennusyhteensopivuuden vuoksi, mutta poistamisen jälkeen niitä ei voi laittaa takaisin pesään.",
+    "Sandbox_ShelterHoldBeehive_EnableBeeStingPain": "Ota mehiläisenpiston kipu käyttöön",
+    "Sandbox_ShelterHoldBeehive_EnableBeeStingPain_tooltip": "Kun käytössä, mehiläisenpisto aiheuttaa pienen naarmun lisäksi tilapäistä kipua loukkaantuneeseen ruumiinosaan. Poistaminen käytöstä ei muuta piston todennäköisyyttä, naarmuja, ääntä, vaatesuojausta tai muita pistosääntöjä. Oletus: käytössä.",
+    "Sandbox_ShelterHoldBeehive_HideInvalidBaitHiveBaits": "Piilota houkutuspesän kelpaamattomat syötit",
+    "Sandbox_ShelterHoldBeehive_HideInvalidBaitHiveBaits_tooltip": "Kun käytössä, Houkutuspesä > Lisää syötti näyttää vain villin hunajakennon houkuttelevat syötit: hunaja, mehiläisvaha, sokeri, ruskea sokeri, sokeripalat ja sokeripaketti. Oletuksena pois käytöstä tavallisen ansavalikon toiminnan säilyttämiseksi.",
+    "Sandbox_ShelterHoldBeehive_HoneybeeMinTemperature": "Tarhamehiläisen vähimmäistyöskentelylämpötila (°C)",
+    "Sandbox_ShelterHoldBeehive_HoneybeeMinTemperature_tooltip": "Pesän ruudun paikallinen ilman vähimmäislämpötila, jossa tarhamehiläiskuningattaret tuottavat hunajaa. Oletus: 12 °C.",
+    "Sandbox_ShelterHoldBeehive_HoneybeeMaxTemperature": "Tarhamehiläisen enimmäistyöskentelylämpötila (°C)",
+    "Sandbox_ShelterHoldBeehive_HoneybeeMaxTemperature_tooltip": "Pesän ruudun paikallinen ilman enimmäislämpötila, jossa tarhamehiläiskuningattaret tuottavat hunajaa. Oletus: 32 °C.",
+    "Sandbox_ShelterHoldBeehive_BumblebeeMinTemperature": "Kimalaisen vähimmäistyöskentelylämpötila (°C)",
+    "Sandbox_ShelterHoldBeehive_BumblebeeMinTemperature_tooltip": "Pesän ruudun paikallinen ilman vähimmäislämpötila kimalaiskuningattarille. Kimalaiset sietävät laajemman alueen. Oletus: 5 °C.",
+    "Sandbox_ShelterHoldBeehive_BumblebeeMaxTemperature": "Kimalaisen enimmäistyöskentelylämpötila (°C)",
+    "Sandbox_ShelterHoldBeehive_BumblebeeMaxTemperature_tooltip": "Pesän ruudun paikallinen ilman enimmäislämpötila kimalaiskuningattarille. Kimalaiset sietävät laajemman alueen. Oletus: 35 °C.",
+    "Sandbox_ShelterHoldBeehive_HoneyProductionSpeedMultiplier": "Hunajantuotannon nopeuskerroin",
+    "Sandbox_ShelterHoldBeehive_HoneyProductionSpeedMultiplier_tooltip": "Kertoo kehysten hunajantuotantonopeuden kuningatar-, kehys-, vuodenaika- ja sisä/ulkomuokkainten jälkeen. Oletus: 1.0x.",
+    "Sandbox_ShelterHoldBeehive_PlantGrowthBoostRadius": "Kasvien kasvubonuksen säde",
+    "Sandbox_ShelterHoldBeehive_PlantGrowthBoostRadius_tooltip": "Pesän ympärillä olevien ruutujen säde, johon päivittäinen kasvubonus vaikuttaa. Oletus: 2 ruutua, alue 5x5.",
+    "Sandbox_ShelterHoldBeehive_BeeForagingAbundanceMultiplier": "Mehiläisten luonnonkeräilyn runsauskerroin",
+    "Sandbox_ShelterHoldBeehive_BeeForagingAbundanceMultiplier_tooltip": "Kertoo biomien runsauspainot tarhamehiläis-, kimalais- ja zombimehiläiskuningattarille sekä villeille hunajakennoille luonnonkeräilyssä. Ei muuta houkutuspesän saalistodennäköisyyttä. Oletus: 1.0x."
+}

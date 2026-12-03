@@ -1,0 +1,44 @@
+Tooltip_CA = {
+	/* UI */
+	Tooltip_Beehive_NeedBee = "Falta una reina",
+	Tooltip_Beehive_NeedBeeInfo = "El rusc necessita una abella reina per funcionar.",
+	Tooltip_Beehive_BadWeather = "Mal temps",
+	Tooltip_Beehive_TooCold = "Massa fred",
+	Tooltip_Beehive_TooHot = "Massa calor",
+	Tooltip_Beehive_StopWorkingInfo = "Les abelles deixaran de treballar.",
+	Tooltip_Beehive_WorkingFine = "Tot bé",
+	Tooltip_Beehive_WorkingFineInfo = "Tot sembla preparat per funcionar.",
+	Tooltip_Beehive_isNight = "Nit",
+	Tooltip_Beehive_isNightInfo = "És hora que les abelles dormin.",
+	Tooltip_Beehive_Indoor = "Interior",
+	Tooltip_Beehive_IndoorInfo = "L'eficiència es redueix a la meitat.",
+	Tooltip_Beehive_Zombee = "No t'infectaran.<br>No dormen i no els afecten la temperatura ni el mal temps.<br>Però produeixen menys.",
+	Tooltip_Beehive_Bumblebee = "Una abella molt treballadora.<br>El seu cos gran li dona una gran tolerància a la temperatura,<br>però també consumeix més energia.",
+	Tooltip_Beehive_Honeybee = "El tipus d'abella més comú.<br>Necessita dormir a la nit<br>i li afecten la temperatura i el temps.",
+	Tooltip_Beehive_BaitHive = "Fes servir mel, cera d'abella o sucre com a esquer<br>per atreure una colònia salvatge i obtenir una bresca salvatge.<br>Funciona de dia, com les trampes del joc base, mentre ets lluny de la zona.",
+	Tooltip_Beehive_HiveFrame = "Component del rusc.<br>Com més quadres hi hagi, més ràpid produeix mel.",
+	Tooltip_Beehive_WildHoneyComb = "Vegem què hi ha dins.",
+
+	Tooltip_Beehive_AffectedByTime = "Les abelles dormen a la nit.",
+	Tooltip_Beehive_NotAffectedByTime = "Les abelles continuen despertes a la nit.",
+	Tooltip_Beehive_AffectedByWeather = "Les abelles deixen de treballar amb mal temps.",
+	Tooltip_Beehive_NotAffectedByWeather = "Les abelles continuen treballant fins i tot amb mal temps.",
+	Tooltip_Beehive_AffectedByTemperature = "Les abelles deixen de treballar si fa massa fred o calor.",
+	Tooltip_Beehive_NotAffectedByTemperature = "Les abelles continuen treballant malgrat temperatures incòmodes.",
+	Tooltip_Beehive_NearbyPlants = "Cultius propers: %1",
+	Tooltip_Beehive_PlantBoostInfo = "Dona una petita bonificació de creixement als cultius en una àrea de %1 x %1.",
+
+	Tooltip_HoneyExtractor_WouldDamaged = "Els quadres poden quedar danyats durant l'extracció.",
+	Tooltip_HoneyExtractor_ExtractDetail = "Per cada quadre ple: 1.5 L de mel crua.",
+	Tooltip_Beehive_DisassembleComb = "Pot donar aleatòriament abelles, cera d'abella o mel.",
+	Tooltip_Beehive_BuildBeehive = "Construcció adequada per criar abelles i produir productes apícoles.",
+	Tooltip_Beehive_HoneyExtractor = "Permet extreure mel dels quadres del rusc.",
+
+	/* Tutorial */
+
+	/* Recipe */
+	Tooltip_HoldRecipe_MakeBeehiveBasicFrame = "Fabrica un quadre bàsic per al rusc<br>perquè les abelles hi recullin mel.",
+	Tooltip_HoldRecipe_CollectBeeswax = "Avís:<br>Es perdrà tot el progrés de mel.",
+	Tooltip_HoldRecipe_UseWaxMaintenanceWeapon = "Possibilitat de restaurar un ús de reparació de determinades armes.",
+	Tooltip_HoldRecipe_HoneyBandage = "Es manté net més temps que altres embenats.",
+}

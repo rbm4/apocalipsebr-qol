@@ -1,0 +1,10 @@
+{
+    "IGUI_Hold_Beehive_NoBees": "Нет матки",
+    "IGUI_Hold_Beehive_NoQueenBeesFound": "Пчелиная матка не найдена",
+    "IGUI_Hold_Beehive_NoHiveFramesFound": "Рамка улья не найдена",
+    "IGUI_Hold_Beehive_NoFullFrameFound": "Подходящая рамка не найдена",
+    "IGUI_Hold_Beehive_DisassembleComb": "Разобрать дикие соты",
+    "IGUI_Hold_Beehive_AddBait": "Добавить наживку в улей-приманку",
+    "IGUI_Hold_BeeswaxMaintenanceSuccess": "Обработка воском удалась: на один предыдущий ремонт меньше.",
+    "IGUI_Hold_BeeswaxMaintenanceFailure": "Обработка воском не удалась: число ремонтов не изменилось."
+}

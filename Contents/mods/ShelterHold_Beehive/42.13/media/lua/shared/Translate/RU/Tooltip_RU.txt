@@ -1,0 +1,44 @@
+Tooltip_RU = {
+	/* UI */
+	Tooltip_Beehive_NeedBee = "Нет матки",
+	Tooltip_Beehive_NeedBeeInfo = "Для работы улья в нём должна быть пчелиная матка.",
+	Tooltip_Beehive_BadWeather = "Плохая погода",
+	Tooltip_Beehive_TooCold = "Слишком холодно",
+	Tooltip_Beehive_TooHot = "Слишком жарко",
+	Tooltip_Beehive_StopWorkingInfo = "Пчёлы перестанут работать.",
+	Tooltip_Beehive_WorkingFine = "Всё хорошо",
+	Tooltip_Beehive_WorkingFineInfo = "Всё готово к работе.",
+	Tooltip_Beehive_isNight = "Ночь",
+	Tooltip_Beehive_isNightInfo = "Пчёлам пора спать.",
+	Tooltip_Beehive_Indoor = "В помещении",
+	Tooltip_Beehive_IndoorInfo = "Эффективность снижается вдвое.",
+	Tooltip_Beehive_Zombee = "Они не заразят вас.<br>Они не спят и игнорируют температуру и плохую погоду.<br>Но производят меньше.",
+	Tooltip_Beehive_Bumblebee = "Очень трудолюбивая пчела.<br>Крупное тело позволяет переносить более широкий диапазон температур,<br>но требует больше энергии.",
+	Tooltip_Beehive_Honeybee = "Самый распространённый вид пчёл.<br>Ночью ей нужно спать,<br>а температура и погода влияют на её работу.",
+	Tooltip_Beehive_BaitHive = "Используйте мёд, пчелиный воск или сахар как приманку,<br>чтобы привлечь дикий рой и получить дикие соты.<br>Работает днём как обычные ловушки, пока вы находитесь вдали от зоны.",
+	Tooltip_Beehive_HiveFrame = "Часть улья.<br>Чем больше рамок, тем быстрее производится мёд.",
+	Tooltip_Beehive_WildHoneyComb = "Посмотрим, что внутри.",
+
+	Tooltip_Beehive_AffectedByTime = "Пчёлы спят ночью.",
+	Tooltip_Beehive_NotAffectedByTime = "Пчёлы остаются активными ночью.",
+	Tooltip_Beehive_AffectedByWeather = "Пчёлы прекращают работу в плохую погоду.",
+	Tooltip_Beehive_NotAffectedByWeather = "Пчёлы продолжают работать даже в плохую погоду.",
+	Tooltip_Beehive_AffectedByTemperature = "Пчёлы прекращают работу при слишком высокой или низкой температуре.",
+	Tooltip_Beehive_NotAffectedByTemperature = "Пчёлы продолжают работать несмотря на некомфортную температуру.",
+	Tooltip_Beehive_NearbyPlants = "Культуры рядом: %1",
+	Tooltip_Beehive_PlantBoostInfo = "Даёт небольшой бонус роста культурам в области %1 x %1.",
+
+	Tooltip_HoneyExtractor_WouldDamaged = "Рамки могут повредиться при откачке.",
+	Tooltip_HoneyExtractor_ExtractDetail = "С полной рамки: 1.5 л сырого мёда.",
+	Tooltip_Beehive_DisassembleComb = "Может случайно дать пчёл, пчелиный воск или мёд.",
+	Tooltip_Beehive_BuildBeehive = "Постройка для содержания пчёл и производства продуктов пчеловодства.",
+	Tooltip_Beehive_HoneyExtractor = "Позволяет откачивать мёд из рамок улья.",
+
+	/* Tutorial */
+
+	/* Recipe */
+	Tooltip_HoldRecipe_MakeBeehiveBasicFrame = "Сделайте базовую рамку для улья,<br>чтобы пчёлы могли собирать мёд.",
+	Tooltip_HoldRecipe_CollectBeeswax = "Внимание:<br>Весь прогресс мёда будет потерян.",
+	Tooltip_HoldRecipe_UseWaxMaintenanceWeapon = "Шанс восстановить одно использование ремонта для некоторых видов оружия.",
+	Tooltip_HoldRecipe_HoneyBandage = "Остаётся чистым дольше других бинтов.",
+}

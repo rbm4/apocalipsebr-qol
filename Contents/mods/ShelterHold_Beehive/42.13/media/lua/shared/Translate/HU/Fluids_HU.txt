@@ -1,0 +1,4 @@
+Fluids_HU = {
+    Fluid_Container_HoneyExtractor = "Mézpergető",
+    Fluid_Name_RawHoney = "Nyers méz",
+}
