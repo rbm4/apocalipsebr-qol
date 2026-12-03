@@ -1,0 +1,65 @@
+/* Ammo Maker by STIMP_TM */
+
+module Base {
+
+	xuiSkin default
+	{
+		entity ES_ammomaker_NitreBed
+		{
+			LuaWindowClass  = ISEntityWindow,
+			DisplayName     = NitreBed,
+			Icon            = Build_ammomaker_NitreBed,
+		}
+	}
+
+    entity ammomaker_NitreBed
+    {
+        component UiConfig
+        {
+            xuiSkin         = default,
+            entityStyle     = ES_ammomaker_NitreBed,
+            uiEnabled       = false,
+        }
+
+        component SpriteConfig
+        {
+            canBePadlocked  = false,
+            OnCreate        = BuildRecipeCode.nitreBed.OnCreate,
+            face S
+            {
+                layer
+                {
+                    row = ammomaker_tilesheet_0_8,
+                    row = ammomaker_tilesheet_0_9,
+                }
+            }
+            face E
+            {
+                layer
+                {
+                    row = ammomaker_tilesheet_0_10 ammomaker_tilesheet_0_11,
+                }
+            }
+        }
+        
+        component CraftRecipe
+        {
+            timedAction     = BuildWoodenStructureMedium,
+            time            = 100,
+            SkillRequired   = Woodwork:4,
+            xpAward         = Woodwork:40,
+            category        = AmmoMaker,
+            tags            = carpentry,
+            ToolTip         = Tooltip_Craft_NitreBed,
+            inputs
+            {
+                item 1 tags[Hammer] mode:keep flags[Prop1;MayDegradeVeryLight],
+                item 1 tags[Saw;CrudeSaw] mode:keep flags[MayDegradeLight],
+                item 1 tags[Digplow] mode:keep flags[MayDegradeLight],
+                item 4 [Base.Plank],
+                item 4 [Base.TreeBranch2],
+                item 4 [Base.Nails],
+            }
+        }
+    }
+}

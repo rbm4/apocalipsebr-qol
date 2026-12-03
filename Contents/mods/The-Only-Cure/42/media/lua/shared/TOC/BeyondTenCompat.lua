@@ -84,6 +84,25 @@ function BeyondTenCompat.GetEffectiveLevel(character, perkName)
     return ToNumber(character:getPerkLevel(perk), 0)
 end
 
+function BeyondTenCompat.GetDoctorMasteryRank(character)
+    if character:getPerkLevel(Perks.Doctor) < 10 then return 0 end
+
+    local rank
+    if isServer() and type(ApocBRGetMasteryRank) == "function" then
+        rank = ApocBRGetMasteryRank(character, "Doctor")
+    else
+        local BT = GetBeyondTen()
+        if BT and type(BT.GetMasteryRanks) == "function" then
+            rank = BT.GetMasteryRanks(character, Perks.Doctor)
+        end
+    end
+    return math.max(0, math.min(10, ToNumber(rank, 0)))
+end
+
+function BeyondTenCompat.AdjustDoctorDuration(duration, masteryRank)
+    return math.max(1, duration * (1 - 0.05 * masteryRank))
+end
+
 function BeyondTenCompat.AddXP(character, perkName, amount)
     local perk = BeyondTenCompat.GetPerk(perkName)
     amount = ToNumber(amount)

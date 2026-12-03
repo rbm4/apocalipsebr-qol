@@ -23,7 +23,6 @@ local function getState(player)
             active = {},
             applyingNative = {},
             scanTimer = 0,
-            requestedSync = false,
             restoreAfterSave = false,
         }
         Client._players[player] = state
@@ -137,11 +136,10 @@ end
 
 function Client.InitializePlayer(player)
     if not player or not isLocalPlayer(player) then return end
-    local state = getState(player)
-    Client.ScanPlayer(player, true)
-    if isClient() and not state.requestedSync then
-        state.requestedSync = true
+    if isClient() then
         BeyondTenClientController.RequestSync(player)
+    else
+        Client.ScanPlayer(player, true)
     end
 end
 
@@ -192,7 +190,10 @@ end
 
 function Client.OnPlayerUpdate(player)
     if not player or not isLocalPlayer(player) then return end
-    BeyondTenClientController.RequestSync(player)
+    if isClient() then
+        BeyondTenClientController.RequestSync(player)
+        return
+    end
     local state = getState(player)
     pollActivePerks(player, state)
     state.scanTimer = state.scanTimer + 1
@@ -230,7 +231,7 @@ end
 
 function Client.ApplyFullSync(player, perks)
     BT.ImportXP(player, perks, true)
-    Client.ScanPlayer(player, true)
+    if not isClient() then Client.ScanPlayer(player, true) end
 end
 
 function Client.ApplyPerkSync(player, id, value)
@@ -243,6 +244,7 @@ function Client.ApplyPerkSync(player, id, value)
 end
 
 local function installPassiveProtection()
+    if isClient() then return end
     if not xpUpdate or type(xpUpdate.checkForLosingLevel) ~= "function" then return end
     if xpUpdate._BeyondTenB42OriginalCheckForLosingLevel then return end
 
@@ -286,8 +288,10 @@ if not Client._eventsInstalled then
     Events.OnCreatePlayer.Add(onCreatePlayer)
     Events.OnGameStart.Add(onGameStart)
     Events.OnPlayerUpdate.Add(Client.OnPlayerUpdate)
-    Events.AddXP.Add(Client.OnAddXP)
-    Events.OnSave.Add(Client.OnSave)
+    if not isClient() then
+        Events.AddXP.Add(Client.OnAddXP)
+        Events.OnSave.Add(Client.OnSave)
+    end
 end
 
 installPassiveProtection()

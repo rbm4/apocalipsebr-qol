@@ -1,0 +1,378 @@
+{
+
+"_AM_Sandbox_comment_0": "PAGES",
+
+	"Sandbox_ammomakerOptions": "Ammo Maker Options",
+	"Sandbox_ammomakerLoot": "Ammo Maker Loot",
+
+"_AM_Sandbox_comment_1": "GENERAL OPTIONS",
+
+	"Sandbox_ammomaker_Primers": "Activate Primers",
+	"Sandbox_ammomaker_Primers_tooltip": "Activate primers as additional ammo component and full process tree to produce them",
+
+"_AM_Sandbox_comment_2": "CRAFTING OPTIONS",
+
+	"Sandbox_ammomaker_CraftingSpeed": "Crafting Speed",
+	"Sandbox_ammomaker_CraftingSpeed_tooltip": "Adjust crafting speed for all Ammo Maker recipes",
+
+	"Sandbox_ammomaker_ProduceAmmoBulkSize": "Produce Ammo Bulk Size",
+	"Sandbox_ammomaker_ProduceAmmoBulkSize_tooltip": "Bulk size for produce ammo recipes (reloading press)",
+
+	"Sandbox_ammomaker_DisassembleAmmoBulkSize": "Disassemble Ammo Bulk Size",
+	"Sandbox_ammomaker_DisassembleAmmoBulkSize_tooltip": "Bulk size for disassemble ammo bulk recipe (reloading press)",
+
+	"Sandbox_ammomaker_MakePrimerBulkSize": "Make Primer Bulk Size",
+	"Sandbox_ammomaker_MakePrimerBulkSize_tooltip": "Bulk size for make primer recipe",
+
+	"Sandbox_ammomaker_NitreYield": "Nitre Yield",
+	"Sandbox_ammomaker_NitreYield_tooltip": "Nitre per pot of bird excrement",
+
+"_AM_Sandbox_comment_3": "BIRD FEEDER OPTIONS",
+
+	"Sandbox_ammomaker_BirdExYield": "Bird Excrement Yield",
+	"Sandbox_ammomaker_BirdExYield_tooltip": "Bird excrement yield per 20g of seed and insect items (bird feeder)",
+
+"_AM_Sandbox_comment_4": "NITRE BED OPTIONS",
+
+	"Sandbox_ammomaker_NitreBedDays": "Nitre Bed Days",
+	"Sandbox_ammomaker_NitreBedDays_tooltip": "Days until nitre-rich material decomposes into nitre (nitre bed)",
+
+	"Sandbox_ammomaker_NitreBedYield": "Nitre Bed Yield",
+	"Sandbox_ammomaker_NitreBedYield_tooltip": "Multiplier for the amount of nitre produced (nitre bed)",
+
+"_AM_Sandbox_comment_5": "FORAGING OPTIONS",
+
+	"Sandbox_ammomaker_BirdExSpawnMin": "Bird Excrement Spawn Min",
+	"Sandbox_ammomaker_BirdExSpawnMin_tooltip": "Minimum spawn amount per pile (foraging)",
+
+	"Sandbox_ammomaker_BirdExSpawnMax": "Bird Excrement Spawn Max",
+	"Sandbox_ammomaker_BirdExSpawnMax_tooltip": "Maximum spawn amount per pile (foraging)",
+
+	"Sandbox_ammomaker_BirdFeatherSpawnMin": "Bird Feather Spawn Min",
+	"Sandbox_ammomaker_BirdFeatherSpawnMin_tooltip": "Minimum spawn amount per pile (foraging)",
+
+	"Sandbox_ammomaker_BirdFeatherSpawnMax": "Bird Feather Spawn Max",
+	"Sandbox_ammomaker_BirdFeatherSpawnMax_tooltip": "Maximum spawn amount per pile (foraging)",
+
+	"Sandbox_ammomaker_CasingsSpawnMin": "Casings Spawn Min",
+	"Sandbox_ammomaker_CasingsSpawnMin_tooltip": "Minimum spawn amount per stack (foraging)",
+
+	"Sandbox_ammomaker_CasingsSpawnMax": "Casings Spawn Max",
+	"Sandbox_ammomaker_CasingsSpawnMax_tooltip": "Maximum spawn amount per stack (foraging)",
+
+"_AM_Sandbox_comment_6": "CASINGS OPTIONS",
+
+	"Sandbox_ammomaker_DroppedCasingsLifetime": "Dropped Casings Lifetime",
+	"Sandbox_ammomaker_DroppedCasingsLifetime_tooltip": "Hours until dropped casings are removed (0: Never remove them)",
+
+	"Sandbox_ammomaker_OldCasingsPercentage": "Old Casings Percentage",
+	"Sandbox_ammomaker_OldCasingsPercentage_tooltip": "Percentage of old casings returned when firing regular firearms or reloading revolvers and break-action firearms",
+
+	"Sandbox_ammomaker_DropCasingsReload": "Drop Casings Reload",
+	"Sandbox_ammomaker_DropCasingsReload_tooltip": "Drops casings on ground when reloading revolvers or break-action firearms instead of adding them to player inventory",
+
+	"Sandbox_ammomaker_CasingModelsCalibre": "Casing Models Calibre",
+	"Sandbox_ammomaker_CasingModelsCalibre_tooltip": "Uses calibre specific world models for ejected casings instead of calibre class models",
+
+	"Sandbox_ammomaker_CasingIconsCalibre": "Casing Icons Calibre",
+	"Sandbox_ammomaker_CasingIconsCalibre_tooltip": "Uses calibre specific item icons for ejected casings instead of calibre class icons",
+
+"_AM_Sandbox_comment_7": "TWEAKS OPTIONS",
+
+	"Sandbox_ammomaker_CollectAdditionalSeeds": "Collect Additional Seeds",
+	"Sandbox_ammomaker_CollectAdditionalSeeds_tooltip": "Adds additional seeds to the player inventory when using the collect seeds recipe from the base game",
+
+	"Sandbox_ammomaker_BrassDoorknobs": "Brass Doorknobs",
+	"Sandbox_ammomaker_BrassDoorknobs_tooltip": "Consider base game doorknobs as brass and adjust doorknob forge recipe accordingly",
+
+	"Sandbox_ammomaker_AllowConvertRecipes": "Allow Convert Recipes",
+	"Sandbox_ammomaker_AllowConvertRecipes_tooltip": "Allow ammo conversion recipes of supported mods",
+
+	"Sandbox_ammomaker_ShowHiddenRecipes": "Show Hidden Recipes",
+	"Sandbox_ammomaker_ShowHiddenRecipes_tooltip": "Shows inactive recipes as N/A in the crafting menu",
+
+"_AM_Sandbox_comment_8": "LOOT",
+
+	"Sandbox_ammomaker_SpawnRecipeMagazines": "Spawn Recipe Magazines",
+	"Sandbox_ammomaker_SpawnRecipeMagazines_tooltip": "Add recipe magazines to the Ammo Maker loot distribution (doesn't affect base game loot)",
+
+	"Sandbox_ammomaker_SpawnRegularAmmoParts": "Spawn Regular Ammo Parts",
+	"Sandbox_ammomaker_SpawnRegularAmmoParts_tooltip": "Add regular ammo parts to the Ammo Maker loot distribution (doesn't affect base game loot)",
+
+	"Sandbox_ammomaker_SpawnBoxedAmmoParts": "Spawn Boxed Ammo Parts",
+	"Sandbox_ammomaker_SpawnBoxedAmmoParts_tooltip": "Add boxed ammo parts to the Ammo Maker loot distribution (doesn't affect base game loot)",
+
+	"Sandbox_ammomaker_SpawnOldAmmoParts": "Spawn Old Ammo Parts",
+	"Sandbox_ammomaker_SpawnOldAmmoParts_tooltip": "Add old ammo parts to the Ammo Maker loot distribution (doesn't affect base game loot)",
+
+	"Sandbox_ammomaker_SpawnBaggedAmmoParts": "Spawn Bagged Ammo Parts",
+	"Sandbox_ammomaker_SpawnBaggedAmmoParts_tooltip": "Add bagged ammo parts to the Ammo Maker loot distribution (doesn't affect base game loot)",
+
+	"Sandbox_ammomaker_SpawnMilitaryAmmoParts": "Spawn Military Ammo Parts",
+	"Sandbox_ammomaker_SpawnMilitaryAmmoParts_tooltip": "Add military ammo parts to the Ammo Maker loot distribution (doesn't affect base game loot)",
+
+"_AM_Sandbox_comment_9": "ARMYSTORAGE MILITARY AMMO PARTS",
+
+	"Sandbox_ammomaker_RollsMilitaryArmystorage": "Army Storage Military Rolls",
+	"Sandbox_ammomaker_RollsMilitaryArmystorage_tooltip": "Number of times the system rolls the dice for military ammo parts in army storage",
+
+	"Sandbox_ammomaker_ChanceMilitaryArmystorage": "Army Storage Military Chance",
+	"Sandbox_ammomaker_ChanceMilitaryArmystorage_tooltip": "Probability for military ammo parts to spawn on each dice roll in army storage",
+
+	"Sandbox_ammomaker_MaxMilitaryArmystorage": "Army Storage Military Max",
+	"Sandbox_ammomaker_MaxMilitaryArmystorage_tooltip": "Maximum count of military ammo parts items that get added on each dice roll in army storage",
+
+"_AM_Sandbox_comment_10": "ARMYSURPLUS MILITARY AMMO PARTS",
+
+	"Sandbox_ammomaker_RollsMilitaryArmysurplus": "Army Surplus Military Rolls",
+	"Sandbox_ammomaker_RollsMilitaryArmysurplus_tooltip": "Number of times the system rolls the dice for military ammo parts in army surplus",
+
+	"Sandbox_ammomaker_ChanceMilitaryArmysurplus": "Army Surplus Military Chance",
+	"Sandbox_ammomaker_ChanceMilitaryArmysurplus_tooltip": "Probability for military ammo parts to spawn on each dice roll in army surplus",
+
+	"Sandbox_ammomaker_MaxMilitaryArmysurplus": "Army Surplus Military Max",
+	"Sandbox_ammomaker_MaxMilitaryArmysurplus_tooltip": "Maximum count of military ammo parts items that get added on each dice roll in army surplus",
+
+"_AM_Sandbox_comment_11": "ARMYTENT OLD AMMO PARTS",
+
+	"Sandbox_ammomaker_RollsOldArmytent": "Army Tent Old Rolls",
+	"Sandbox_ammomaker_RollsOldArmytent_tooltip": "Number of times the system rolls the dice for old ammo parts in army tent",
+
+	"Sandbox_ammomaker_ChanceOldArmytent": "Army Tent Old Chance",
+	"Sandbox_ammomaker_ChanceOldArmytent_tooltip": "Probability for old ammo parts to spawn on each dice roll in army tent",
+
+	"Sandbox_ammomaker_MaxOldArmytent": "Army Tent Old Max",
+	"Sandbox_ammomaker_MaxOldArmytent_tooltip": "Maximum count of old ammo parts items that get added on each dice roll in army tent",
+
+"_AM_Sandbox_comment_12": "GUNSTORAGE REGULAR AMMO PARTS",
+
+	"Sandbox_ammomaker_RollsRegularGunstorage": "Gun Storage Regular Rolls",
+	"Sandbox_ammomaker_RollsRegularGunstorage_tooltip": "Number of times the system rolls the dice for regular ammo parts in gun storage",
+
+	"Sandbox_ammomaker_ChanceRegularGunstorage": "Gun Storage Regular Chance",
+	"Sandbox_ammomaker_ChanceRegularGunstorage_tooltip": "Probability for regular ammo parts to spawn on each dice roll in gun storage",
+
+	"Sandbox_ammomaker_MaxRegularGunstorage": "Gun Storage Regular Max",
+	"Sandbox_ammomaker_MaxRegularGunstorage_tooltip": "Maximum count of regular ammo parts items that get added on each dice roll in gun storage",
+
+"_AM_Sandbox_comment_13": "GUNSTORAGE BOXED AMMO PARTS",
+
+	"Sandbox_ammomaker_RollsBoxGunstorage": "Gun Storage Boxes Rolls",
+	"Sandbox_ammomaker_RollsBoxGunstorage_tooltip": "Number of times the system rolls the dice for boxed ammo parts in gun storage",
+
+	"Sandbox_ammomaker_ChanceBoxGunstorage": "Gun Storage Boxes Chance",
+	"Sandbox_ammomaker_ChanceBoxGunstorage_tooltip": "Probability for boxed ammo parts to spawn on each dice roll in gun storage",
+
+	"Sandbox_ammomaker_MaxBoxGunstorage": "Gun Storage Boxes Max",
+	"Sandbox_ammomaker_MaxBoxGunstorage_tooltip": "Maximum count of boxed ammo parts items that get added on each dice roll in gun storage",
+
+"_AM_Sandbox_comment_14": "GUNSTORAGE OLD AMMO PARTS",
+
+	"Sandbox_ammomaker_RollsOldGunstorage": "Gun Storage Old Rolls",
+	"Sandbox_ammomaker_RollsOldGunstorage_tooltip": "Number of times the system rolls the dice for old ammo parts in gun storage",
+
+	"Sandbox_ammomaker_ChanceOldGunstorage": "Gun Storage Old Chance",
+	"Sandbox_ammomaker_ChanceOldGunstorage_tooltip": "Probability for old ammo parts to spawn on each dice roll in gun storage",
+
+	"Sandbox_ammomaker_MaxOldGunstorage": "Gun Storage Old Max",
+	"Sandbox_ammomaker_MaxOldGunstorage_tooltip": "Maximum count of old ammo parts items that get added on each dice roll in gun storage",
+
+"_AM_Sandbox_comment_15": "GUNSTORAGE BAGGED AMMO PARTS",
+
+	"Sandbox_ammomaker_RollsBagGunstorage": "Gun Storage Bags Rolls",
+	"Sandbox_ammomaker_RollsBagGunstorage_tooltip": "Number of times the system rolls the dice for bagged ammo parts in gun storage",
+
+	"Sandbox_ammomaker_ChanceBagGunstorage": "Gun Storage Bags Chance",
+	"Sandbox_ammomaker_ChanceBagGunstorage_tooltip": "Probability for bagged ammo parts to spawn on each dice roll in gun storage",
+
+	"Sandbox_ammomaker_MaxBagGunstorage": "Gun Storage Bags Max",
+	"Sandbox_ammomaker_MaxBagGunstorage_tooltip": "Maximum count of bagged ammo parts items that get added on each dice roll in gun storage",
+
+"_AM_Sandbox_comment_16": "GUNSTORE REGULAR AMMO PARTS",
+
+	"Sandbox_ammomaker_RollsRegularGunstore": "Gunstore Regular Rolls",
+	"Sandbox_ammomaker_RollsRegularGunstore_tooltip": "Number of times the system rolls the dice for regular ammo parts in gunstore",
+
+	"Sandbox_ammomaker_ChanceRegularGunstore": "Gunstore Regular Chance",
+	"Sandbox_ammomaker_ChanceRegularGunstore_tooltip": "Probability for regular ammo parts to spawn on each dice roll in gunstore",
+
+	"Sandbox_ammomaker_MaxRegularGunstore": "Gunstore Regular Max",
+	"Sandbox_ammomaker_MaxRegularGunstore_tooltip": "Maximum count of regular ammo parts items that get added on each dice roll in gunstore",
+
+"_AM_Sandbox_comment_17": "GUNSTORE BOXED AMMO PARTS",
+
+	"Sandbox_ammomaker_RollsBoxGunstore": "Gunstore Boxes Rolls",
+	"Sandbox_ammomaker_RollsBoxGunstore_tooltip": "Number of times the system rolls the dice for boxed ammo parts in gunstore",
+
+	"Sandbox_ammomaker_ChanceBoxGunstore": "Gunstore Boxes Chance",
+	"Sandbox_ammomaker_ChanceBoxGunstore_tooltip": "Probability for boxed ammo parts to spawn on each dice roll in gunstore",
+
+	"Sandbox_ammomaker_MaxBoxGunstore": "Gunstore Boxes Max",
+	"Sandbox_ammomaker_MaxBoxGunstore_tooltip": "Maximum count of boxed ammo parts items that get added on each dice roll in gunstore",
+
+"_AM_Sandbox_comment_18": "GUNSTORESTORAGE REGULAR AMMO PARTS",
+
+	"Sandbox_ammomaker_RollsRegularGunstorestorage": "Gunstore Storage Regular Rolls",
+	"Sandbox_ammomaker_RollsRegularGunstorestorage_tooltip": "Number of times the system rolls the dice for regular ammo parts in gunstore storage",
+
+	"Sandbox_ammomaker_ChanceRegularGunstorestorage": "Gunstore Storage Regular Chance",
+	"Sandbox_ammomaker_ChanceRegularGunstorestorage_tooltip": "Probability for regular ammo parts to spawn on each dice roll in gunstore storage",
+
+	"Sandbox_ammomaker_MaxRegularGunstorestorage": "Gunstore Storage Regular Max",
+	"Sandbox_ammomaker_MaxRegularGunstorestorage_tooltip": "Maximum count of regular ammo parts items that get added on each dice roll in gunstore storage",
+
+"_AM_Sandbox_comment_19": "GUNSTORESTORAGE BOXED AMMO PARTS",
+
+	"Sandbox_ammomaker_RollsBoxGunstorestorage": "Gunstore Storage Boxes Rolls",
+	"Sandbox_ammomaker_RollsBoxGunstorestorage_tooltip": "Number of times the system rolls the dice for boxed ammo parts in gunstore storage",
+
+	"Sandbox_ammomaker_ChanceBoxGunstorestorage": "Gunstore Storage Boxes Chance",
+	"Sandbox_ammomaker_ChanceBoxGunstorestorage_tooltip": "Probability for boxed ammo parts to spawn on each dice roll in gunstore storage",
+
+	"Sandbox_ammomaker_MaxBoxGunstorestorage": "Gunstore Storage Boxes Max",
+	"Sandbox_ammomaker_MaxBoxGunstorestorage_tooltip": "Maximum count of boxed ammo parts items that get added on each dice roll in gunstore storage",
+
+"_AM_Sandbox_comment_20": "GUNSTORESTORAGE OLD AMMO PARTS",
+
+	"Sandbox_ammomaker_RollsOldGunstorestorage": "Gunstore Storage Old Rolls",
+	"Sandbox_ammomaker_RollsOldGunstorestorage_tooltip": "Number of times the system rolls the dice for old ammo parts in gunstore storage",
+
+	"Sandbox_ammomaker_ChanceOldGunstorestorage": "Gunstore Storage Old Chance",
+	"Sandbox_ammomaker_ChanceOldGunstorestorage_tooltip": "Probability for old ammo parts to spawn on each dice roll in gunstore storage",
+
+	"Sandbox_ammomaker_MaxOldGunstorestorage": "Gunstore Storage Old Max",
+	"Sandbox_ammomaker_MaxOldGunstorestorage_tooltip": "Maximum count of old ammo parts items that get added on each dice roll in gunstore storage",
+
+"_AM_Sandbox_comment_21": "GUNSTORESTORAGE BAGGED AMMO PARTS",
+
+	"Sandbox_ammomaker_RollsBagGunstorestorage": "Gunstore Storage Bags Rolls",
+	"Sandbox_ammomaker_RollsBagGunstorestorage_tooltip": "Number of times the system rolls the dice for bagged ammo parts in gunstore storage",
+
+	"Sandbox_ammomaker_ChanceBagGunstorestorage": "Gunstore Storage Bags Chance",
+	"Sandbox_ammomaker_ChanceBagGunstorestorage_tooltip": "Probability for bagged ammo parts to spawn on each dice roll in gunstore storage",
+
+	"Sandbox_ammomaker_MaxBagGunstorestorage": "Gunstore Storage Bags Max",
+	"Sandbox_ammomaker_MaxBagGunstorestorage_tooltip": "Maximum count of bagged ammo parts items that get added on each dice roll in gunstore storage",
+
+"_AM_Sandbox_comment_22": "OUTDOOR SUPPLY REGULAR AMMO PARTS",
+
+	"Sandbox_ammomaker_RollsRegularOutdoorsupply": "Outdoor Supply Regular Rolls",
+	"Sandbox_ammomaker_RollsRegularOutdoorsupply_tooltip": "Number of times the system rolls the dice for regular ammo parts in outdoor supply (shotgun only)",
+
+	"Sandbox_ammomaker_ChanceRegularOutdoorsupply": "Outdoor Supply Regular Chance",
+	"Sandbox_ammomaker_ChanceRegularOutdoorsupply_tooltip": "Probability for regular ammo parts to spawn on each dice roll in outdoor supply (shotgun only)",
+
+	"Sandbox_ammomaker_MaxRegularOutdoorsupply": "Outdoor Supply Regular Max",
+	"Sandbox_ammomaker_MaxRegularOutdoorsupply_tooltip": "Maximum count of regular ammo parts items that get added on each dice roll in outdoor supply (shotgun only)",
+
+"_AM_Sandbox_comment_23": "OUTDOOR SUPPLY BOXED AMMO PARTS",
+
+	"Sandbox_ammomaker_RollsBoxOutdoorsupply": "Outdoor Supply Boxes Rolls",
+	"Sandbox_ammomaker_RollsBoxOutdoorsupply_tooltip": "Number of times the system rolls the dice for boxed ammo parts in outdoor supply (shotgun only)",
+
+	"Sandbox_ammomaker_ChanceBoxOutdoorsupply": "Outdoor Supply Boxes Chance",
+	"Sandbox_ammomaker_ChanceBoxOutdoorsupply_tooltip": "Probability for boxed ammo parts to spawn on each dice roll in outdoor supply (shotgun only)",
+
+	"Sandbox_ammomaker_MaxBoxOutdoorsupply": "Outdoor Supply Boxes Max",
+	"Sandbox_ammomaker_MaxBoxOutdoorsupply_tooltip": "Maximum count of boxed ammo parts items that get added on each dice roll in outdoor supply (shotgun only)",
+
+"_AM_Sandbox_comment_24": "POLICEARCHIVE REGULAR AMMO PARTS",
+
+	"Sandbox_ammomaker_RollsRegularPolicearchive": "Police Archive Regular Rolls",
+	"Sandbox_ammomaker_RollsRegularPolicearchive_tooltip": "Number of times the system rolls the dice for regular ammo parts in police archive",
+
+	"Sandbox_ammomaker_ChanceRegularPolicearchive": "Police Archive Regular Chance",
+	"Sandbox_ammomaker_ChanceRegularPolicearchive_tooltip": "Probability for regular ammo parts to spawn on each dice roll in police archive",
+
+	"Sandbox_ammomaker_MaxRegularPolicearchive": "Police Archive Regular Max",
+	"Sandbox_ammomaker_MaxRegularPolicearchive_tooltip": "Maximum count of regular ammo parts items that get added on each dice roll in police archive",
+
+"_AM_Sandbox_comment_25": "POLICEARCHIVE OLD AMMO PARTS",
+
+	"Sandbox_ammomaker_RollsOldPolicearchive": "Police Archive Old Rolls",
+	"Sandbox_ammomaker_RollsOldPolicearchive_tooltip": "Number of times the system rolls the dice for old ammo parts in police archive",
+
+	"Sandbox_ammomaker_ChanceOldPolicearchive": "Police Archive Old Chance",
+	"Sandbox_ammomaker_ChanceOldPolicearchive_tooltip": "Probability for old ammo parts to spawn on each dice roll in police archive",
+
+	"Sandbox_ammomaker_MaxOldPolicearchive": "Police Archive Old Max",
+	"Sandbox_ammomaker_MaxOldPolicearchive_tooltip": "Maximum count of old ammo parts items that get added on each dice roll in police archive",
+
+"_AM_Sandbox_comment_26": "POLICEARCHIVE BAGGED AMMO PARTS",
+
+	"Sandbox_ammomaker_RollsBagPolicearchive": "Police Archive Bags Rolls",
+	"Sandbox_ammomaker_RollsBagPolicearchive_tooltip": "Number of times the system rolls the dice for bagged ammo parts in police archive",
+
+	"Sandbox_ammomaker_ChanceBagPolicearchive": "Police Archive Bags Chance",
+	"Sandbox_ammomaker_ChanceBagPolicearchive_tooltip": "Probability for bagged ammo parts to spawn on each dice roll in police archive",
+
+	"Sandbox_ammomaker_MaxBagPolicearchive": "Police Archive Bags Max",
+	"Sandbox_ammomaker_MaxBagPolicearchive_tooltip": "Maximum count of bagged ammo parts items that get added on each dice roll in police archive",
+
+"_AM_Sandbox_comment_27": "POLICEGUNSTORAGE REGULAR AMMO PARTS",
+
+	"Sandbox_ammomaker_RollsRegularPolicegunstorage": "Police Gun Storage Regular Rolls",
+	"Sandbox_ammomaker_RollsRegularPolicegunstorage_tooltip": "Number of times the system rolls the dice for regular ammo parts in police gun storage",
+
+	"Sandbox_ammomaker_ChanceRegularPolicegunstorage": "Police Gun Storage Regular Chance",
+	"Sandbox_ammomaker_ChanceRegularPolicegunstorage_tooltip": "Probability for regular ammo parts to spawn on each dice roll in police gun storage",
+
+	"Sandbox_ammomaker_MaxRegularPolicegunstorage": "Police Gun Storage Regular Max",
+	"Sandbox_ammomaker_MaxRegularPolicegunstorage_tooltip": "Maximum count of regular ammo parts items that get added on each dice roll in police gun storage",
+
+"_AM_Sandbox_comment_28": "POLICEGUNSTORAGE OLD AMMO PARTS",
+
+	"Sandbox_ammomaker_RollsOldPolicegunstorage": "Police Gun Storage Old Rolls",
+	"Sandbox_ammomaker_RollsOldPolicegunstorage_tooltip": "Number of times the system rolls the dice for old ammo parts in police gun storage",
+
+	"Sandbox_ammomaker_ChanceOldPolicegunstorage": "Police Gun Storage Old Chance",
+	"Sandbox_ammomaker_ChanceOldPolicegunstorage_tooltip": "Probability for old ammo parts to spawn on each dice roll in police gun storage",
+
+	"Sandbox_ammomaker_MaxOldPolicegunstorage": "Police Gun Storage Old Max",
+	"Sandbox_ammomaker_MaxOldPolicegunstorage_tooltip": "Maximum count of old ammo parts items that get added on each dice roll in police gun storage",
+
+"_AM_Sandbox_comment_29": "POLICEGUNSTORAGE BAG AMMO PARTS",
+
+	"Sandbox_ammomaker_RollsBagPolicegunstorage": "Police Gun Storage Bags Rolls",
+	"Sandbox_ammomaker_RollsBagPolicegunstorage_tooltip": "Number of times the system rolls the dice for bagged ammo parts in police gun storage",
+
+	"Sandbox_ammomaker_ChanceBagPolicegunstorage": "Police Gun Storage Bags Chance",
+	"Sandbox_ammomaker_ChanceBagPolicegunstorage_tooltip": "Probability for bagged ammo parts to spawn on each dice roll in police gun storage",
+
+	"Sandbox_ammomaker_MaxBagPolicegunstorage": "Police Gun Storage Bags Max",
+	"Sandbox_ammomaker_MaxBagPolicegunstorage_tooltip": "Maximum count of bagged ammo parts items that get added on each dice roll in police gun storage",
+
+"_AM_Sandbox_comment_30": "SAFEHOUSE LOOT REGULAR AMMO PARTS",
+
+	"Sandbox_ammomaker_RollsRegularSafehouseLoot": "Safehouse Regular Rolls",
+	"Sandbox_ammomaker_RollsRegularSafehouseLoot_tooltip": "Number of times the system rolls the dice for regular ammo parts in safehouse",
+
+	"Sandbox_ammomaker_ChanceRegularSafehouseLoot": "Safehouse Regular Chance",
+	"Sandbox_ammomaker_ChanceRegularSafehouseLoot_tooltip": "Probability for regular ammo parts to spawn on each dice roll in safehouse",
+
+	"Sandbox_ammomaker_MaxRegularSafehouseLoot": "Safehouse Regular Max",
+	"Sandbox_ammomaker_MaxRegularSafehouseLoot_tooltip": "Maximum count of regular ammo parts items that get added on each dice roll in safehouse",
+
+"_AM_Sandbox_comment_31": "SAFEHOUSE LOOT LATE REGULAR AMMO PARTS",
+	
+	"Sandbox_ammomaker_RollsRegularSafehouseLootLate": "Safehouse Late Regular Rolls",
+	"Sandbox_ammomaker_RollsRegularSafehouseLootLate_tooltip": "Number of times the system rolls the dice for regular ammo parts in safehouse late",
+
+	"Sandbox_ammomaker_ChanceRegularSafehouseLootLate": "Safehouse Late Regular Chance",
+	"Sandbox_ammomaker_ChanceRegularSafehouseLootLate_tooltip": "Probability for regular ammo parts to spawn on each dice roll in safehouse late",
+
+	"Sandbox_ammomaker_MaxRegularSafehouseLootLate": "Safehouse Late Regular Max",
+	"Sandbox_ammomaker_MaxRegularSafehouseLootLate_tooltip": "Maximum count of regular ammo parts items that get added on each dice roll in safehouse late",
+
+"_AM_Sandbox_comment_32": "SAFEHOUSE LOOT MID REGULAR AMMO PARTS",
+
+	"Sandbox_ammomaker_RollsRegularSafehouseLootMid": "Safehouse Mid Regular Rolls",
+	"Sandbox_ammomaker_RollsRegularSafehouseLootMid_tooltip": "Number of times the system rolls the dice for regular ammo parts in safehouse mid",
+
+	"Sandbox_ammomaker_ChanceRegularSafehouseLootMid": "Safehouse Mid Regular Chance",
+	"Sandbox_ammomaker_ChanceRegularSafehouseLootMid_tooltip": "Probability for regular ammo parts to spawn on each dice roll in safehouse mid",
+
+	"Sandbox_ammomaker_MaxRegularSafehouseLootMid": "Safehouse Mid Regular Max",
+	"Sandbox_ammomaker_MaxRegularSafehouseLootMid_tooltip": "Maximum count of regular ammo parts items that get added on each dice roll in safehouse mid"
+
+}

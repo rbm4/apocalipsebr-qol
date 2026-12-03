@@ -61,9 +61,10 @@ end
 local function TryRandomBleed(character, limbName)
     -- Chance should be determined by the cicatrization time
     local cicTime = DataController.GetInstance(character:getUsername()):getCicatrizationTime(limbName)
-    if cicTime == 0 then return end
+    if cicTime <= 0 then return end
 
-    local normCicTime = CommonMethods.Normalize(cicTime, 0, StaticData.LIMBS_CICATRIZATION_TIME_IND_NUM[limbName]) / 2
+    local normCicTime = math.min(0.5,
+        CommonMethods.Normalize(cicTime, 0, StaticData.LIMBS_CICATRIZATION_TIME_IND_NUM[limbName]) / 2)
     TOC_DEBUG.print("OG cicTime: " .. tostring(cicTime))
     TOC_DEBUG.print("Normalized cic time : " .. tostring(normCicTime))
 

@@ -1,0 +1,723 @@
+/* Ammo Maker by STIMP_TM */
+
+VERSION = 1,
+
+/* GENERAL OPTIONS */
+
+option ammomakerOptions.Primers
+{
+	type = boolean,
+	default = false,
+	page = ammomakerOptions,
+	translation = ammomaker_Primers,
+}
+
+/* CRAFTING OPTIONS */
+
+option ammomakerOptions.CraftingSpeed
+{
+	type = integer,
+	min = 1,
+	max = 10,
+	default = 1,
+	page = ammomakerOptions,
+	translation = ammomaker_CraftingSpeed,
+}
+
+option ammomakerOptions.ProduceAmmoBulkSize
+{
+	type = integer,
+	min = 10,
+	max = 100,
+	default = 10,
+	page = ammomakerOptions,
+	translation = ammomaker_ProduceAmmoBulkSize,
+}
+
+option ammomakerOptions.DisassembleAmmoBulkSize
+{
+	type = integer,
+	min = 10,
+	max = 100,
+	default = 10,
+	page = ammomakerOptions,
+	translation = ammomaker_DisassembleAmmoBulkSize,
+}
+
+option ammomakerOptions.MakePrimerBulkSize
+{
+	type = integer,
+	min = 10,
+	max = 100,
+	default = 10,
+	page = ammomakerOptions,
+	translation = ammomaker_MakePrimerBulkSize,
+}
+
+option ammomakerOptions.NitreYield
+{
+	type = integer,
+	min = 1,
+	max = 100,
+	default = 20,
+	page = ammomakerOptions,
+	translation = ammomaker_NitreYield,
+}
+
+/* BIRD FEEDER OPTIONS */
+
+option ammomakerOptions.BirdExYield
+{
+	type = integer,
+	min = 1,
+	max = 5,
+	default = 1,
+	page = ammomakerOptions,
+	translation = ammomaker_BirdExYield,
+}
+
+/* NITRE BED OPTIONS */
+
+option ammomakerOptions.NitreBedDays
+{
+	type = integer,
+	min = 1,
+	max = 365,
+	default = 7,
+	page = ammomakerOptions,
+	translation = ammomaker_NitreBedDays,
+}
+
+option ammomakerOptions.NitreBedYield
+{
+	type = integer,
+	min = 1,
+	max = 10,
+	default = 1,
+	page = ammomakerOptions,
+	translation = ammomaker_NitreBedYield,
+}
+
+/* FORAGING OPTIONS */
+
+option ammomakerOptions.BirdExSpawnMin
+{
+	type = integer,
+	min = 1,
+	max = 200,
+	default = 8,
+	page = ammomakerOptions,
+	translation = ammomaker_BirdExSpawnMin,
+}
+
+option ammomakerOptions.BirdExSpawnMax
+{
+	type = integer,
+	min = 1,
+	max = 200,
+	default = 24,
+	page = ammomakerOptions,
+	translation = ammomaker_BirdExSpawnMax,
+}
+
+option ammomakerOptions.BirdFeatherSpawnMin
+{
+	type = integer,
+	min = 1,
+	max = 10,
+	default = 1,
+	page = ammomakerOptions,
+	translation = ammomaker_BirdFeatherSpawnMin,
+}
+
+option ammomakerOptions.BirdFeatherSpawnMax
+{
+	type = integer,
+	min = 1,
+	max = 10,
+	default = 3,
+	page = ammomakerOptions,
+	translation = ammomaker_BirdFeatherSpawnMax,
+}
+
+option ammomakerOptions.CasingsSpawnMin
+{
+	type = integer,
+	min = 1,
+	max = 20,
+	default = 1,
+	page = ammomakerOptions,
+	translation = ammomaker_CasingsSpawnMin,
+}
+
+option ammomakerOptions.CasingsSpawnMax
+{
+	type = integer,
+	min = 1,
+	max = 20,
+	default = 3,
+	page = ammomakerOptions,
+	translation = ammomaker_CasingsSpawnMax,
+}
+
+/* CASINGS OPTIONS */
+
+option ammomakerOptions.DroppedCasingsLifetime
+{
+	type = integer,
+	min = 0,
+	max = 720,
+	default = 168,
+	page = ammomakerOptions,
+	translation = ammomaker_DroppedCasingsLifetime,
+}
+
+option ammomakerOptions.OldCasingsPercentage
+{
+	type = integer,
+	min = 0,
+	max = 100,
+	default = 10,
+	page = ammomakerOptions,
+	translation = ammomaker_OldCasingsPercentage,
+}
+
+option ammomakerOptions.DropCasingsReload
+{
+	type = boolean,
+	default = false,
+	page = ammomakerOptions,
+	translation = ammomaker_DropCasingsReload,
+}
+
+option ammomakerOptions.CasingModelsCalibre
+{
+	type = boolean,
+	default = true,
+	page = ammomakerOptions,
+	translation = ammomaker_CasingModelsCalibre,
+}
+
+option ammomakerOptions.CasingIconsCalibre
+{
+	type = boolean,
+	default = true,
+	page = ammomakerOptions,
+	translation = ammomaker_CasingIconsCalibre,
+}
+
+/* TWEAKS OPTIONS */
+
+option ammomakerOptions.CollectAdditionalSeeds
+{
+	type = boolean,
+	default = true,
+	page = ammomakerOptions,
+	translation = ammomaker_CollectAdditionalSeeds,
+}
+
+option ammomakerOptions.BrassDoorknobs
+{
+	type = boolean,
+	default = true,
+	page = ammomakerOptions,
+	translation = ammomaker_BrassDoorknobs,
+}
+
+option ammomakerOptions.AllowConvertRecipes
+{
+	type = boolean,
+	default = false,
+	page = ammomakerOptions,
+	translation = ammomaker_AllowConvertRecipes,
+}
+
+option ammomakerOptions.ShowHiddenRecipes
+{
+	type = boolean,
+	default = false,
+	page = ammomakerOptions,
+	translation = ammomaker_ShowHiddenRecipes,
+}
+
+/* LOOT */
+
+option ammomakerOptions.SpawnRecipeMagazines
+{
+	type = boolean,
+	default = true,
+	page = ammomakerLoot,
+	translation = ammomaker_SpawnRecipeMagazines,
+}
+
+option ammomakerOptions.SpawnRegularAmmoParts
+{
+	type = boolean,
+	default = true,
+	page = ammomakerLoot,
+	translation = ammomaker_SpawnRegularAmmoParts,
+}
+
+option ammomakerOptions.SpawnBoxedAmmoParts
+{
+	type = boolean,
+	default = true,
+	page = ammomakerLoot,
+	translation = ammomaker_SpawnBoxedAmmoParts,
+}
+
+option ammomakerOptions.SpawnOldAmmoParts
+{
+	type = boolean,
+	default = true,
+	page = ammomakerLoot,
+	translation = ammomaker_SpawnOldAmmoParts,
+}
+
+option ammomakerOptions.SpawnBaggedAmmoParts
+{
+	type = boolean,
+	default = true,
+	page = ammomakerLoot,
+	translation = ammomaker_SpawnBaggedAmmoParts,
+}
+
+option ammomakerOptions.SpawnMilitaryAmmoParts
+{
+	type = boolean,
+	default = true,
+	page = ammomakerLoot,
+	translation = ammomaker_SpawnMilitaryAmmoParts,
+}
+
+/* ARMYSTORAGE MILITARY AMMO PARTS */
+
+option ammomakerOptions.RollsMilitaryArmystorage
+{
+	type = integer, min = 0, max = 10, default = 2, page = ammomakerLoot,
+	translation = ammomaker_RollsMilitaryArmystorage,
+}
+option ammomakerOptions.ChanceMilitaryArmystorage
+{
+	type = integer, min = 1, max = 10, default = 4, page = ammomakerLoot,
+	translation = ammomaker_ChanceMilitaryArmystorage,
+}
+option ammomakerOptions.MaxMilitaryArmystorage
+{
+	type = integer, min = 1, max = 100, default = 2, page = ammomakerLoot,
+	translation = ammomaker_MaxMilitaryArmystorage,
+}
+
+/* ARMYSURPLUS MILITARY AMMO PARTS */
+
+option ammomakerOptions.RollsMilitaryArmysurplus
+{
+	type = integer, min = 0, max = 10, default = 2, page = ammomakerLoot,
+	translation = ammomaker_RollsMilitaryArmysurplus,
+}
+option ammomakerOptions.ChanceMilitaryArmysurplus
+{
+	type = integer, min = 1, max = 10, default = 3, page = ammomakerLoot,
+	translation = ammomaker_ChanceMilitaryArmysurplus,
+}
+option ammomakerOptions.MaxMilitaryArmysurplus
+{
+	type = integer, min = 1, max = 100, default = 1, page = ammomakerLoot,
+	translation = ammomaker_MaxMilitaryArmysurplus,
+}
+
+/* ARMY TENT OLD AMMO PARTS */
+
+option ammomakerOptions.RollsOldArmytent
+{
+	type = integer, min = 0, max = 10, default = 3, page = ammomakerLoot,
+	translation = ammomaker_RollsOldArmytent,
+}
+option ammomakerOptions.ChanceOldArmytent
+{
+	type = integer, min = 1, max = 10, default = 3, page = ammomakerLoot,
+	translation = ammomaker_ChanceOldArmytent,
+}
+option ammomakerOptions.MaxOldArmytent
+{
+	type = integer, min = 1, max = 100, default = 10, page = ammomakerLoot,
+	translation = ammomaker_MaxOldArmytent,
+}
+
+/* GUNSTORAGE REGULAR AMMO PARTS */
+
+option ammomakerOptions.RollsRegularGunstorage
+{
+	type = integer, min = 0, max = 10, default = 3, page = ammomakerLoot,
+	translation = ammomaker_RollsRegularGunstorage,
+}
+option ammomakerOptions.ChanceRegularGunstorage
+{
+	type = integer, min = 1, max = 10, default = 5, page = ammomakerLoot,
+	translation = ammomaker_ChanceRegularGunstorage,
+}
+option ammomakerOptions.MaxRegularGunstorage
+{
+	type = integer, min = 1, max = 100, default = 10, page = ammomakerLoot,
+	translation = ammomaker_MaxRegularGunstorage,
+}
+
+/* GUNSTORAGE BOXED AMMO PARTS */
+
+option ammomakerOptions.RollsBoxGunstorage
+{
+	type = integer, min = 0, max = 10, default = 2, page = ammomakerLoot,
+	translation = ammomaker_RollsBoxGunstorage,
+}
+option ammomakerOptions.ChanceBoxGunstorage
+{
+	type = integer, min = 1, max = 10, default = 4, page = ammomakerLoot,
+	translation = ammomaker_ChanceBoxGunstorage,
+}
+option ammomakerOptions.MaxBoxGunstorage
+{
+	type = integer, min = 1, max = 100, default = 2, page = ammomakerLoot,
+	translation = ammomaker_MaxBoxGunstorage,
+}
+
+/* GUNSTORAGE OLD AMMO PARTS */
+
+option ammomakerOptions.RollsOldGunstorage
+{
+	type = integer, min = 0, max = 10, default = 2, page = ammomakerLoot,
+	translation = ammomaker_RollsOldGunstorage,
+}
+option ammomakerOptions.ChanceOldGunstorage
+{
+	type = integer, min = 1, max = 10, default = 3, page = ammomakerLoot,
+	translation = ammomaker_ChanceOldGunstorage,
+}
+option ammomakerOptions.MaxOldGunstorage
+{
+	type = integer, min = 1, max = 100, default = 10, page = ammomakerLoot,
+	translation = ammomaker_MaxOldGunstorage,
+}
+
+/* GUNSTORAGE BAGGED AMMO PARTS */
+
+option ammomakerOptions.RollsBagGunstorage
+{
+	type = integer, min = 0, max = 10, default = 2, page = ammomakerLoot,
+	translation = ammomaker_RollsBagGunstorage,
+}
+option ammomakerOptions.ChanceBagGunstorage
+{
+	type = integer, min = 1, max = 10, default = 3, page = ammomakerLoot,
+	translation = ammomaker_ChanceBagGunstorage,
+}
+option ammomakerOptions.MaxBagGunstorage
+{
+	type = integer, min = 1, max = 100, default = 1, page = ammomakerLoot,
+	translation = ammomaker_MaxBagGunstorage,
+}
+
+/* GUNSTORE REGULAR AMMO PARTS */
+
+option ammomakerOptions.RollsRegularGunstore
+{
+	type = integer, min = 0, max = 10, default = 3, page = ammomakerLoot,
+	translation = ammomaker_RollsRegularGunstore,
+}
+option ammomakerOptions.ChanceRegularGunstore
+{
+	type = integer, min = 1, max = 10, default = 5, page = ammomakerLoot,
+	translation = ammomaker_ChanceRegularGunstore,
+}
+option ammomakerOptions.MaxRegularGunstore
+{
+	type = integer, min = 1, max = 100, default = 10, page = ammomakerLoot,
+	translation = ammomaker_MaxRegularGunstore,
+}
+
+/* GUNSTORE BOXED AMMO PARTS */
+
+option ammomakerOptions.RollsBoxGunstore
+{
+	type = integer, min = 0, max = 10, default = 2, page = ammomakerLoot,
+	translation = ammomaker_RollsBoxGunstore,
+}
+option ammomakerOptions.ChanceBoxGunstore
+{
+	type = integer, min = 1, max = 10, default = 4, page = ammomakerLoot,
+	translation = ammomaker_ChanceBoxGunstore,
+}
+option ammomakerOptions.MaxBoxGunstore
+{
+	type = integer, min = 1, max = 100, default = 2, page = ammomakerLoot,
+	translation = ammomaker_MaxBoxGunstore,
+}
+
+/* GUNSTORESTORAGE REGULAR AMMO PARTS */
+
+option ammomakerOptions.RollsRegularGunstorestorage
+{
+	type = integer, min = 0, max = 10, default = 3, page = ammomakerLoot,
+	translation = ammomaker_RollsRegularGunstorestorage,
+}
+option ammomakerOptions.ChanceRegularGunstorestorage
+{
+	type = integer, min = 1, max = 10, default = 5, page = ammomakerLoot,
+	translation = ammomaker_ChanceRegularGunstorestorage,
+}
+option ammomakerOptions.MaxRegularGunstorestorage
+{
+	type = integer, min = 1, max = 100, default = 10, page = ammomakerLoot,
+	translation = ammomaker_MaxRegularGunstorestorage,
+}
+
+/* GUNSTORESTORAGE BOXED AMMO PARTS */
+
+option ammomakerOptions.RollsBoxGunstorestorage
+{
+	type = integer, min = 0, max = 10, default = 2, page = ammomakerLoot,
+	translation = ammomaker_RollsBoxGunstorestorage,
+}
+option ammomakerOptions.ChanceBoxGunstorestorage
+{
+	type = integer, min = 1, max = 10, default = 5, page = ammomakerLoot,
+	translation = ammomaker_ChanceBoxGunstorestorage,
+}
+option ammomakerOptions.MaxBoxGunstorestorage
+{
+	type = integer, min = 1, max = 100, default = 2, page = ammomakerLoot,
+	translation = ammomaker_MaxBoxGunstorestorage,
+}
+
+/* GUNSTORESTORAGE OLD AMMO PARTS */
+
+option ammomakerOptions.RollsOldGunstorestorage
+{
+	type = integer, min = 0, max = 10, default = 2, page = ammomakerLoot,
+	translation = ammomaker_RollsOldGunstorestorage,
+}
+option ammomakerOptions.ChanceOldGunstorestorage
+{
+	type = integer, min = 1, max = 10, default = 3, page = ammomakerLoot,
+	translation = ammomaker_ChanceOldGunstorestorage,
+}
+option ammomakerOptions.MaxOldGunstorestorage
+{
+	type = integer, min = 1, max = 100, default = 10, page = ammomakerLoot,
+	translation = ammomaker_MaxOldGunstorestorage,
+}
+
+/* GUNSTORESTORAGE BAGGED AMMO PARTS */
+
+option ammomakerOptions.RollsBagGunstorestorage
+{
+	type = integer, min = 0, max = 10, default = 2, page = ammomakerLoot,
+	translation = ammomaker_RollsBagGunstorestorage,
+}
+option ammomakerOptions.ChanceBagGunstorestorage
+{
+	type = integer, min = 1, max = 10, default = 3, page = ammomakerLoot,
+	translation = ammomaker_ChanceBagGunstorestorage,
+}
+option ammomakerOptions.MaxBagGunstorestorage
+{
+	type = integer, min = 1, max = 100, default = 1, page = ammomakerLoot,
+	translation = ammomaker_MaxBagGunstorestorage,
+}
+
+/* OUTDOOR SUPPLY REGULAR AMMO PARTS */
+
+option ammomakerOptions.RollsRegularOutdoorsupply
+{
+	type = integer, min = 0, max = 10, default = 2, page = ammomakerLoot,
+	translation = ammomaker_RollsRegularOutdoorsupply,
+}
+option ammomakerOptions.ChanceRegularOutdoorsupply
+{
+	type = integer, min = 1, max = 10, default = 4, page = ammomakerLoot,
+	translation = ammomaker_ChanceRegularOutdoorsupply,
+}
+option ammomakerOptions.MaxRegularOutdoorsupply
+{
+	type = integer, min = 1, max = 100, default = 5, page = ammomakerLoot,
+	translation = ammomaker_MaxRegularOutdoorsupply,
+}
+
+/* OUTDOOR SUPPLY BOXED AMMO PARTS */
+
+option ammomakerOptions.RollsBoxOutdoorsupply
+{
+	type = integer, min = 0, max = 10, default = 1, page = ammomakerLoot,
+	translation = ammomaker_RollsBoxOutdoorsupply,
+}
+option ammomakerOptions.ChanceBoxOutdoorsupply
+{
+	type = integer, min = 1, max = 10, default = 3, page = ammomakerLoot,
+	translation = ammomaker_ChanceBoxOutdoorsupply,
+}
+option ammomakerOptions.MaxBoxOutdoorsupply
+{
+	type = integer, min = 1, max = 100, default = 1, page = ammomakerLoot,
+	translation = ammomaker_MaxBoxOutdoorsupply,
+}
+
+/* POLICEARCHIVE REGULAR AMMO PARTS */
+
+option ammomakerOptions.RollsRegularPolicearchive
+{
+	type = integer, min = 0, max = 10, default = 4, page = ammomakerLoot,
+	translation = ammomaker_RollsRegularPolicearchive,
+}
+option ammomakerOptions.ChanceRegularPolicearchive
+{
+	type = integer, min = 1, max = 10, default = 2, page = ammomakerLoot,
+	translation = ammomaker_ChanceRegularPolicearchive,
+}
+option ammomakerOptions.MaxRegularPolicearchive
+{
+	type = integer, min = 1, max = 100, default = 4, page = ammomakerLoot,
+	translation = ammomaker_MaxRegularPolicearchive,
+}
+
+/* POLICEARCHIVE OLD AMMO PARTS */
+
+option ammomakerOptions.RollsOldPolicearchive
+{
+	type = integer, min = 0, max = 10, default = 4, page = ammomakerLoot,
+	translation = ammomaker_RollsOldPolicearchive,
+}
+option ammomakerOptions.ChanceOldPolicearchive
+{
+	type = integer, min = 1, max = 10, default = 2, page = ammomakerLoot,
+	translation = ammomaker_ChanceOldPolicearchive,
+}
+option ammomakerOptions.MaxOldPolicearchive
+{
+	type = integer, min = 1, max = 100, default = 4, page = ammomakerLoot,
+	translation = ammomaker_MaxOldPolicearchive,
+}
+
+/* POLICEARCHIVE BAGGED AMMO PARTS */
+
+option ammomakerOptions.RollsBagPolicearchive
+{
+	type = integer, min = 0, max = 10, default = 4, page = ammomakerLoot,
+	translation = ammomaker_RollsBagPolicearchive,
+}
+option ammomakerOptions.ChanceBagPolicearchive
+{
+	type = integer, min = 1, max = 10, default = 1, page = ammomakerLoot,
+	translation = ammomaker_ChanceBagPolicearchive,
+}
+option ammomakerOptions.MaxBagPolicearchive
+{
+	type = integer, min = 1, max = 100, default = 2, page = ammomakerLoot,
+	translation = ammomaker_MaxBagPolicearchive,
+}
+
+/* POLICEGUNSTORAGE REGULAR AMMO PARTS */
+
+option ammomakerOptions.RollsRegularPolicegunstorage
+{
+	type = integer, min = 0, max = 10, default = 4, page = ammomakerLoot,
+	translation = ammomaker_RollsRegularPolicegunstorage,
+}
+option ammomakerOptions.ChanceRegularPolicegunstorage
+{
+	type = integer, min = 1, max = 10, default = 2, page = ammomakerLoot,
+	translation = ammomaker_ChanceRegularPolicegunstorage,
+}
+option ammomakerOptions.MaxRegularPolicegunstorage
+{
+	type = integer, min = 1, max = 100, default = 4, page = ammomakerLoot,
+	translation = ammomaker_MaxRegularPolicegunstorage,
+}
+
+/* POLICEGUNSTORAGE OLD AMMO PARTS */
+
+option ammomakerOptions.RollsOldPolicegunstorage
+{
+	type = integer, min = 0, max = 10, default = 4, page = ammomakerLoot,
+	translation = ammomaker_RollsOldPolicegunstorage,
+}
+option ammomakerOptions.ChanceOldPolicegunstorage
+{
+	type = integer, min = 1, max = 10, default = 2, page = ammomakerLoot,
+	translation = ammomaker_ChanceOldPolicegunstorage,
+}
+option ammomakerOptions.MaxOldPolicegunstorage
+{
+	type = integer, min = 1, max = 100, default = 4, page = ammomakerLoot,
+	translation = ammomaker_MaxOldPolicegunstorage,
+}
+
+/* POLICEGUNSTORAGE BAG AMMO PARTS */
+
+option ammomakerOptions.RollsBagPolicegunstorage
+{
+	type = integer, min = 0, max = 10, default = 3, page = ammomakerLoot,
+	translation = ammomaker_RollsBagPolicegunstorage,
+}
+option ammomakerOptions.ChanceBagPolicegunstorage
+{
+	type = integer, min = 1, max = 10, default = 1, page = ammomakerLoot,
+	translation = ammomaker_ChanceBagPolicegunstorage,
+}
+option ammomakerOptions.MaxBagPolicegunstorage
+{
+	type = integer, min = 1, max = 100, default = 2, page = ammomakerLoot,
+	translation = ammomaker_MaxBagPolicegunstorage,
+}
+
+/* SAFEHOUSE LOOT REGULAR AMMO PARTS */
+
+option ammomakerOptions.RollsRegularSafehouseLoot
+{
+	type = integer, min = 0, max = 10, default = 4, page = ammomakerLoot,
+	translation = ammomaker_RollsRegularSafehouseLoot,
+}
+option ammomakerOptions.ChanceRegularSafehouseLoot
+{
+	type = integer, min = 1, max = 10, default = 3, page = ammomakerLoot,
+	translation = ammomaker_ChanceRegularSafehouseLoot,
+}
+option ammomakerOptions.MaxRegularSafehouseLoot
+{
+	type = integer, min = 1, max = 100, default = 20, page = ammomakerLoot,
+	translation = ammomaker_MaxRegularSafehouseLoot,
+}
+
+/* SAFEHOUSE LOOT LATE REGULAR AMMO PARTS */
+
+option ammomakerOptions.RollsRegularSafehouseLootLate
+{
+	type = integer, min = 0, max = 10, default = 4, page = ammomakerLoot,
+	translation = ammomaker_RollsRegularSafehouseLootLate,
+}
+option ammomakerOptions.ChanceRegularSafehouseLootLate
+{
+	type = integer, min = 1, max = 10, default = 3, page = ammomakerLoot,
+	translation = ammomaker_ChanceRegularSafehouseLootLate,
+}
+option ammomakerOptions.MaxRegularSafehouseLootLate
+{
+	type = integer, min = 1, max = 100, default = 20, page = ammomakerLoot,
+	translation = ammomaker_MaxRegularSafehouseLootLate,
+}
+
+/* SAFEHOUSE LOOT MID REGULAR AMMO PARTS */
+
+option ammomakerOptions.RollsRegularSafehouseLootMid
+{
+	type = integer, min = 0, max = 10, default = 4, page = ammomakerLoot,
+	translation = ammomaker_RollsRegularSafehouseLootMid,
+}
+option ammomakerOptions.ChanceRegularSafehouseLootMid
+{
+	type = integer, min = 1, max = 10, default = 3, page = ammomakerLoot,
+	translation = ammomaker_ChanceRegularSafehouseLootMid,
+}
+option ammomakerOptions.MaxRegularSafehouseLootMid
+{
+	type = integer, min = 1, max = 100, default = 20, page = ammomakerLoot,
+	translation = ammomaker_MaxRegularSafehouseLootMid,
+}

@@ -1,0 +1,102 @@
+/* Ammo Maker by STIMP_TM */
+
+module Base {
+
+	xuiSkin default
+	{
+		entity ES_ammomaker_ElectrolysisSetup
+		{
+			LuaWindowClass  = ISEntityWindow,
+			DisplayName     = ElectrolysisSetup,
+			Icon            = Build_ammomaker_ElectrolysisSetup,
+		}
+	}
+
+    entity ammomaker_ElectrolysisSetup
+    {
+        component UiConfig
+        {
+            xuiSkin         = default,
+            entityStyle     = ES_ammomaker_ElectrolysisSetup,
+            uiEnabled       = true,
+        }
+
+        component Resources
+        {
+            group craft_inputs
+            {
+                Item@Input@1,
+            }
+            group craft_outputs
+            {
+                Item@Output@1@StackAny,
+            }
+        }
+
+        component CraftLogic
+        {
+            Recipes = ElectrolysisSetup,
+            StartMode = Manual,
+            inputGroup = craft_inputs,
+            outputGroup = craft_outputs,
+        }
+
+        component SpriteConfig
+        {
+            canBePadlocked  = false,
+            OnCreate        = BuildRecipeCode.electrolysisSetup.OnCreate,
+            face S
+            {
+                layer
+                {
+                    row = ammomaker_tilesheet_0_4,
+                }
+            }
+            face E
+            {
+                layer
+                {
+                    row = ammomaker_tilesheet_0_5,
+                }
+            }
+            face N
+            {
+                layer
+                {
+                    row = ammomaker_tilesheet_0_6,
+                }
+            }
+            face W
+            {
+                layer
+                {
+                    row = ammomaker_tilesheet_0_7,
+                }
+            }
+        }
+        
+        component CraftRecipe
+        {
+            timedAction     = BuildWoodenStructureMedium,
+            time            = 100,
+            SkillRequired   = Woodwork:2,
+            xpAward         = Woodwork:20,
+            category        = AmmoMaker,
+            tags            = carpentry,
+            ToolTip         = Tooltip_Craft_ElectrolysisSetup,
+            inputs
+            {
+                item 1 tags[Hammer] mode:keep flags[Prop1;MayDegradeVeryLight],
+                item 1 tags[Saw;CrudeSaw] mode:keep flags[MayDegradeLight],
+                item 1 tags[base:pliers] mode:keep,
+                item 4 [Base.Plank],
+                item 4 [Base.Nails],
+                item 4 [Base.EmptyJar;Base.JarCrafted],
+                item 1 [Base.CarBatteryCharger],
+                item 4 [Base.ElectricWire],
+                item 1 [Base.MetalBar;2:Base.SteelRodHalf;4:Base.SteelRodQuarter] flags[IsExclusive],
+                item 16 [Base.Pencil],
+            }
+        }
+    }
+}

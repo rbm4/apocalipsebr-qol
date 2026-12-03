@@ -1,6 +1,7 @@
 local CommandsData = require("TOC/CommandsData")
 -- local LocalPlayerController = require("TOC/Controllers/LocalPlayerController")
 local StaticData = require("TOC/StaticData")
+local BeyondTenCompat = require("TOC/BeyondTenCompat")
 --local TourniquetController = require("TOC/Controllers/TourniquetController")
 ---------------------------
 
@@ -192,16 +193,17 @@ function AmputationHandler:damageAfterAmputation(surgeonFactor)
         baseDamage = baseDamage * 0.5   -- 50% less damage due to tourniquet
     end
 
-    bodyPart:AddDamage(baseDamage - surgeonFactor)
-    bodyPart:setAdditionalPain(baseDamage - surgeonFactor)
-    bodyPart:setBleeding(true)
-    bodyPart:setBleedingTime(baseDamage - surgeonFactor)
-
-    -- FIX Not working correctly!
-    bodyPart:setDeepWounded(true)
-    bodyPart:setDeepWoundTime(baseDamage - surgeonFactor)
+    local damage = math.max(0, baseDamage - surgeonFactor)
+    if damage > 0 then
+        bodyPart:AddDamage(damage)
+        bodyPart:setAdditionalPain(damage)
+        bodyPart:setBleeding(true)
+        bodyPart:setBleedingTime(damage)
+        bodyPart:setDeepWounded(true)
+        bodyPart:setDeepWoundTime(damage)
+    end
     patientStats:set(CharacterStat.ENDURANCE, surgeonFactor)
-    patientStats:set(CharacterStat.STRESS, baseDamage - surgeonFactor)
+    patientStats:set(CharacterStat.STRESS, damage)
 
     syncBodyPart(bodyPart, 0xFFFFFFFFFFF)
 end
@@ -212,7 +214,8 @@ end
 ---@server
 ---@param damagePlayer boolean
 function AmputationHandler:execute(damagePlayer)
-    local surgeonFactor = self.surgeonPl:getPerkLevel(Perks.Doctor) * SandboxVars.TOC.SurgeonAbilityImportance
+    local doctorLevel = self.surgeonPl:getPerkLevel(Perks.Doctor) + BeyondTenCompat.GetDoctorMasteryRank(self.surgeonPl)
+    local surgeonFactor = doctorLevel * SandboxVars.TOC.SurgeonAbilityImportance
     local patientUsername = self.patientPl:getUsername()
 
     -- Set the data in modData

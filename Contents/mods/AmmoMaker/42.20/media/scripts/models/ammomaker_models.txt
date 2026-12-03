@@ -1,0 +1,1981 @@
+/* Ammo Maker by STIMP_TM */
+
+module ammomaker {
+
+	imports
+	{
+		Base
+	}
+
+/* CORE MODELS */
+
+	model ammomaker_BirdExcrement
+	{
+		mesh = WorldItems/ammomaker_BirdExcrement,
+		texture = WorldItems/ammomaker_BirdExcrement,
+		scale = 0.02,
+	}
+
+	model ammomaker_BirdFeather
+	{
+		mesh = WorldItems/ammomaker_BirdFeather,
+		texture = WorldItems/ammomaker_BirdFeather,
+		scale = 0.02,
+	}
+
+	model ammomaker_PotOfBirdExcrement
+	{
+		mesh = WorldItems/ammomaker_PotOfBirdExcrement,
+		texture = WorldItems/ammomaker_PotOfBirdExcrement,
+		scale = 0.02,
+	}
+
+	model ammomaker_PotOfWoodAsh
+	{
+		mesh = WorldItems/ammomaker_PotOfWoodAsh,
+		texture = WorldItems/ammomaker_PotOfWoodAsh,
+		scale = 0.02,
+	}
+
+	model ammomaker_PotOfBrine
+	{
+		mesh = WorldItems/ammomaker_PotOfBrine,
+		texture = WorldItems/ammomaker_PotOfBrine,
+		scale = 0.02,
+	}
+
+	model ammomaker_PotOfChlorate
+	{
+		mesh = WorldItems/ammomaker_PotOfChlorate,
+		texture = WorldItems/ammomaker_PotOfChlorate,
+		scale = 0.02,
+	}
+
+	model ammomaker_FilterPaper
+	{
+		mesh = WorldItems/ammomaker_FilterPaper,
+		texture = WorldItems/ammomaker_FilterPaper,
+		scale = 0.02,
+	}
+
+	model ammomaker_Nitre
+	{
+		mesh = WorldItems/ammomaker_Nitre,
+		texture = WorldItems/ammomaker_Nitre,
+		scale = 0.02,
+	}
+
+	model ammomaker_Sulfur
+	{
+		mesh = WorldItems/ammomaker_Sulfur,
+		texture = WorldItems/ammomaker_Sulfur,
+		scale = 0.02,
+	}
+
+	model ammomaker_CharcoalPowder
+	{
+		mesh = WorldItems/ammomaker_CharcoalPowder,
+		texture = WorldItems/ammomaker_CharcoalPowder,
+		scale = 0.02,
+	}
+
+	model ammomaker_WoodAsh
+	{
+		mesh = WorldItems/ammomaker_WoodAsh,
+		texture = WorldItems/ammomaker_WoodAsh,
+		scale = 0.02,
+	}
+
+	model ammomaker_Potash
+	{
+		mesh = WorldItems/ammomaker_Potash,
+		texture = WorldItems/ammomaker_Potash,
+		scale = 0.02,
+	}
+
+	model ammomaker_PotassiumChlorate
+	{
+		mesh = WorldItems/ammomaker_PotassiumChlorate,
+		texture = WorldItems/ammomaker_PotassiumChlorate,
+		scale = 0.02,
+	}
+
+	model ammomaker_Salt
+	{
+		mesh = WorldItems/ammomaker_Salt,
+		texture = WorldItems/ammomaker_Salt,
+		scale = 0.02,
+	}
+
+	model ammomaker_Stibnite
+	{
+		mesh = WorldItems/ammomaker_Stibnite,
+		texture = WorldItems/ammomaker_Stibnite,
+		scale = 0.02,
+	}
+
+	model ammomaker_GunPowderGrains
+	{
+		mesh = WorldItems/ammomaker_GunPowderGrains,
+		texture = WorldItems/ammomaker_GunPowderGrains,
+		scale = 0.02,
+	}
+
+	model ammomaker_GunPowderScale
+	{
+		mesh = WorldItems/ammomaker_GunPowderScale,
+		texture = WorldItems/ammomaker_GunPowderScale,
+		scale = 0.02,
+	}
+
+	model ammomaker_ReloadingPressBlack
+	{
+		mesh = WorldItems/ammomaker_ReloadingPress,
+		texture = WorldItems/ammomaker_ReloadingPressBlack,
+		scale = 0.02,
+	}
+
+	model ammomaker_ReloadingPressBlue
+	{
+		mesh = WorldItems/ammomaker_ReloadingPress,
+		texture = WorldItems/ammomaker_ReloadingPressBlue,
+		scale = 0.02,
+	}
+
+	model ammomaker_ReloadingPressBrown
+	{
+		mesh = WorldItems/ammomaker_ReloadingPress,
+		texture = WorldItems/ammomaker_ReloadingPressBrown,
+		scale = 0.02,
+	}
+
+	model ammomaker_ReloadingPressCyan
+	{
+		mesh = WorldItems/ammomaker_ReloadingPress,
+		texture = WorldItems/ammomaker_ReloadingPressCyan,
+		scale = 0.02,
+	}
+
+	model ammomaker_ReloadingPressGreen
+	{
+		mesh = WorldItems/ammomaker_ReloadingPress,
+		texture = WorldItems/ammomaker_ReloadingPressGreen,
+		scale = 0.02,
+	}
+
+	model ammomaker_ReloadingPressGrey
+	{
+		mesh = WorldItems/ammomaker_ReloadingPress,
+		texture = WorldItems/ammomaker_ReloadingPressGrey,
+		scale = 0.02,
+	}
+
+	model ammomaker_ReloadingPressLightBlue
+	{
+		mesh = WorldItems/ammomaker_ReloadingPress,
+		texture = WorldItems/ammomaker_ReloadingPressLightBlue,
+		scale = 0.02,
+	}
+
+	model ammomaker_ReloadingPressLightBrown
+	{
+		mesh = WorldItems/ammomaker_ReloadingPress,
+		texture = WorldItems/ammomaker_ReloadingPressLightBrown,
+		scale = 0.02,
+	}
+
+	model ammomaker_ReloadingPressOrange
+	{
+		mesh = WorldItems/ammomaker_ReloadingPress,
+		texture = WorldItems/ammomaker_ReloadingPressOrange,
+		scale = 0.02,
+	}
+
+	model ammomaker_ReloadingPressPink
+	{
+		mesh = WorldItems/ammomaker_ReloadingPress,
+		texture = WorldItems/ammomaker_ReloadingPressPink,
+		scale = 0.02,
+	}
+
+	model ammomaker_ReloadingPressPurple
+	{
+		mesh = WorldItems/ammomaker_ReloadingPress,
+		texture = WorldItems/ammomaker_ReloadingPressPurple,
+		scale = 0.02,
+	}
+
+	model ammomaker_ReloadingPressRed
+	{
+		mesh = WorldItems/ammomaker_ReloadingPress,
+		texture = WorldItems/ammomaker_ReloadingPressRed,
+		scale = 0.02,
+	}
+
+	model ammomaker_ReloadingPressTurquoise
+	{
+		mesh = WorldItems/ammomaker_ReloadingPress,
+		texture = WorldItems/ammomaker_ReloadingPressTurquoise,
+		scale = 0.02,
+	}
+
+	model ammomaker_ReloadingPressWhite
+	{
+		mesh = WorldItems/ammomaker_ReloadingPress,
+		texture = WorldItems/ammomaker_ReloadingPressWhite,
+		scale = 0.02,
+	}
+
+	model ammomaker_ReloadingPressYellow
+	{
+		mesh = WorldItems/ammomaker_ReloadingPress,
+		texture = WorldItems/ammomaker_ReloadingPressYellow,
+		scale = 0.02,
+	}
+
+	model ammomaker_ReloadingPressBase
+	{
+		mesh = WorldItems/ammomaker_ReloadingPressBase,
+		texture = WorldItems/ammomaker_ReloadingPress,
+		scale = 0.02,
+	}
+
+	model ammomaker_ReloadingPressDiePlate
+	{
+		mesh = WorldItems/ammomaker_ReloadingPressDiePlate,
+		texture = WorldItems/ammomaker_ReloadingPress,
+		scale = 0.02,
+	}
+
+	model ammomaker_ReloadingPressDieSet
+	{
+		mesh = WorldItems/ammomaker_ReloadingPressDieSet,
+		texture = WorldItems/ammomaker_ReloadingPress,
+		scale = 0.02,
+	}
+
+	model ammomaker_ReloadingPressLinkage
+	{
+		mesh = WorldItems/ammomaker_ReloadingPressLinkage,
+		texture = WorldItems/ammomaker_ReloadingPress,
+		scale = 0.02,
+	}
+
+	model ammomaker_ReloadingPressHandle
+	{
+		mesh = WorldItems/ammomaker_ReloadingPressHandle,
+		texture = WorldItems/ammomaker_ReloadingPress,
+		scale = 0.02,
+	}
+
+	model ammomaker_BrassCatcherImprovised
+	{
+		mesh = WorldItems/ammomaker_BrassCatcherImprovised,
+		texture = WorldItems/ammomaker_BrassCatcher,
+		scale = 0.02,
+		attachment world
+    	{
+    	    offset = 0.0000 -0.0600 0.0000,
+    	    rotate = 0.0000 0.0000 0.0000,
+    	}
+	}
+
+	model ammomaker_BrassCatcherAdvanced
+	{
+		mesh = WorldItems/ammomaker_BrassCatcherAdvanced,
+		texture = WorldItems/ammomaker_BrassCatcher,
+		scale = 0.02,
+		attachment world
+    	{
+    	    offset = 0.0000 -0.0700 0.0000,
+    	    rotate = 0.0000 0.0000 0.0000,
+    	}
+	}
+
+	model ammomaker_Mold
+	{
+		mesh = WorldItems/ammomaker_Mold,
+		texture = WorldItems/ammomaker_Mold,
+		scale = 0.015,
+	}
+
+	model ammomaker_MoldBullets
+	{
+		mesh = WorldItems/ammomaker_Mold,
+		texture = WorldItems/ammomaker_MoldBullets,
+		scale = 0.015,
+	}
+
+	model ammomaker_PolishingCompound
+	{
+		mesh = WorldItems/ammomaker_PolishingCompound,
+		texture = WorldItems/ammomaker_PolishingCompound,
+		scale = 0.02,
+	}
+
+	model ammomaker_PrimerCompound
+	{
+		mesh = WorldItems/ammomaker_PrimerCompound,
+		texture = WorldItems/ammomaker_PrimerCompound,
+		scale = 0.02,
+	}
+
+	model ammomaker_PyroPaste
+	{
+		mesh = WorldItems/ammomaker_PyroPaste,
+		texture = WorldItems/ammomaker_PyroPaste,
+		scale = 0.02,
+	}
+
+	model ammomaker_JewelryChain
+	{
+		mesh = WorldItems/ammomaker_JewelryChain,
+		texture = WorldItems/ammomaker_JewelryChain,
+		scale = 0.02,
+	}
+
+	model ammomaker_BrassSheet
+	{
+		mesh = WorldItems/ammomaker_BrassSheet,
+		texture = WorldItems/ammomaker_BrassSheet,
+		scale = 0.02,
+	}
+
+	model ammomaker_RecBrass
+	{
+		mesh = WorldItems/ammomaker_RecBrass,
+		texture = WorldItems/ammomaker_RecBrass,
+		scale = 0.02,
+	}
+
+	model ammomaker_RecPlastic
+	{
+		mesh = WorldItems/ammomaker_RecPlastic,
+		texture = WorldItems/ammomaker_RecPlastic,
+		scale = 0.02,
+	}
+
+/* BULLET MODELS */
+
+	/* BULLET RIFLE MODELS */
+
+	model ammomaker_BulletRifleS
+	{
+		mesh = WorldItems/ammomaker_BulletRifleS,
+		texture = WorldItems/ammomaker_Bullets,
+		scale = 0.012,
+	}
+
+	model ammomaker_BulletRifleSAP
+	{
+		mesh = WorldItems/ammomaker_BulletRifleS,
+		texture = WorldItems/ammomaker_BulletsAP,
+		scale = 0.012,
+	}
+
+	model ammomaker_BulletRifleSHP
+	{
+		mesh = WorldItems/ammomaker_BulletRifleSHP,
+		texture = WorldItems/ammomaker_Bullets,
+		scale = 0.012,
+	}
+
+	model ammomaker_BulletRifleSTR
+	{
+		mesh = WorldItems/ammomaker_BulletRifleS,
+		texture = WorldItems/ammomaker_BulletsTR,
+		scale = 0.012,
+	}
+
+	model ammomaker_BulletRifleM
+	{
+		mesh = WorldItems/ammomaker_BulletRifleM,
+		texture = WorldItems/ammomaker_Bullets,
+		scale = 0.012,
+	}
+
+	model ammomaker_BulletRifleMAP
+	{
+		mesh = WorldItems/ammomaker_BulletRifleM,
+		texture = WorldItems/ammomaker_BulletsAP,
+		scale = 0.012,
+	}
+
+	model ammomaker_BulletRifleMHP
+	{
+		mesh = WorldItems/ammomaker_BulletRifleMHP,
+		texture = WorldItems/ammomaker_Bullets,
+		scale = 0.012,
+	}
+
+	model ammomaker_BulletRifleMTR
+	{
+		mesh = WorldItems/ammomaker_BulletRifleM,
+		texture = WorldItems/ammomaker_BulletsTR,
+		scale = 0.012,
+	}
+
+	model ammomaker_BulletRifleL
+	{
+		mesh = WorldItems/ammomaker_BulletRifleL,
+		texture = WorldItems/ammomaker_Bullets,
+		scale = 0.012,
+	}
+
+	model ammomaker_BulletRifleLAP
+	{
+		mesh = WorldItems/ammomaker_BulletRifleL,
+		texture = WorldItems/ammomaker_BulletsAP,
+		scale = 0.012,
+	}
+
+	model ammomaker_BulletRifleLHP
+	{
+		mesh = WorldItems/ammomaker_BulletRifleLHP,
+		texture = WorldItems/ammomaker_Bullets,
+		scale = 0.012,
+	}
+
+	model ammomaker_BulletRifleLTR
+	{
+		mesh = WorldItems/ammomaker_BulletRifleL,
+		texture = WorldItems/ammomaker_BulletsTR,
+		scale = 0.012,
+	}
+
+	/* BULLET HANDGUN MODELS */
+
+	model ammomaker_BulletHandgunS
+	{
+		mesh = WorldItems/ammomaker_BulletHandgunS,
+		texture = WorldItems/ammomaker_Bullets,
+		scale = 0.012,
+	}
+
+	model ammomaker_BulletHandgunSAP
+	{
+		mesh = WorldItems/ammomaker_BulletHandgunS,
+		texture = WorldItems/ammomaker_BulletsAP,
+		scale = 0.012,
+	}
+
+	model ammomaker_BulletHandgunSHP
+	{
+		mesh = WorldItems/ammomaker_BulletHandgunSHP,
+		texture = WorldItems/ammomaker_Bullets,
+		scale = 0.012,
+	}
+
+	model ammomaker_BulletHandgunSTR
+	{
+		mesh = WorldItems/ammomaker_BulletHandgunS,
+		texture = WorldItems/ammomaker_BulletsTR,
+		scale = 0.012,
+	}
+
+	model ammomaker_BulletHandgunM
+	{
+		mesh = WorldItems/ammomaker_BulletHandgunM,
+		texture = WorldItems/ammomaker_Bullets,
+		scale = 0.012,
+	}
+
+	model ammomaker_BulletHandgunMAP
+	{
+		mesh = WorldItems/ammomaker_BulletHandgunM,
+		texture = WorldItems/ammomaker_BulletsAP,
+		scale = 0.012,
+	}
+
+	model ammomaker_BulletHandgunMHP
+	{
+		mesh = WorldItems/ammomaker_BulletHandgunMHP,
+		texture = WorldItems/ammomaker_Bullets,
+		scale = 0.012,
+	}
+
+	model ammomaker_BulletHandgunMTR
+	{
+		mesh = WorldItems/ammomaker_BulletHandgunM,
+		texture = WorldItems/ammomaker_BulletsTR,
+		scale = 0.012,
+	}
+
+	model ammomaker_BulletHandgunL
+	{
+		mesh = WorldItems/ammomaker_BulletHandgunL,
+		texture = WorldItems/ammomaker_Bullets,
+		scale = 0.012,
+	}
+
+	model ammomaker_BulletHandgunLAP
+	{
+		mesh = WorldItems/ammomaker_BulletHandgunL,
+		texture = WorldItems/ammomaker_BulletsAP,
+		scale = 0.012,
+	}
+
+	model ammomaker_BulletHandgunLHP
+	{
+		mesh = WorldItems/ammomaker_BulletHandgunLHP,
+		texture = WorldItems/ammomaker_Bullets,
+		scale = 0.012,
+	}
+
+	model ammomaker_BulletHandgunLTR
+	{
+		mesh = WorldItems/ammomaker_BulletHandgunL,
+		texture = WorldItems/ammomaker_BulletsTR,
+		scale = 0.012,
+	}
+
+	/* BULLET SHOTGUN MODELS */
+
+	model ammomaker_Balls00
+	{
+		mesh = WorldItems/ammomaker_Balls00,
+		texture = WorldItems/ammomaker_Balls00,
+		scale = 0.012,
+	}
+
+	model ammomaker_PyroFiller12
+	{
+		mesh = WorldItems/ammomaker_PyroFiller12,
+		texture = WorldItems/ammomaker_PyroFiller12,
+		scale = 0.012,
+	}
+
+	model ammomaker_Slug12
+	{
+		mesh = WorldItems/ammomaker_Slug12,
+		texture = WorldItems/ammomaker_Slug12,
+		scale = 0.012,
+	}
+
+	/* PROJECTILE GRENADE MODELS */
+
+	model ammomaker_Projectile40HE
+	{
+		mesh = WorldItems/ammomaker_Projectile40,
+		texture = WorldItems/ammomaker_Projectile40HE,
+		scale = 0.012,
+	}
+
+	model ammomaker_Projectile40INC
+	{
+		mesh = WorldItems/ammomaker_Projectile40,
+		texture = WorldItems/ammomaker_Projectile40INC,
+		scale = 0.012,
+	}
+
+	model ammomaker_Projectile40MPB
+	{
+		mesh = WorldItems/ammomaker_Projectile40,
+		texture = WorldItems/ammomaker_Projectile40MPB,
+		scale = 0.012,
+	}
+
+	/* PROJECTILE RAR MODELS */
+
+	model ammomaker_ProjectileRarHE
+	{
+		mesh = WorldItems/ammomaker_ProjectileRarHE,
+		texture = WorldItems/ammomaker_ProjectileRarHE,
+		scale = 0.008,
+	}
+
+/* CASING MODELS */
+
+	/* CASING BOTTLENECK MODELS */
+
+	model ammomaker_CasingBottleneckS
+	{
+		mesh = WorldItems/ammomaker_CasingBottleneckS,
+		texture = WorldItems/ammomaker_CasingsBrass,
+		scale = 0.012,
+	}
+
+	model ammomaker_CasingBottleneckM
+	{
+		mesh = WorldItems/ammomaker_CasingBottleneckM,
+		texture = WorldItems/ammomaker_CasingsBrass,
+		scale = 0.012,
+	}
+
+	model ammomaker_CasingBottleneckL
+	{
+		mesh = WorldItems/ammomaker_CasingBottleneckL,
+		texture = WorldItems/ammomaker_CasingsBrass,
+		scale = 0.012,
+	}
+
+	model ammomaker_CasingBottleneckSOld
+	{
+		mesh = WorldItems/ammomaker_CasingBottleneckS,
+		texture = WorldItems/ammomaker_CasingsBrassOld,
+		scale = 0.012,
+	}
+
+	model ammomaker_CasingBottleneckMOld
+	{
+		mesh = WorldItems/ammomaker_CasingBottleneckM,
+		texture = WorldItems/ammomaker_CasingsBrassOld,
+		scale = 0.012,
+	}
+
+	model ammomaker_CasingBottleneckLOld
+	{
+		mesh = WorldItems/ammomaker_CasingBottleneckL,
+		texture = WorldItems/ammomaker_CasingsBrassOld,
+		scale = 0.012,
+	}
+
+	/* CASING BOTTLENECK RIMMED MODELS */
+
+	model ammomaker_CasingBottleneckMRim
+	{
+		mesh = WorldItems/ammomaker_CasingBottleneckMRim,
+		texture = WorldItems/ammomaker_CasingsBrass,
+		scale = 0.012,
+	}
+
+	model ammomaker_CasingBottleneckMRimOld
+	{
+		mesh = WorldItems/ammomaker_CasingBottleneckMRim,
+		texture = WorldItems/ammomaker_CasingsBrassOld,
+		scale = 0.012,
+	}
+
+	/* CASING STRAIGHT MODELS */
+
+	model ammomaker_CasingStraightS
+	{
+		mesh = WorldItems/ammomaker_CasingStraightS,
+		texture = WorldItems/ammomaker_CasingsBrass,
+		scale = 0.012,
+	}
+
+	model ammomaker_CasingStraightM
+	{
+		mesh = WorldItems/ammomaker_CasingStraightM,
+		texture = WorldItems/ammomaker_CasingsBrass,
+		scale = 0.012,
+	}
+
+	model ammomaker_CasingStraightL
+	{
+		mesh = WorldItems/ammomaker_CasingStraightL,
+		texture = WorldItems/ammomaker_CasingsBrass,
+		scale = 0.012,
+	}
+
+	model ammomaker_CasingStraightSOld
+	{
+		mesh = WorldItems/ammomaker_CasingStraightS,
+		texture = WorldItems/ammomaker_CasingsBrassOld,
+		scale = 0.012,
+	}
+
+	model ammomaker_CasingStraightMOld
+	{
+		mesh = WorldItems/ammomaker_CasingStraightM,
+		texture = WorldItems/ammomaker_CasingsBrassOld,
+		scale = 0.012,
+	}
+
+	model ammomaker_CasingStraightLOld
+	{
+		mesh = WorldItems/ammomaker_CasingStraightL,
+		texture = WorldItems/ammomaker_CasingsBrassOld,
+		scale = 0.012,
+	}
+
+	/* CASING STRAIGHT RIMMED MODELS */
+
+	model ammomaker_CasingStraightSRim
+	{
+		mesh = WorldItems/ammomaker_CasingStraightSRim,
+		texture = WorldItems/ammomaker_CasingsBrass,
+		scale = 0.012,
+	}
+
+	model ammomaker_CasingStraightMRim
+	{
+		mesh = WorldItems/ammomaker_CasingStraightMRim,
+		texture = WorldItems/ammomaker_CasingsBrass,
+		scale = 0.012,
+	}
+
+	model ammomaker_CasingStraightLRim
+	{
+		mesh = WorldItems/ammomaker_CasingStraightLRim,
+		texture = WorldItems/ammomaker_CasingsBrass,
+		scale = 0.012,
+	}
+
+	model ammomaker_CasingStraightSRimOld
+	{
+		mesh = WorldItems/ammomaker_CasingStraightSRim,
+		texture = WorldItems/ammomaker_CasingsBrassOld,
+		scale = 0.012,
+	}
+
+	model ammomaker_CasingStraightMRimOld
+	{
+		mesh = WorldItems/ammomaker_CasingStraightMRim,
+		texture = WorldItems/ammomaker_CasingsBrassOld,
+		scale = 0.012,
+	}
+
+	model ammomaker_CasingStraightLRimOld
+	{
+		mesh = WorldItems/ammomaker_CasingStraightLRim,
+		texture = WorldItems/ammomaker_CasingsBrassOld,
+		scale = 0.012,
+	}
+
+	/* HULL SHOTGUN MODELS */
+
+	model ammomaker_HullShotgunS
+	{
+		mesh = WorldItems/ammomaker_HullShotgunS,
+		texture = WorldItems/ammomaker_HullShotgun,
+		scale = 0.008,
+	}
+
+	model ammomaker_HullShotgunL
+	{
+		mesh = WorldItems/ammomaker_HullShotgunL,
+		texture = WorldItems/ammomaker_HullShotgun,
+		scale = 0.008,
+	}
+
+	model ammomaker_HullFiredShotgunS
+	{
+		mesh = WorldItems/ammomaker_HullFiredShotgunS,
+		texture = WorldItems/ammomaker_HullFiredShotgun,
+		scale = 0.008,
+	}
+
+	model ammomaker_HullFiredShotgunL
+	{
+		mesh = WorldItems/ammomaker_HullFiredShotgunL,
+		texture = WorldItems/ammomaker_HullFiredShotgun,
+		scale = 0.008,
+	}
+
+	/* CASING GRENADE MODELS */
+
+	model ammomaker_CasingGrenade
+	{
+		mesh = WorldItems/ammomaker_CasingGrenade,
+		texture = WorldItems/ammomaker_CasingsBlack,
+		scale = 0.008,
+	}
+
+	model ammomaker_CasingGrenadeOld
+	{
+		mesh = WorldItems/ammomaker_CasingGrenade,
+		texture = WorldItems/ammomaker_CasingsBrassOld,
+		scale = 0.008,
+	}
+
+	/* CASING RAR MODELS */
+
+	model ammomaker_CasingRar
+	{
+		mesh = WorldItems/ammomaker_CasingRar,
+		texture = WorldItems/ammomaker_CasingRar,
+		scale = 0.008,
+	}
+
+	model ammomaker_CasingRarOld
+	{
+		mesh = WorldItems/ammomaker_CasingRarOld,
+		texture = WorldItems/ammomaker_CasingsBrassOld,
+		scale = 0.008,
+	}
+
+	/* CASING CALIBRE MODELS */
+
+	model ammomaker_Casing46x30
+	{
+		mesh = WorldItems/ammomaker_Casing46x30,
+		texture = WorldItems/ammomaker_CasingsBrass,
+		scale = 0.012,
+	}
+
+	model ammomaker_Casing46x30Old
+	{
+		mesh = WorldItems/ammomaker_Casing46x30,
+		texture = WorldItems/ammomaker_CasingsBrassOld,
+		scale = 0.012,
+	}
+
+	model ammomaker_Casing545x39
+	{
+		mesh = WorldItems/ammomaker_Casing545x39,
+		texture = WorldItems/ammomaker_CasingsBrown,
+		scale = 0.012,
+	}
+
+	model ammomaker_Casing545x39Old
+	{
+		mesh = WorldItems/ammomaker_Casing545x39,
+		texture = WorldItems/ammomaker_CasingsBrassOld,
+		scale = 0.012,
+	}
+
+	model ammomaker_Casing223Rem
+	{
+		mesh = WorldItems/ammomaker_Casing223Rem,
+		texture = WorldItems/ammomaker_CasingsBrass,
+		scale = 0.012,
+	}
+
+	model ammomaker_Casing223RemOld
+	{
+		mesh = WorldItems/ammomaker_Casing223Rem,
+		texture = WorldItems/ammomaker_CasingsBrassOld,
+		scale = 0.012,
+	}
+
+	model ammomaker_Casing556x45NATO
+	{
+		mesh = WorldItems/ammomaker_Casing556x45NATO,
+		texture = WorldItems/ammomaker_CasingsBrass,
+		scale = 0.012,
+	}
+
+	model ammomaker_Casing556x45NATOOld
+	{
+		mesh = WorldItems/ammomaker_Casing556x45NATO,
+		texture = WorldItems/ammomaker_CasingsBrassOld,
+		scale = 0.012,
+	}
+
+	model ammomaker_Casing57x28
+	{
+		mesh = WorldItems/ammomaker_Casing57x28,
+		texture = WorldItems/ammomaker_CasingsBrass,
+		scale = 0.012,
+	}
+
+	model ammomaker_Casing57x28Old
+	{
+		mesh = WorldItems/ammomaker_Casing57x28,
+		texture = WorldItems/ammomaker_CasingsBrassOld,
+		scale = 0.012,
+	}
+
+	model ammomaker_Casing22LR
+	{
+		mesh = WorldItems/ammomaker_Casing22LR,
+		texture = WorldItems/ammomaker_CasingsBrass,
+		scale = 0.012,
+	}
+
+	model ammomaker_Casing22LROld
+	{
+		mesh = WorldItems/ammomaker_Casing22LR,
+		texture = WorldItems/ammomaker_CasingsBrassOld,
+		scale = 0.012,
+	}
+
+	model ammomaker_Casing58x42
+	{
+		mesh = WorldItems/ammomaker_Casing58x42,
+		texture = WorldItems/ammomaker_CasingsBlack,
+		scale = 0.012,
+	}
+
+	model ammomaker_Casing58x42Old
+	{
+		mesh = WorldItems/ammomaker_Casing58x42,
+		texture = WorldItems/ammomaker_CasingsBrassOld,
+		scale = 0.012,
+	}
+
+	model ammomaker_Casing25ACP
+	{
+		mesh = WorldItems/ammomaker_Casing25ACP,
+		texture = WorldItems/ammomaker_CasingsBrass,
+		scale = 0.012,
+	}
+
+	model ammomaker_Casing25ACPOld
+	{
+		mesh = WorldItems/ammomaker_Casing25ACP,
+		texture = WorldItems/ammomaker_CasingsBrassOld,
+		scale = 0.012,
+	}
+
+	model ammomaker_Casing65x50SRAris
+	{
+		mesh = WorldItems/ammomaker_Casing65x50SRAris,
+		texture = WorldItems/ammomaker_CasingsBrass,
+		scale = 0.012,
+	}
+
+	model ammomaker_Casing65x50SRArisOld
+	{
+		mesh = WorldItems/ammomaker_Casing65x50SRAris,
+		texture = WorldItems/ammomaker_CasingsBrassOld,
+		scale = 0.012,
+	}
+
+	model ammomaker_Casing65x52Carc
+	{
+		mesh = WorldItems/ammomaker_Casing65x52Carc,
+		texture = WorldItems/ammomaker_CasingsBrass,
+		scale = 0.012,
+	}
+
+	model ammomaker_Casing65x52CarcOld
+	{
+		mesh = WorldItems/ammomaker_Casing65x52Carc,
+		texture = WorldItems/ammomaker_CasingsBrassOld,
+		scale = 0.012,
+	}
+
+	model ammomaker_Casing3030Win
+	{
+		mesh = WorldItems/ammomaker_Casing3030Win,
+		texture = WorldItems/ammomaker_CasingsBrass,
+		scale = 0.012,
+	}
+
+	model ammomaker_Casing3030WinOld
+	{
+		mesh = WorldItems/ammomaker_Casing3030Win,
+		texture = WorldItems/ammomaker_CasingsBrassOld,
+		scale = 0.012,
+	}
+
+	model ammomaker_Casing30Carbine
+	{
+		mesh = WorldItems/ammomaker_Casing30Carbine,
+		texture = WorldItems/ammomaker_CasingsBrass,
+		scale = 0.012,
+	}
+
+	model ammomaker_Casing30CarbineOld
+	{
+		mesh = WorldItems/ammomaker_Casing30Carbine,
+		texture = WorldItems/ammomaker_CasingsBrassOld,
+		scale = 0.012,
+	}
+
+	model ammomaker_Casing762x38RNag
+	{
+		mesh = WorldItems/ammomaker_Casing762x38RNag,
+		texture = WorldItems/ammomaker_CasingsBrass,
+		scale = 0.012,
+	}
+
+	model ammomaker_Casing762x38RNagOld
+	{
+		mesh = WorldItems/ammomaker_Casing762x38RNag,
+		texture = WorldItems/ammomaker_CasingsBrassOld,
+		scale = 0.012,
+	}
+
+	model ammomaker_Casing762x51NATO
+	{
+		mesh = WorldItems/ammomaker_Casing762x51NATO,
+		texture = WorldItems/ammomaker_CasingsSilver,
+		scale = 0.012,
+	}
+
+	model ammomaker_Casing762x51NATOOld
+	{
+		mesh = WorldItems/ammomaker_Casing762x51NATO,
+		texture = WorldItems/ammomaker_CasingsBrassOld,
+		scale = 0.012,
+	}
+
+	model ammomaker_Casing75x54
+	{
+		mesh = WorldItems/ammomaker_Casing75x54,
+		texture = WorldItems/ammomaker_CasingsBrass,
+		scale = 0.012,
+	}
+
+	model ammomaker_Casing75x54Old
+	{
+		mesh = WorldItems/ammomaker_Casing75x54,
+		texture = WorldItems/ammomaker_CasingsBrassOld,
+		scale = 0.012,
+	}
+
+	model ammomaker_Casing3006Spring
+	{
+		mesh = WorldItems/ammomaker_Casing3006Spring,
+		texture = WorldItems/ammomaker_CasingsBrass,
+		scale = 0.012,
+	}
+
+	model ammomaker_Casing3006SpringOld
+	{
+		mesh = WorldItems/ammomaker_Casing3006Spring,
+		texture = WorldItems/ammomaker_CasingsBrassOld,
+		scale = 0.012,
+	}
+
+	model ammomaker_Casing308Win
+	{
+		mesh = WorldItems/ammomaker_Casing308Win,
+		texture = WorldItems/ammomaker_CasingsBrass,
+		scale = 0.012,
+	}
+
+	model ammomaker_Casing308WinOld
+	{
+		mesh = WorldItems/ammomaker_Casing308Win,
+		texture = WorldItems/ammomaker_CasingsBrassOld,
+		scale = 0.012,
+	}
+
+	model ammomaker_Casing762x25Tok
+	{
+		mesh = WorldItems/ammomaker_Casing762x25Tok,
+		texture = WorldItems/ammomaker_CasingsBrown,
+		scale = 0.012,
+	}
+
+	model ammomaker_Casing762x25TokOld
+	{
+		mesh = WorldItems/ammomaker_Casing762x25Tok,
+		texture = WorldItems/ammomaker_CasingsBrassOld,
+		scale = 0.012,
+	}
+
+	model ammomaker_Casing765x21Para
+	{
+		mesh = WorldItems/ammomaker_Casing765x21Para,
+		texture = WorldItems/ammomaker_CasingsBrass,
+		scale = 0.012,
+	}
+
+	model ammomaker_Casing765x21ParaOld
+	{
+		mesh = WorldItems/ammomaker_Casing765x21Para,
+		texture = WorldItems/ammomaker_CasingsBrassOld,
+		scale = 0.012,
+	}
+
+	model ammomaker_Casing762x39
+	{
+		mesh = WorldItems/ammomaker_Casing762x39,
+		texture = WorldItems/ammomaker_CasingsSteel,
+		scale = 0.012,
+	}
+
+	model ammomaker_Casing762x39Old
+	{
+		mesh = WorldItems/ammomaker_Casing762x39,
+		texture = WorldItems/ammomaker_CasingsBrassOld,
+		scale = 0.012,
+	}
+
+	model ammomaker_Casing303British
+	{
+		mesh = WorldItems/ammomaker_Casing303British,
+		texture = WorldItems/ammomaker_CasingsBrass,
+		scale = 0.012,
+	}
+
+	model ammomaker_Casing303BritishOld
+	{
+		mesh = WorldItems/ammomaker_Casing303British,
+		texture = WorldItems/ammomaker_CasingsBrassOld,
+		scale = 0.012,
+	}
+
+	model ammomaker_Casing762x54R
+	{
+		mesh = WorldItems/ammomaker_Casing762x54R,
+		texture = WorldItems/ammomaker_CasingsBrass,
+		scale = 0.012,
+	}
+
+	model ammomaker_Casing762x54ROld
+	{
+		mesh = WorldItems/ammomaker_Casing762x54R,
+		texture = WorldItems/ammomaker_CasingsBrassOld,
+		scale = 0.012,
+	}
+
+	model ammomaker_Casing32ACP
+	{
+		mesh = WorldItems/ammomaker_Casing32ACP,
+		texture = WorldItems/ammomaker_CasingsBrass,
+		scale = 0.012,
+	}
+
+	model ammomaker_Casing32ACPOld
+	{
+		mesh = WorldItems/ammomaker_Casing32ACP,
+		texture = WorldItems/ammomaker_CasingsBrassOld,
+		scale = 0.012,
+	}
+
+	model ammomaker_Casing792x33Kurz
+	{
+		mesh = WorldItems/ammomaker_Casing792x33Kurz,
+		texture = WorldItems/ammomaker_CasingsBrown,
+		scale = 0.012,
+	}
+
+	model ammomaker_Casing792x33KurzOld
+	{
+		mesh = WorldItems/ammomaker_Casing792x33Kurz,
+		texture = WorldItems/ammomaker_CasingsBrassOld,
+		scale = 0.012,
+	}
+
+	model ammomaker_Casing792x57Maus
+	{
+		mesh = WorldItems/ammomaker_Casing792x57Maus,
+		texture = WorldItems/ammomaker_CasingsBrass,
+		scale = 0.012,
+	}
+
+	model ammomaker_Casing792x57MausOld
+	{
+		mesh = WorldItems/ammomaker_Casing792x57Maus,
+		texture = WorldItems/ammomaker_CasingsBrassOld,
+		scale = 0.012,
+	}
+
+	model ammomaker_Casing8x50RLeb
+	{
+		mesh = WorldItems/ammomaker_Casing8x50RLeb,
+		texture = WorldItems/ammomaker_CasingsBrown,
+		scale = 0.012,
+	}
+
+	model ammomaker_Casing8x50RLebOld
+	{
+		mesh = WorldItems/ammomaker_Casing8x50RLeb,
+		texture = WorldItems/ammomaker_CasingsBrassOld,
+		scale = 0.012,
+	}
+
+	model ammomaker_Casing8x27RLeb
+	{
+		mesh = WorldItems/ammomaker_Casing8x27RLeb,
+		texture = WorldItems/ammomaker_CasingsBrass,
+		scale = 0.012,
+	}
+
+	model ammomaker_Casing8x27RLebOld
+	{
+		mesh = WorldItems/ammomaker_Casing8x27RLeb,
+		texture = WorldItems/ammomaker_CasingsBrassOld,
+		scale = 0.012,
+	}
+
+	model ammomaker_Casing86x43BLK
+	{
+		mesh = WorldItems/ammomaker_Casing86x43BLK,
+		texture = WorldItems/ammomaker_CasingsBrass,
+		scale = 0.012,
+	}
+
+	model ammomaker_Casing86x43BLKOld
+	{
+		mesh = WorldItems/ammomaker_Casing86x43BLK,
+		texture = WorldItems/ammomaker_CasingsBrassOld,
+		scale = 0.012,
+	}
+
+	model ammomaker_Casing338Lapua
+	{
+		mesh = WorldItems/ammomaker_Casing338Lapua,
+		texture = WorldItems/ammomaker_CasingsBrass,
+		scale = 0.012,
+	}
+
+	model ammomaker_Casing338LapuaOld
+	{
+		mesh = WorldItems/ammomaker_Casing338Lapua,
+		texture = WorldItems/ammomaker_CasingsBrassOld,
+		scale = 0.012,
+	}
+
+	model ammomaker_Casing380ACP
+	{
+		mesh = WorldItems/ammomaker_Casing380ACP,
+		texture = WorldItems/ammomaker_CasingsBrass,
+		scale = 0.012,
+	}
+
+	model ammomaker_Casing380ACPOld
+	{
+		mesh = WorldItems/ammomaker_Casing380ACP,
+		texture = WorldItems/ammomaker_CasingsBrassOld,
+		scale = 0.012,
+	}
+
+	model ammomaker_Casing9x25Maus
+	{
+		mesh = WorldItems/ammomaker_Casing9x25Maus,
+		texture = WorldItems/ammomaker_CasingsBrass,
+		scale = 0.012,
+	}
+
+	model ammomaker_Casing9x25MausOld
+	{
+		mesh = WorldItems/ammomaker_Casing9x25Maus,
+		texture = WorldItems/ammomaker_CasingsBrassOld,
+		scale = 0.012,
+	}
+
+	model ammomaker_Casing9x19Para
+	{
+		mesh = WorldItems/ammomaker_Casing9x19Para,
+		texture = WorldItems/ammomaker_CasingsBrass,
+		scale = 0.012,
+	}
+
+	model ammomaker_Casing9x19ParaOld
+	{
+		mesh = WorldItems/ammomaker_Casing9x19Para,
+		texture = WorldItems/ammomaker_CasingsBrassOld,
+		scale = 0.012,
+	}
+
+	model ammomaker_Casing38SP
+	{
+		mesh = WorldItems/ammomaker_Casing38SP,
+		texture = WorldItems/ammomaker_CasingsBrass,
+		scale = 0.012,
+	}
+
+	model ammomaker_Casing38SPOld
+	{
+		mesh = WorldItems/ammomaker_Casing38SP,
+		texture = WorldItems/ammomaker_CasingsBrassOld,
+		scale = 0.012,
+	}
+
+	model ammomaker_Casing357Mag
+	{
+		mesh = WorldItems/ammomaker_Casing357Mag,
+		texture = WorldItems/ammomaker_CasingsSilver,
+		scale = 0.012,
+	}
+
+	model ammomaker_Casing357MagOld
+	{
+		mesh = WorldItems/ammomaker_Casing357Mag,
+		texture = WorldItems/ammomaker_CasingsBrassOld,
+		scale = 0.012,
+	}
+
+	model ammomaker_Casing9x39
+	{
+		mesh = WorldItems/ammomaker_Casing9x39,
+		texture = WorldItems/ammomaker_CasingsBlack,
+		scale = 0.012,
+	}
+
+	model ammomaker_Casing9x39Old
+	{
+		mesh = WorldItems/ammomaker_Casing9x39,
+		texture = WorldItems/ammomaker_CasingsBrassOld,
+		scale = 0.012,
+	}
+
+	model ammomaker_Casing9x18Mak
+	{
+		mesh = WorldItems/ammomaker_Casing9x18Mak,
+		texture = WorldItems/ammomaker_CasingsBrown,
+		scale = 0.012,
+	}
+
+	model ammomaker_Casing9x18MakOld
+	{
+		mesh = WorldItems/ammomaker_Casing9x18Mak,
+		texture = WorldItems/ammomaker_CasingsBrassOld,
+		scale = 0.012,
+	}
+
+	model ammomaker_Casing10x25Auto
+	{
+		mesh = WorldItems/ammomaker_Casing10x25Auto,
+		texture = WorldItems/ammomaker_CasingsBrass,
+		scale = 0.012,
+	}
+
+	model ammomaker_Casing10x25AutoOld
+	{
+		mesh = WorldItems/ammomaker_Casing10x25Auto,
+		texture = WorldItems/ammomaker_CasingsBrassOld,
+		scale = 0.012,
+	}
+
+	model ammomaker_Casing40SW
+	{
+		mesh = WorldItems/ammomaker_Casing40SW,
+		texture = WorldItems/ammomaker_CasingsBrass,
+		scale = 0.012,
+	}
+
+	model ammomaker_Casing40SWOld
+	{
+		mesh = WorldItems/ammomaker_Casing40SW,
+		texture = WorldItems/ammomaker_CasingsBrassOld,
+		scale = 0.012,
+	}
+
+	model ammomaker_Casing4440WCF
+	{
+		mesh = WorldItems/ammomaker_Casing4440WCF,
+		texture = WorldItems/ammomaker_CasingsBrass,
+		scale = 0.012,
+	}
+
+	model ammomaker_Casing4440WCFOld
+	{
+		mesh = WorldItems/ammomaker_Casing4440WCF,
+		texture = WorldItems/ammomaker_CasingsBrassOld,
+		scale = 0.012,
+	}
+
+	model ammomaker_Casing44Mag
+	{
+		mesh = WorldItems/ammomaker_Casing44Mag,
+		texture = WorldItems/ammomaker_CasingsBrass,
+		scale = 0.012,
+	}
+
+	model ammomaker_Casing44MagOld
+	{
+		mesh = WorldItems/ammomaker_Casing44Mag,
+		texture = WorldItems/ammomaker_CasingsBrassOld,
+		scale = 0.012,
+	}
+
+	model ammomaker_Casing45ACP
+	{
+		mesh = WorldItems/ammomaker_Casing45ACP,
+		texture = WorldItems/ammomaker_CasingsBrass,
+		scale = 0.012,
+	}
+
+	model ammomaker_Casing45ACPOld
+	{
+		mesh = WorldItems/ammomaker_Casing45ACP,
+		texture = WorldItems/ammomaker_CasingsBrassOld,
+		scale = 0.012,
+	}
+
+	model ammomaker_Casing45LC
+	{
+		mesh = WorldItems/ammomaker_Casing45LC,
+		texture = WorldItems/ammomaker_CasingsBrass,
+		scale = 0.012,
+	}
+
+	model ammomaker_Casing45LCOld
+	{
+		mesh = WorldItems/ammomaker_Casing45LC,
+		texture = WorldItems/ammomaker_CasingsBrassOld,
+		scale = 0.012,
+	}
+
+	model ammomaker_Casing4570Gov
+	{
+		mesh = WorldItems/ammomaker_Casing4570Gov,
+		texture = WorldItems/ammomaker_CasingsBrass,
+		scale = 0.012,
+	}
+
+	model ammomaker_Casing4570GovOld
+	{
+		mesh = WorldItems/ammomaker_Casing4570Gov,
+		texture = WorldItems/ammomaker_CasingsBrassOld,
+		scale = 0.012,
+	}
+
+	model ammomaker_Casing50AE
+	{
+		mesh = WorldItems/ammomaker_Casing50AE,
+		texture = WorldItems/ammomaker_CasingsBrass,
+		scale = 0.012,
+	}
+
+	model ammomaker_Casing50AEOld
+	{
+		mesh = WorldItems/ammomaker_Casing50AE,
+		texture = WorldItems/ammomaker_CasingsBrassOld,
+		scale = 0.012,
+	}
+
+	model ammomaker_Casing500SWMag
+	{
+		mesh = WorldItems/ammomaker_Casing500SWMag,
+		texture = WorldItems/ammomaker_CasingsBrass,
+		scale = 0.012,
+	}
+
+	model ammomaker_Casing500SWMagOld
+	{
+		mesh = WorldItems/ammomaker_Casing500SWMag,
+		texture = WorldItems/ammomaker_CasingsBrassOld,
+		scale = 0.012,
+	}
+
+	model ammomaker_Casing50BMG
+	{
+		mesh = WorldItems/ammomaker_Casing50BMG,
+		texture = WorldItems/ammomaker_CasingsBrass,
+		scale = 0.012,
+	}
+
+	model ammomaker_Casing50BMGOld
+	{
+		mesh = WorldItems/ammomaker_Casing50BMG,
+		texture = WorldItems/ammomaker_CasingsBrassOld,
+		scale = 0.012,
+	}
+
+	model ammomaker_Casing127x108
+	{
+		mesh = WorldItems/ammomaker_Casing127x108,
+		texture = WorldItems/ammomaker_CasingsBrass,
+		scale = 0.012,
+	}
+
+	model ammomaker_Casing127x108Old
+	{
+		mesh = WorldItems/ammomaker_Casing127x108,
+		texture = WorldItems/ammomaker_CasingsBrassOld,
+		scale = 0.012,
+	}
+
+	model ammomaker_Casing127x55
+	{
+		mesh = WorldItems/ammomaker_Casing127x55,
+		texture = WorldItems/ammomaker_CasingsBrass,
+		scale = 0.012,
+	}
+
+	model ammomaker_Casing127x55Old
+	{
+		mesh = WorldItems/ammomaker_Casing127x55,
+		texture = WorldItems/ammomaker_CasingsBrassOld,
+		scale = 0.012,
+	}
+
+	/* HULL SHOTGUN CALIBRE MODELS */
+
+	model ammomaker_HullShotgun410Buck00
+	{
+		mesh = WorldItems/ammomaker_HullShotgun410,
+		texture = WorldItems/ammomaker_HullShotgunRed,
+		scale = 0.008,
+	}
+
+	model ammomaker_HullShotgun20Buck00
+	{
+		mesh = WorldItems/ammomaker_HullShotgun20,
+		texture = WorldItems/ammomaker_HullShotgunYellow,
+		scale = 0.008,
+	}
+
+	model ammomaker_HullShotgun12Buck00
+	{
+		mesh = WorldItems/ammomaker_HullShotgun12,
+		texture = WorldItems/ammomaker_HullShotgunRed,
+		scale = 0.008,
+	}
+
+	model ammomaker_HullShotgun12Dragon
+	{
+		mesh = WorldItems/ammomaker_HullShotgun12,
+		texture = WorldItems/ammomaker_HullShotgunOrange,
+		scale = 0.008,
+	}
+
+	model ammomaker_HullShotgun12Slug
+	{
+		mesh = WorldItems/ammomaker_HullShotgun12,
+		texture = WorldItems/ammomaker_HullShotgunGreen,
+		scale = 0.008,
+	}
+
+	model ammomaker_HullShotgun10Buck00
+	{
+		mesh = WorldItems/ammomaker_HullShotgun10,
+		texture = WorldItems/ammomaker_HullShotgunRed,
+		scale = 0.008,
+	}
+
+	model ammomaker_HullShotgun4Buck00
+	{
+		mesh = WorldItems/ammomaker_HullShotgun4,
+		texture = WorldItems/ammomaker_HullShotgunRed,
+		scale = 0.008,
+	}
+
+	model ammomaker_HullFiredShotgun410Buck00
+	{
+		mesh = WorldItems/ammomaker_HullFiredShotgun410,
+		texture = WorldItems/ammomaker_HullFiredShotgunRed,
+		scale = 0.008,
+	}
+
+	model ammomaker_HullFiredShotgun20Buck00
+	{
+		mesh = WorldItems/ammomaker_HullFiredShotgun20,
+		texture = WorldItems/ammomaker_HullFiredShotgunYellow,
+		scale = 0.008,
+	}
+
+	model ammomaker_HullFiredShotgun12Buck00
+	{
+		mesh = WorldItems/ammomaker_HullFiredShotgun12,
+		texture = WorldItems/ammomaker_HullFiredShotgunRed,
+		scale = 0.008,
+	}
+
+	model ammomaker_HullFiredShotgun12Dragon
+	{
+		mesh = WorldItems/ammomaker_HullFiredShotgun12,
+		texture = WorldItems/ammomaker_HullFiredShotgunOrange,
+		scale = 0.008,
+	}
+
+	model ammomaker_HullFiredShotgun12Slug
+	{
+		mesh = WorldItems/ammomaker_HullFiredShotgun12,
+		texture = WorldItems/ammomaker_HullFiredShotgunGreen,
+		scale = 0.008,
+	}
+
+	model ammomaker_HullFiredShotgun10Buck00
+	{
+		mesh = WorldItems/ammomaker_HullFiredShotgun10,
+		texture = WorldItems/ammomaker_HullFiredShotgunRed,
+		scale = 0.008,
+	}
+
+	model ammomaker_HullFiredShotgun4Buck00
+	{
+		mesh = WorldItems/ammomaker_HullFiredShotgun4,
+		texture = WorldItems/ammomaker_HullFiredShotgunRed,
+		scale = 0.008,
+	}
+
+/* PRIMER MODELS */
+
+	/* PRIMER CUPS ITEMS */
+
+	model ammomaker_PrimerCupsS
+	{
+		mesh = WorldItems/ammomaker_PrimerCupsS,
+		texture = WorldItems/ammomaker_PrimerCupsS,
+		scale = 0.02,
+	}
+
+	model ammomaker_PrimerCupsM
+	{
+		mesh = WorldItems/ammomaker_PrimerCupsM,
+		texture = WorldItems/ammomaker_PrimerCupsM,
+		scale = 0.02,
+	}
+
+	model ammomaker_PrimerCupsL
+	{
+		mesh = WorldItems/ammomaker_PrimerCupsL,
+		texture = WorldItems/ammomaker_PrimerCupsL,
+		scale = 0.02,
+	}
+
+	/* PRIMER MODELS */
+
+	model ammomaker_PrimerS
+	{
+		mesh = WorldItems/ammomaker_PrimerS,
+		texture = WorldItems/ammomaker_CasingsBrass,
+		scale = 0.012,
+	}
+
+	model ammomaker_PrimerM
+	{
+		mesh = WorldItems/ammomaker_PrimerM,
+		texture = WorldItems/ammomaker_CasingsBrass,
+		scale = 0.012,
+	}
+
+	model ammomaker_PrimerL
+	{
+		mesh = WorldItems/ammomaker_PrimerL,
+		texture = WorldItems/ammomaker_CasingsBrass,
+		scale = 0.012,
+	}
+
+/* PACKED AMMO PARTS MODELS */
+
+	/* BOX AMMO PARTS MODELS */
+
+	model ammomaker_BoxBulletsRifleS
+	{
+		mesh = WorldItems/ammomaker_BoxBulletsRifleS,
+		texture = WorldItems/ammomaker_BoxBulletsRifleS,
+		scale = 0.01,
+	}
+
+	model ammomaker_BoxBulletsRifleSAP
+	{
+		mesh = WorldItems/ammomaker_BoxBulletsRifleS,
+		texture = WorldItems/ammomaker_BoxBulletsRifleSAP,
+		scale = 0.01,
+	}
+
+	model ammomaker_BoxBulletsRifleSHP
+	{
+		mesh = WorldItems/ammomaker_BoxBulletsRifleS,
+		texture = WorldItems/ammomaker_BoxBulletsRifleSHP,
+		scale = 0.01,
+	}
+
+	model ammomaker_BoxBulletsRifleSTR
+	{
+		mesh = WorldItems/ammomaker_BoxBulletsRifleS,
+		texture = WorldItems/ammomaker_BoxBulletsRifleSTR,
+		scale = 0.01,
+	}
+
+	model ammomaker_BoxBulletsRifleM
+	{
+		mesh = WorldItems/ammomaker_BoxBulletsRifleM,
+		texture = WorldItems/ammomaker_BoxBulletsRifleM,
+		scale = 0.01,
+	}
+
+	model ammomaker_BoxBulletsRifleMAP
+	{
+		mesh = WorldItems/ammomaker_BoxBulletsRifleM,
+		texture = WorldItems/ammomaker_BoxBulletsRifleMAP,
+		scale = 0.01,
+	}
+
+	model ammomaker_BoxBulletsRifleMHP
+	{
+		mesh = WorldItems/ammomaker_BoxBulletsRifleM,
+		texture = WorldItems/ammomaker_BoxBulletsRifleMHP,
+		scale = 0.01,
+	}
+
+	model ammomaker_BoxBulletsRifleMTR
+	{
+		mesh = WorldItems/ammomaker_BoxBulletsRifleM,
+		texture = WorldItems/ammomaker_BoxBulletsRifleMTR,
+		scale = 0.01,
+	}
+
+	model ammomaker_BoxBulletsRifleL
+	{
+		mesh = WorldItems/ammomaker_BoxBulletsRifleL,
+		texture = WorldItems/ammomaker_BoxBulletsRifleL,
+		scale = 0.01,
+	}
+
+	model ammomaker_BoxBulletsRifleLAP
+	{
+		mesh = WorldItems/ammomaker_BoxBulletsRifleL,
+		texture = WorldItems/ammomaker_BoxBulletsRifleLAP,
+		scale = 0.01,
+	}
+
+	model ammomaker_BoxBulletsRifleLHP
+	{
+		mesh = WorldItems/ammomaker_BoxBulletsRifleL,
+		texture = WorldItems/ammomaker_BoxBulletsRifleLHP,
+		scale = 0.01,
+	}
+
+	model ammomaker_BoxBulletsRifleLTR
+	{
+		mesh = WorldItems/ammomaker_BoxBulletsRifleL,
+		texture = WorldItems/ammomaker_BoxBulletsRifleLTR,
+		scale = 0.01,
+	}
+
+	model ammomaker_BoxBulletsHandgunS
+	{
+		mesh = WorldItems/ammomaker_BoxBulletsHandgunS,
+		texture = WorldItems/ammomaker_BoxBulletsHandgunS,
+		scale = 0.01,
+	}
+
+	model ammomaker_BoxBulletsHandgunSAP
+	{
+		mesh = WorldItems/ammomaker_BoxBulletsHandgunS,
+		texture = WorldItems/ammomaker_BoxBulletsHandgunSAP,
+		scale = 0.01,
+	}
+
+	model ammomaker_BoxBulletsHandgunSHP
+	{
+		mesh = WorldItems/ammomaker_BoxBulletsHandgunS,
+		texture = WorldItems/ammomaker_BoxBulletsHandgunSHP,
+		scale = 0.01,
+	}
+
+	model ammomaker_BoxBulletsHandgunSTR
+	{
+		mesh = WorldItems/ammomaker_BoxBulletsHandgunS,
+		texture = WorldItems/ammomaker_BoxBulletsHandgunSTR,
+		scale = 0.01,
+	}
+
+	model ammomaker_BoxBulletsHandgunM
+	{
+		mesh = WorldItems/ammomaker_BoxBulletsHandgunM,
+		texture = WorldItems/ammomaker_BoxBulletsHandgunM,
+		scale = 0.01,
+	}
+
+	model ammomaker_BoxBulletsHandgunMAP
+	{
+		mesh = WorldItems/ammomaker_BoxBulletsHandgunM,
+		texture = WorldItems/ammomaker_BoxBulletsHandgunMAP,
+		scale = 0.01,
+	}
+
+	model ammomaker_BoxBulletsHandgunMHP
+	{
+		mesh = WorldItems/ammomaker_BoxBulletsHandgunM,
+		texture = WorldItems/ammomaker_BoxBulletsHandgunMHP,
+		scale = 0.01,
+	}
+
+	model ammomaker_BoxBulletsHandgunMTR
+	{
+		mesh = WorldItems/ammomaker_BoxBulletsHandgunM,
+		texture = WorldItems/ammomaker_BoxBulletsHandgunMTR,
+		scale = 0.01,
+	}
+
+	model ammomaker_BoxBulletsHandgunL
+	{
+		mesh = WorldItems/ammomaker_BoxBulletsHandgunL,
+		texture = WorldItems/ammomaker_BoxBulletsHandgunL,
+		scale = 0.01,
+	}
+
+	model ammomaker_BoxBulletsHandgunLAP
+	{
+		mesh = WorldItems/ammomaker_BoxBulletsHandgunL,
+		texture = WorldItems/ammomaker_BoxBulletsHandgunLAP,
+		scale = 0.01,
+	}
+
+	model ammomaker_BoxBulletsHandgunLHP
+	{
+		mesh = WorldItems/ammomaker_BoxBulletsHandgunL,
+		texture = WorldItems/ammomaker_BoxBulletsHandgunLHP,
+		scale = 0.01,
+	}
+
+	model ammomaker_BoxBulletsHandgunLTR
+	{
+		mesh = WorldItems/ammomaker_BoxBulletsHandgunL,
+		texture = WorldItems/ammomaker_BoxBulletsHandgunLTR,
+		scale = 0.01,
+	}
+
+	model ammomaker_BoxBalls00
+	{
+		mesh = WorldItems/ammomaker_BoxBalls00,
+		texture = WorldItems/ammomaker_BoxBalls00,
+		scale = 0.01,
+	}
+
+	model ammomaker_BoxPyroFiller12
+	{
+		mesh = WorldItems/ammomaker_BoxPyroFiller12,
+		texture = WorldItems/ammomaker_BoxPyroFiller12,
+		scale = 0.01,
+	}
+
+	model ammomaker_BoxSlugs12
+	{
+		mesh = WorldItems/ammomaker_BoxSlugs12,
+		texture = WorldItems/ammomaker_BoxSlugs12,
+		scale = 0.01,
+	}
+
+	model ammomaker_BoxCasingsBottleneckS
+	{
+		mesh = WorldItems/ammomaker_BoxCasingsBottleneckS,
+		texture = WorldItems/ammomaker_BoxCasingsBottleneckS,
+		scale = 0.01,
+	}
+
+	model ammomaker_BoxCasingsBottleneckM
+	{
+		mesh = WorldItems/ammomaker_BoxCasingsBottleneckM,
+		texture = WorldItems/ammomaker_BoxCasingsBottleneckM,
+		scale = 0.01,
+	}
+
+	model ammomaker_BoxCasingsBottleneckL
+	{
+		mesh = WorldItems/ammomaker_BoxCasingsBottleneckL,
+		texture = WorldItems/ammomaker_BoxCasingsBottleneckL,
+		scale = 0.01,
+	}
+
+	model ammomaker_BoxCasingsBottleneckMRim
+	{
+		mesh = WorldItems/ammomaker_BoxCasingsBottleneckMRim,
+		texture = WorldItems/ammomaker_BoxCasingsBottleneckMRim,
+		scale = 0.01,
+	}
+
+	model ammomaker_BoxCasingsStraightS
+	{
+		mesh = WorldItems/ammomaker_BoxCasingsStraightS,
+		texture = WorldItems/ammomaker_BoxCasingsStraightS,
+		scale = 0.01,
+	}
+
+	model ammomaker_BoxCasingsStraightM
+	{
+		mesh = WorldItems/ammomaker_BoxCasingsStraightM,
+		texture = WorldItems/ammomaker_BoxCasingsStraightM,
+		scale = 0.01,
+	}
+
+	model ammomaker_BoxCasingsStraightL
+	{
+		mesh = WorldItems/ammomaker_BoxCasingsStraightL,
+		texture = WorldItems/ammomaker_BoxCasingsStraightL,
+		scale = 0.01,
+	}
+
+	model ammomaker_BoxCasingsStraightSRim
+	{
+		mesh = WorldItems/ammomaker_BoxCasingsStraightSRim,
+		texture = WorldItems/ammomaker_BoxCasingsStraightSRim,
+		scale = 0.01,
+	}
+
+	model ammomaker_BoxCasingsStraightMRim
+	{
+		mesh = WorldItems/ammomaker_BoxCasingsStraightMRim,
+		texture = WorldItems/ammomaker_BoxCasingsStraightMRim,
+		scale = 0.01,
+	}
+
+	model ammomaker_BoxCasingsStraightLRim
+	{
+		mesh = WorldItems/ammomaker_BoxCasingsStraightLRim,
+		texture = WorldItems/ammomaker_BoxCasingsStraightLRim,
+		scale = 0.01,
+	}
+
+	model ammomaker_BoxHullsShotgunS
+	{
+		mesh = WorldItems/ammomaker_BoxHullsShotgunS,
+		texture = WorldItems/ammomaker_BoxHullsShotgunS,
+		scale = 0.008,
+	}
+
+	model ammomaker_BoxHullsShotgunL
+	{
+		mesh = WorldItems/ammomaker_BoxHullsShotgunL,
+		texture = WorldItems/ammomaker_BoxHullsShotgunL,
+		scale = 0.008,
+	}
+
+	model ammomaker_BoxPrimerS
+	{
+		mesh = WorldItems/ammomaker_BoxPrimerS,
+		texture = WorldItems/ammomaker_BoxPrimerS,
+		scale = 0.01,
+	}
+
+	model ammomaker_BoxPrimerM
+	{
+		mesh = WorldItems/ammomaker_BoxPrimerM,
+		texture = WorldItems/ammomaker_BoxPrimerM,
+		scale = 0.01,
+	}
+
+	model ammomaker_BoxPrimerL
+	{
+		mesh = WorldItems/ammomaker_BoxPrimerL,
+		texture = WorldItems/ammomaker_BoxPrimerL,
+		scale = 0.01,
+	}
+
+	/* BAG AMMO PARTS MODELS */
+
+	model ammomaker_BagCasingsOld
+	{
+		mesh = WorldItems/ammomaker_BagCasingsOld,
+		texture = WorldItems/ammomaker_BagCasingsOld,
+		scale = 0.006,
+	}
+
+	model ammomaker_BagHullsFired
+	{
+		mesh = WorldItems/ammomaker_BagHullsFired,
+		texture = WorldItems/ammomaker_BagHullsFired,
+		scale = 0.006,
+	}
+
+/* LITERATURE MODELS */
+
+	/* MAGAZINE MODELS */
+
+	model ammomaker_MagAmmoWorldJune93
+	{
+		mesh = WorldItems/ammomaker_Mag,
+		texture = WorldItems/ammomaker_MagAmmoWorldJune93,
+		scale = 0.02,
+	}
+
+	model ammomaker_MagAmmoWorldMay93
+	{
+		mesh = WorldItems/ammomaker_Mag,
+		texture = WorldItems/ammomaker_MagAmmoWorldMay93,
+		scale = 0.02,
+	}
+
+	model ammomaker_MagAmmoWorldApril93
+	{
+		mesh = WorldItems/ammomaker_Mag,
+		texture = WorldItems/ammomaker_MagAmmoWorldApril93,
+		scale = 0.02,
+	}
+
+	model ammomaker_MagAmmoWorldMarch93
+	{
+		mesh = WorldItems/ammomaker_Mag,
+		texture = WorldItems/ammomaker_MagAmmoWorldMarch93,
+		scale = 0.02,
+	}
+
+	model ammomaker_MagAmmoWorldFebruary93
+	{
+		mesh = WorldItems/ammomaker_Mag,
+		texture = WorldItems/ammomaker_MagAmmoWorldFebruary93,
+		scale = 0.02,
+	}
+
+	model ammomaker_MagAmmoWorldJanuary93
+	{
+		mesh = WorldItems/ammomaker_Mag,
+		texture = WorldItems/ammomaker_MagAmmoWorldJanuary93,
+		scale = 0.02,
+	}
+
+}

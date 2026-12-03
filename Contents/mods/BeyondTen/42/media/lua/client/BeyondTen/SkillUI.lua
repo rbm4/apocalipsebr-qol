@@ -61,7 +61,7 @@ if not BT._skillUIB42Patched then
         end
 
         -- ISScrollBar is right-anchored, but Java applies that anchor during
-        -- the next resize update. Move it immediately so the five mastery
+        -- the next resize update. Move it immediately so the mastery
         -- cells can never render beneath the previous 10-cell position.
         if characterInfo.vscroll then
             local scrollBarWidth = getScrollBarWidth(characterInfo)
@@ -117,6 +117,10 @@ if not BT._skillUIB42Patched then
             if not string.find(progressBar.message or "", masteryText, 1, true) then
                 progressBar.message = (progressBar.message or "")
                     .. " <LINE> <RGB:1,0.66,0.18> " .. masteryText
+                local effect = getTextOrNull("IGUI_BeyondTen_MasteryEffect_" .. progressBar.perk:getId())
+                if effect then
+                    progressBar.message = progressBar.message .. " <LINE> <RGB:1,1,1> " .. effect
+                end
             end
         end
         replaceTotalXP(progressBar)
@@ -256,5 +260,5 @@ if not BT._skillUIB42Patched then
     end
 
     Events.OnGameStart.Add(installLateTooltipCompatibility)
-    print("[BeyondTen/B42] 15-level Skills UI patch installed")
+    print("[BeyondTen/B42] " .. BT.MAX_LEVEL .. "-level Skills UI patch installed")
 end

@@ -14,6 +14,7 @@ local bonusTick = 0
 local serverPlayerCursor = 1
 local serverPlayerCache = {}
 local lastServerPlayerRefreshTick = 0
+local clientRestorePending = false
 
 local SERVER_PLAYERS_PER_TICK = 2
 local SERVER_PLAYER_REFRESH_TICKS = 60
@@ -77,19 +78,37 @@ local function actionTypeOf(action)
     return tostring(action and (action.Type or action.type) or "")
 end
 
+local function actionMasteryRank(character, perk)
+    if isServer() and type(ApocBRGetMasteryRank) == "function" then
+        return ApocBRGetMasteryRank(character, perk:getId())
+    end
+    return BT.GetMasteryRanks(character, perk)
+end
+
 local function recipePerk(action)
     local recipe = action and (action.craftRecipe or action.recipe)
-    if not recipe or not recipe.getRequiredSkillCount then return nil end
+    if not recipe or not action.character or not recipe.getRequiredSkillCount then return nil end
 
     local bestPerk = nil
     local bestRanks = 0
     for index = 0, recipe:getRequiredSkillCount() - 1 do
         local requiredSkill = recipe:getRequiredSkill(index)
         local perk = requiredSkill and requiredSkill:getPerk() or nil
-        local ranks = perk and BT.GetMasteryRanks(action.character, perk) or 0
+        local ranks = perk and actionMasteryRank(action.character, perk) or 0
         if ranks > bestRanks then
             bestRanks = ranks
             bestPerk = perk
+        end
+    end
+    if recipe.getXPAwardCount then
+        for index = 0, recipe:getXPAwardCount() - 1 do
+            local award = recipe:getXPAward(index)
+            local perk = award and award:getPerk() or nil
+            local ranks = perk and actionMasteryRank(action.character, perk) or 0
+            if ranks > bestRanks then
+                bestRanks = ranks
+                bestPerk = perk
+            end
         end
     end
     return bestPerk
@@ -144,7 +163,8 @@ local function installTimedActionBonus()
         -- one-tick action while extending mastery timing.
         if adjusted <= 0 or not action.character then return adjusted end
         local perk = BT.ResolveActionPerk(action)
-        local ranks = perk and BT.GetMasteryRanks(action.character, perk) or 0
+        if not perk then return adjusted end
+        local ranks = actionMasteryRank(action.character, perk)
         if ranks <= 0 then return adjusted end
         return math.max(1, adjusted * (1 - TIMED_ACTION_SPEED_PER_RANK * ranks))
     end
@@ -316,6 +336,12 @@ local function restoreScaledWeapons()
     end
 end
 
+local function restoreClientWeaponDamage()
+    Events.OnTick.Remove(restoreClientWeaponDamage)
+    clientRestorePending = false
+    restoreScaledWeapons()
+end
+
 local function hasScaledWeapons()
     for _weapon, _original in pairs(BT._scaledWeaponsB42) do return true end
     return false
@@ -450,6 +476,10 @@ local function onWeaponSwingHitPoint(attacker, weapon)
     local factor = 1 + bonusFraction
     weapon:setMinDamage(minDamage * factor)
     weapon:setMaxDamage(maxDamage * factor)
+    if isClient() and not clientRestorePending then
+        clientRestorePending = true
+        Events.OnTick.Add(restoreClientWeaponDamage)
+    end
 end
 
 local function updateCarryCapacity(player, state)
@@ -462,9 +492,7 @@ local function updateCarryCapacity(player, state)
             or bonusTick >= (state.nextCarryRepairTick or 0)
         if not repairDue then return end
 
-        -- B42 PlayerDamage packets carry maxWeight in both directions. Always
-        -- rebuild the authoritative vanilla value on the server before adding
-        -- mastery, so an echoed/stale mastered value can never become a base.
+        -- Rebuild vanilla capacity so a previous mastery bonus is never used as the base.
         local bodyDamage = player:getBodyDamage()
         if bodyDamage then bodyDamage:UpdateStrength() end
         local base = tonumber(player:getMaxWeight()) or 0
@@ -478,10 +506,7 @@ local function updateCarryCapacity(player, state)
     end
 
     if state.lastCarryValue == nil then
-        -- PlayerDamagePacket carries maxWeight in both directions. On the
-        -- first MP frame it may already contain the server's previously
-        -- mastered value. Rebuild vanilla capacity once before choosing our
-        -- baseline, otherwise five mastery ranks could be added twice.
+        -- Seed the single-player baseline from the vanilla calculation.
         local bodyDamage = player:getBodyDamage()
         if bodyDamage then bodyDamage:UpdateStrength() end
     end
@@ -513,8 +538,9 @@ local function updateEndurance(player, state)
     end
 
     local delta = current - previous
+    local nativeFitness = isServer() and type(ApocBRMasteryEffectiveLevel) == "function"
     if delta < 0 then
-        local protection = BT.GetMasteryRanks(player, Perks.Fitness) * 0.02
+        local protection = nativeFitness and 0 or BT.GetMasteryRanks(player, Perks.Fitness) * 0.02
         if player:isRunning() or player:isSprinting() then
             protection = protection + BT.GetMasteryRanks(player, Perks.Sprinting) * 0.02
         end
@@ -527,7 +553,7 @@ local function updateEndurance(player, state)
         end
         current = current + (-delta) * math.min(0.35, protection)
     elseif delta > 0 then
-        local recovery = BT.GetMasteryRanks(player, Perks.Fitness) * 0.02
+        local recovery = nativeFitness and 0 or BT.GetMasteryRanks(player, Perks.Fitness) * 0.02
         current = current + delta * math.min(0.15, recovery)
     end
 
@@ -543,7 +569,8 @@ local function playerHasEnduranceRanks(player, state)
         return state.hasEnduranceRanks == true
     end
 
-    local hasRanks = BT.GetMasteryRanks(player, Perks.Fitness) > 0
+    local nativeFitness = isServer() and type(ApocBRMasteryEffectiveLevel) == "function"
+    local hasRanks = (not nativeFitness and BT.GetMasteryRanks(player, Perks.Fitness) > 0)
         or BT.GetMasteryRanks(player, Perks.Sprinting) > 0
         or BT.GetMasteryRanks(player, Perks.Nimble) > 0
         or BT.GetMasteryRanks(player, Perks.Sneak) > 0
@@ -580,7 +607,7 @@ local function updatePlayerBonuses(player, generation)
         state = {}
         BT._bonusPlayersB42[player] = state
     end
-    if not isClient() then
+    if not isClient() and not (isServer() and type(ApocBRSetStrengthMasteryRank) == "function") then
         updateCarryCapacity(player, state)
     end
     if isServer() and (state.pollHeldMaintenanceOnce or bonusTick >= (state.nextMaintenancePollTick or 0)) then
@@ -641,7 +668,7 @@ local function onTick()
 end
 
 local function resetBonusRuntime()
-    restoreScaledWeapons()
+    if clientRestorePending then restoreClientWeaponDamage() else restoreScaledWeapons() end
     BT._bonusPlayersB42 = setmetatable({}, { __mode = "k" })
     BT._maintenanceAttacksB42 = setmetatable({}, { __mode = "k" })
     BT._maintenanceTrackersB42 = setmetatable({}, { __mode = "k" })
@@ -663,7 +690,7 @@ if not BT._bonusEventsB42Installed then
     BT._bonusEventsB42Installed = true
     Events.OnWeaponSwingHitPoint.Add(onWeaponSwingHitPoint)
     Events.OnPlayerAttackFinished.Add(onPlayerAttackFinished)
-    Events.OnTick.Add(onTick)
+    if not isClient() then Events.OnTick.Add(onTick) end
     if isServer() then
         Events.OnServerStarted.Add(resetBonusRuntime)
         Events.OnWeaponHitXp.Add(onServerWeaponMaintenanceEvent)

@@ -8,6 +8,8 @@ BeyondTenServer = BeyondTenServer or {}
 local BT = BeyondTen
 local Server = BeyondTenServer
 local MasteryService = BeyondTenServerMasteryService
+local publishMasteryRank
+local publishMasteryRanks
 
 Server._players = Server._players or setmetatable({}, { __mode = "k" })
 Server._tick = Server._tick or 0
@@ -352,6 +354,7 @@ local function writeCanonicalXP(player, perk, value)
     invalidatePerkCache(state, id)
     markBonusDirty(player, perk)
     markMirrorDirty(state, id)
+    publishMasteryRank(player, state, perk)
 end
 
 local function exportCanonicalXP(player)
@@ -372,11 +375,16 @@ local function clearCanonicalXP(player)
         MasteryService.Defer(state, "clear")
         return
     end
-    if next(state.canonicalXP) ~= nil then MasteryService.MarkDirty(state) end
+    local changed = false
     for id, _value in pairs(state.canonicalXP) do
         state.canonicalXP[id] = nil
         invalidatePerkCache(state, id)
         markMirrorDirty(state, id)
+        changed = true
+    end
+    if changed then
+        MasteryService.MarkDirty(state)
+        publishMasteryRanks(player, state)
     end
 end
 
@@ -441,6 +449,60 @@ local function readMasteryRanks(player, perk)
     return math.max(0, (level or 0) - BT.NATIVE_MAX_LEVEL)
 end
 
+publishMasteryRank = function(player, state, perk)
+    if not state.persistenceReady or state.replayingMastery then return end
+    local setter = ApocBRSetMasteryRank
+    if type(setter) ~= "function"
+        and (perk ~= Perks.Strength or type(ApocBRSetStrengthMasteryRank) ~= "function") then return end
+
+    local id = perk:getId()
+    local published = state.publishedMasteryRanks
+    local previous = published and published[id] or 0
+    if previous == 0 and (state.canonicalXP[id] or 0) <= 0 then return end
+    local rank = readMasteryRanks(player, perk)
+    if type(setter) ~= "function" then rank = math.min(rank, 5) end
+    if rank == previous then return end
+
+    local accepted
+    if type(setter) == "function" then
+        accepted = setter(player, id, rank)
+    else
+        accepted = ApocBRSetStrengthMasteryRank(player, rank, false)
+    end
+    if accepted then
+        published = published or {}
+        published[id] = rank > 0 and rank or nil
+        state.publishedMasteryRanks = published
+    end
+end
+
+publishMasteryRanks = function(player, state)
+    if not state.persistenceReady or state.replayingMastery then return end
+    if type(ApocBRReplaceMasteryRanks) == "function" then
+        local ranks = {}
+        for _, perk in ipairs(BT.GetTrainablePerks()) do
+            local id = perk:getId()
+            if (state.canonicalXP[id] or 0) > 0 then
+                local rank = readMasteryRanks(player, perk)
+                if rank > 0 then ranks[id] = rank end
+            end
+        end
+        if ApocBRReplaceMasteryRanks(player, ranks) then
+            state.publishedMasteryRanks = ranks
+        end
+    elseif type(ApocBRSetStrengthMasteryRank) == "function" then
+        local rank = math.min(readMasteryRanks(player, Perks.Strength), 5)
+        if ApocBRSetStrengthMasteryRank(player, rank, true) then
+            state.publishedMasteryRanks = rank > 0 and { [Perks.Strength:getId()] = rank } or {}
+        end
+    end
+end
+
+local function onMasteryLevelChanged(player, perk)
+    local state = Server._players[player]
+    if state and perk and BT.IsTrainablePerk(perk) then publishMasteryRank(player, state, perk) end
+end
+
 BT._masteryStateReader = getCachedMasteryState
 BT._effectiveLevelReader = readEffectiveLevel
 BT._masteryRanksReader = readMasteryRanks
@@ -460,7 +522,8 @@ local function activatePerk(player, perk, state)
     return true
 end
 
-local function sendFullSync(player)
+local function sendFullSync(player, state)
+    publishMasteryRanks(player, state)
     sendServerCommand(player, BT.MODULE, "Sync", {
         player = player:getOnlineID(),
         perks = BT.ExportXP(player),
@@ -490,6 +553,7 @@ local function addStoredXPFast(player, perk, state, amount)
         invalidatePerkCache(state, id)
         markBonusDirty(player, perk)
         markMirrorDirty(state, id)
+        publishMasteryRank(player, state, perk)
     else
         state.canonicalXP[id] = after
     end
@@ -576,6 +640,7 @@ function Server.ScanPlayer(player, force)
         elseif state.active[id] then
             state.active[id] = nil
         end
+        if not force then publishMasteryRank(player, state, perk) end
     end
 end
 
@@ -783,6 +848,15 @@ local function onServerStarted()
 end
 
 local function onInitGlobalModData()
+    for player, state in pairs(Server._players) do
+        if state.publishedMasteryRanks and not player:isDead() then
+            if type(ApocBRReplaceMasteryRanks) == "function" then
+                ApocBRReplaceMasteryRanks(player, {})
+            elseif type(ApocBRSetStrengthMasteryRank) == "function" then
+                ApocBRSetStrengthMasteryRank(player, 0, false)
+            end
+        end
+    end
     MasteryService.Reset()
     -- GlobalModData.init() replaces every loaded table. Drop any pre-init
     -- references defensively; the next player tick binds to the loaded store.
@@ -797,7 +871,7 @@ MasteryService.Configure({
     sync = function(player, state)
         publishCanonicalXP(player, state, true)
         Server.ScanPlayer(player, true)
-        sendFullSync(player)
+        sendFullSync(player, state)
     end,
     loaded = function(player, state, values, context)
         -- Preserve the table shared by the server's Steam/username GlobalModData aliases.
@@ -817,18 +891,23 @@ MasteryService.Configure({
         MasteryService.MarkDirty(state)
         local pending = state.pendingMasteryXP
         state.pendingMasteryXP = {}
-        for _, change in ipairs(pending) do
-            if change.kind == "clear" then clearCanonicalXP(player)
-            elseif change.kind == "set" then writeCanonicalXP(player, change.perk, change.value)
-            elseif change.kind == "xp" then
-                captureMasteryDelta(player, change.perk, state, change.perk:getId(), change.value)
-            elseif change.kind == "recovered" then
-                addRecoveredXP(player, change.perk, change.value)
+        state.replayingMastery = true
+        local replayed, failure = pcall(function()
+            for _, change in ipairs(pending) do
+                if change.kind == "clear" then clearCanonicalXP(player)
+                elseif change.kind == "set" then writeCanonicalXP(player, change.perk, change.value)
+                elseif change.kind == "xp" then
+                    captureMasteryDelta(player, change.perk, state, change.perk:getId(), change.value)
+                elseif change.kind == "recovered" then
+                    addRecoveredXP(player, change.perk, change.value)
+                end
             end
-        end
+        end)
+        state.replayingMastery = nil
+        if not replayed then error(failure) end
         publishCanonicalXP(player, state, true)
         Server.ScanPlayer(player, true)
-        sendFullSync(player)
+        sendFullSync(player, state)
     end,
 })
 BeyondTenServerController.Install({ getState = getState })
@@ -839,6 +918,7 @@ if not Server._eventsInstalled then
     Events.OnInitGlobalModData.Add(onInitGlobalModData)
     Events.OnTick.Add(Server.OnTick)
     Events.AddXP.Add(Server.OnAddXP)
+    Events.LevelPerk.Add(onMasteryLevelChanged)
     Events.OnSave.Add(Server.OnSave)
     Events.OnServerStartSaving.Add(Server.OnSave)
     Events.OnCharacterDeath.Add(Server.OnCharacterDeath)

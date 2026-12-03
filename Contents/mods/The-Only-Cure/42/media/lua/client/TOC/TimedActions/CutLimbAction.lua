@@ -1,6 +1,7 @@
 require "TimedActions/ISBaseTimedAction"
 local AmputationHandler = require("TOC/Handlers/AmputationHandler")
 local CommandsData = require("TOC/CommandsData")
+local BeyondTenCompat = require("TOC/BeyondTenCompat")
 
 -----------------------------
 
@@ -52,7 +53,8 @@ function CutLimbAction:getDuration()
     else
         local baseTime = 1000
         local perkLevel = self.character:getPerkLevel(Perks.Doctor)
-        local finalTime = baseTime - (perkLevel * 50)
+        local masteryRank = BeyondTenCompat.GetDoctorMasteryRank(self.character)
+        local finalTime = BeyondTenCompat.AdjustDoctorDuration(baseTime - perkLevel * 50, masteryRank)
         TOC_DEBUG.print("finalTime = " .. finalTime)
         return finalTime
     end

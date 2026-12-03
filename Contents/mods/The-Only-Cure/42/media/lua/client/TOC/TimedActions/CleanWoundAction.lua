@@ -1,5 +1,6 @@
 local DataController = require("TOC/Controllers/DataController")
 local CommonMethods = require("TOC/CommonMethods")
+local BeyondTenCompat = require("TOC/BeyondTenCompat")
 --------------------
 
 ---@class CleanWoundAction : ISBaseTimedAction
@@ -23,6 +24,7 @@ function CleanWoundAction:new(character, patient, bandage, bodyPart)
 
     o.patient = patient
     o.characterLevel = character:getPerkLevel(Perks.Doctor)
+    o.masteryRank = BeyondTenCompat.GetDoctorMasteryRank(character)
 	o.bodyPart = bodyPart
     o.bandage = bandage
 	o.stopOnWalk = true
@@ -31,7 +33,7 @@ function CleanWoundAction:new(character, patient, bandage, bodyPart)
     o.bandagedPlayerX = patient:getX()
     o.bandagedPlayerY = patient:getY()
 
-    o.maxTime = 250 - (o.characterLevel * 6)
+    o.maxTime = BeyondTenCompat.AdjustDoctorDuration(250 - o.characterLevel * 6, o.masteryRank)
     if character:isTimedActionInstant() then
         o.maxTime = 1
     end
@@ -91,8 +93,9 @@ function CleanWoundAction:perform()
     end
 
     self.character:getXp():AddXP(Perks.Doctor, 10)
-    local addPain = (60 - (self.characterLevel * 1))
+    local addPain = math.max(0, 60 - self.characterLevel - self.masteryRank)
     self.bodyPart:setAdditionalPain(self.bodyPart:getAdditionalPain() + addPain)
+    local cleaningPower = self.bandage:getBandagePower() * 10 * (1 + 0.05 * self.masteryRank)
     self.bandage:Use()
 
     -- TOC Data handling
@@ -101,7 +104,7 @@ function CleanWoundAction:perform()
     local dcInst = DataController.GetInstance(self.patient:getUsername())
 
     local currentWoundDirtyness = dcInst:getWoundDirtyness(limbName)
-    local newWoundDirtyness = currentWoundDirtyness - (self.bandage:getBandagePower() * 10)
+    local newWoundDirtyness = currentWoundDirtyness - cleaningPower
     if newWoundDirtyness < 0 then newWoundDirtyness = 0 end
 
     dcInst:setWoundDirtyness(limbName, newWoundDirtyness)

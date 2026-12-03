@@ -6,8 +6,9 @@ local requests = setmetatable({}, { __mode = "k" })
 
 function Service.ShouldRequestSync(player)
     local state = requests[player]
+    if state and state.ready then return false end
     local now = getTimestampMs()
-    if state and (state.ready or now < state.retryAt) then return false end
+    if state and now < state.retryAt then return false end
     requests[player] = { retryAt = now + 5000 }
     return true
 end
