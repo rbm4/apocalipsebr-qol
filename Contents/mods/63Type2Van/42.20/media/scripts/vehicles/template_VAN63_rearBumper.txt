@@ -41,6 +41,8 @@ module Base
 				specificItem = false,
 				itemType = Base.63Type2VanBumperRear0;Base.63Type2VanBumperRear1,
 				mechanicRequireKey = false,
+				repairMechanic = true,
+				setAllModelsVisible = false,
                 durability = 5,
 
 				table install
@@ -49,7 +51,7 @@ module Base
                 	{
                     	1
                     		{
-                        	tags = Wrench,
+                        	tags = base:wrench,
                         	count = 1,
                         	keep = true,
 							equip = primary,
@@ -69,7 +71,7 @@ module Base
                 	{
                     	1
                     		{
-			  				tags = Wrench,
+			  				tags = base:wrench,
 							count = 1,
 							keep = true,
 							equip = primary,
@@ -111,6 +113,8 @@ module Base
 				specificItem = false,
 				itemType = Base.63Type2VanBumperRear1;Base.63Type2VanBumperRear0,
 				mechanicRequireKey = false,
+				repairMechanic = true,
+				setAllModelsVisible = false,
                 durability = 5,
 
 				table install
@@ -119,7 +123,7 @@ module Base
                 	{
                     	1
                     		{
-                        	tags = Wrench,
+                        	tags = base:wrench,
                         	count = 1,
                         	keep = true,
 							equip = primary,
@@ -139,7 +143,7 @@ module Base
                 	{
                     	1
                     		{
-			  				tags = Wrench,
+			  				tags = base:wrench,
 							count = 1,
 							keep = true,
 							equip = primary,
@@ -150,7 +154,7 @@ module Base
 					skills = Mechanics:3,
 					recipes = Intermediate Mechanics,
                 	test = Vehicles.UninstallTest.Default,
-					complete = VAN63.UninstallComplete.RearBumperM,
+					complete = VAN63.UninstallComplete.RearBumper,
             		}
 
             		lua
@@ -186,6 +190,8 @@ module Base
 				specificItem = false,
 				itemType = Base.63Type2VanCageRear1;Base.63Type2VanBumperRear1;Base.63Type2VanBumperRear0,
 				mechanicRequireKey = false,
+				repairMechanic = true,
+				setAllModelsVisible = false,
                 durability = 5,
 
 				table install
@@ -194,7 +200,7 @@ module Base
                 	{
                     	1
                     		{
-                        	tags = Wrench,
+                        	tags = base:wrench,
                         	count = 1,
                         	keep = true,
 							equip = primary,
@@ -214,7 +220,7 @@ module Base
                 	{
                     	1
                     		{
-			  				tags = Wrench,
+			  				tags = base:wrench,
 							count = 1,
 							keep = true,
 							equip = primary,
@@ -225,7 +231,7 @@ module Base
 					skills = Mechanics:3,
 					recipes = Intermediate Mechanics,
                 	test = Vehicles.UninstallTest.Default,
-					complete = VAN63.UninstallComplete.RearBumperA,
+					complete = VAN63.UninstallComplete.RearBumper,
             		}
 
             		lua
@@ -234,5 +240,13 @@ module Base
 					init = VAN63.Init.RearBumperA,
 					}
 		}
+	}
+
+	fixing Fix VAN63 Rear Bumper Welding
+	{
+		Require = Base.63Type2VanBumperRear0;Base.63Type2VanBumperRear1;Base.63Type2VanCageRear1,
+		GlobalItem = Base.BlowTorch=4,
+
+		Fixer = Base.SmallSheetMetal; MetalWelding=3,
 	}
 }

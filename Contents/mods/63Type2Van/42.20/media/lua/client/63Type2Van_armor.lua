@@ -7,6 +7,36 @@ require "DAMN_Armor_Shared";
 
 VAN63 = VAN63 or {};
 
+local rearProtectedParts = {
+    "TrunkDoor", "WindshieldRear", "HeadlightRearLeft", "HeadlightRearRight",
+}
+
+local function protectRearParts(vehicle)
+    local bumper = vehicle:getPartById("DAMNBumperRear");
+    if not bumper or not bumper:getInventoryItem() or bumper:getCondition() <= 0 then
+        return;
+    end
+
+    -- The fork runs its generic armor pass after this handler. Consume the
+    -- condition loss here so covered damage always costs bumper condition.
+    local largestLoss = 0;
+    for _, partId in ipairs(rearProtectedParts) do
+        local part = vehicle:getPartById(partId);
+        if part and part:getInventoryItem() then
+            local data = part:getModData();
+            local savedCondition = tonumber(data["damn:savedCondition"] or data.saveCond);
+            if savedCondition and part:getCondition() < savedCondition then
+                largestLoss = math.max(largestLoss, savedCondition - part:getCondition());
+                DAMN.Armor:setPartCondition(part, savedCondition);
+            end
+        end
+    end
+
+    if largestLoss > 0 then
+        DAMN.Armor:setPartCondition(bumper, math.max(0, bumper:getCondition() - largestLoss));
+    end
+end
+
 function VAN63.activeArmor(player, vehicle)
 
 		-- 
@@ -78,24 +108,7 @@ function VAN63.activeArmor(player, vehicle)
 
 			--
 
-			local protection = vehicle:getPartById("DAMNBumperRear")
-			local inventoryItem = protection:getInventoryItem();
-			local part = vehicle:getPartById("TrunkDoor")
-				if part and protection and part:getInventoryItem() and inventoryItem and part:getModData()
-				then 
-					if inventoryItem:getFullType() == "Base.63Type2VanCageRear1" then
-						local partCond = tonumber(part:getModData().saveCond)
-						if protection:getCondition() > 0 and partCond
-						then
-							if part:getCondition() < partCond
-							then
-								DAMN.Armor:setPartCondition(part, partCond);
-								local cond = protection:getCondition() - (ZombRandBetween(0,100) <= 45 and ZombRandBetween(0,3) or 0);
-								DAMN.Armor:setPartCondition(protection, cond);
-							end
-						end
-					end
-				end
+			protectRearParts(vehicle);
 
 		--
 
@@ -126,8 +139,6 @@ function VAN63.activeArmor(player, vehicle)
 			for partId, armorPartId in pairs({
 				["HeadlightLeft"] = "VAN63HeadlightGuardLeft",
 				["HeadlightRight"] = "VAN63HeadlightGuardLeft",
-				["HeadlightRearLeft"] = "DAMNBumperRear",
-				["HeadlightRearRight"] = "DAMNBumperRear",
 			}) do
 				local part = vehicle:getPartById(partId);
 				local protection = vehicle:getPartById(armorPartId);

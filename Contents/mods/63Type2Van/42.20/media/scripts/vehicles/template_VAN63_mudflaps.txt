@@ -32,7 +32,7 @@ module Base
 				{
 					1
 					{
-						tags = Screwdriver,
+						tags = base:screwdriver,
 						count = 1,
 						keep = true,
 						equip = primary,
@@ -50,7 +50,7 @@ module Base
 				{
 					1
 					{
-						tags = Screwdriver,
+						tags = base:screwdriver,
 						count = 1,
 						keep = true,
 						equip = primary,

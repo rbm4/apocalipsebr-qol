@@ -103,7 +103,7 @@ module Base
 				{
 					item
 					{
-						tags = Wrench,
+						tags = base:wrench,
 						count = 1,
 						keep = true,
 						equip = primary,
@@ -121,7 +121,7 @@ module Base
 				{
 					item
 					{
-						tags = Wrench,
+						tags = base:wrench,
 						count = 1,
 						keep = true,
 						equip = primary,
@@ -230,7 +230,7 @@ module Base
 				{
 					item
 					{
-						tags = Wrench,
+						tags = base:wrench,
 						count = 1,
 						keep = true,
 						equip = primary,
@@ -248,7 +248,7 @@ module Base
 				{
 					item
 					{
-						tags = Wrench,
+						tags = base:wrench,
 						count = 1,
 						keep = true,
 						equip = primary,

@@ -219,6 +219,11 @@ DAMN.Parts:processConfigV2("VAN63", {
 	},
 });
 
+function VAN63.UninstallComplete.RearBumper(vehicle, part)
+    part:setAllModelsVisible(false);
+    vehicle:doDamageOverlay();
+end
+
 function VAN63.ContainerAccess.UnderSeatsMiddle(vehicle, part, chr)
 	if chr:getVehicle() == vehicle then
 		local seat = vehicle:getSeat(chr)

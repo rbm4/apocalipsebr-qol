@@ -192,7 +192,7 @@ module Base
 					}
 					2
 					{
-						tags = LugWrench,
+						tags = base:lugwrench,
 						count = 1,
 						keep = true,
 						equip = primary,
@@ -214,7 +214,7 @@ module Base
 					}
 					2
 					{
-						tags = LugWrench,
+						tags = base:lugwrench,
 						count = 1,
 						keep = true,
 						equip = primary,
@@ -294,7 +294,7 @@ module Base
 					}
 					2
 					{
-						tags = LugWrench,
+						tags = base:lugwrench,
 						count = 1,
 						keep = true,
 						equip = primary,
@@ -317,7 +317,7 @@ module Base
 					}
 					2
 					{
-						tags = LugWrench,
+						tags = base:lugwrench,
 						count = 1,
 						keep = true,
 						equip = primary,

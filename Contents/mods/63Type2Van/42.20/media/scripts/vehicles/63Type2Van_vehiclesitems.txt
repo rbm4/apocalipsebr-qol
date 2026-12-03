@@ -437,6 +437,7 @@ module Base
         ConditionMax = 100,
         MechanicsItem = TRUE,
         WorldStaticModel = 63Type2VanCageRear1WI,
+        Tooltip = Tooltip_63Type2Van_RearCage,
         Tags = base:hasmetal;damnlib:damnMetalArmor,
       }
 
