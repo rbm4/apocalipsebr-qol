@@ -6,6 +6,7 @@ modversion=42.35.2
 author=STIMP_TM
 url=https://steamcommunity.com/sharedfiles/filedetails/?id=2788256295
 id=ammomaker
+require=\apocalipsebr_bplib
 versionMin=42.20.0
 pack=ammomaker_tileset
 tiledef=ammomaker_tiledef 500

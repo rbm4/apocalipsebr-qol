@@ -1,0 +1,19 @@
+{
+    "IGUI_VehicleName63Type2Van": "'63 Volkswagen Type 2 Van",
+    "IGUI_VehicleName63Type2VanMilitary": "'63 Volkswagen Type 2 Military Van",
+    "IGUI_VehicleName63Type2VanApocalypse": "'63 Volkswagen Type 2 Apocalypse Van",
+    "IGUI_VehicleName63Type2VanHippie": "'63 Volkswagen Type 2 Hippie Van",
+    "IGUI_VehiclePartVAN63Trunk": "Bagagliaio",
+    "IGUI_VehiclePartVAN63InnerTrunk": "Bagagliaio posteriore",
+    "IGUI_VehiclePartVAN63Roofrack": "Portapacchi sul tetto",
+    "IGUI_VehiclePartVAN63WeldedRoofrack": "Portapacchi saldato sul tetto",
+    "IGUI_VehiclePartVAN63ToolBoxLeft": "Cassetta degli attrezzi sinistra",
+    "IGUI_VehiclePartVAN63ToolBoxRight": "Cassetta degli attrezzi destra",
+    "IGUI_VehiclePartVAN63UnderMiddleLeftSeat": "Sotto il sedile sinistro",
+    "IGUI_VehiclePartVAN63UnderMiddleRightSeat": "Sotto il sedile destro",
+    "IGUI_VehiclePartVAN63UnderRearLeftSeat": "Sotto il sedile sinistro",
+    "IGUI_VehiclePartVAN63UnderRearRightSeat": "Sotto il sedile destro",
+    "IGUI_VehiclePartVAN63TarpCover": "Copertura in telo",
+    "IGUI_VehiclePartVAN63HeadlightGuardLeft": "Protezione del faro sinistro",
+    "IGUI_VehiclePartVAN63HeadlightGuardRight": "Protezione del faro destro"
+}

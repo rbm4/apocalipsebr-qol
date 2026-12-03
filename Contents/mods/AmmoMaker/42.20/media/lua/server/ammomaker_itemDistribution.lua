@@ -1,5 +1,7 @@
 
 
+local AmmoMakerJobs = require("ApocalipseBR_BPLib").Jobs.forMod("ammomaker");
+
 --init loot
 
 local table_insert = table.insert;
@@ -637,89 +639,79 @@ Events.OnInitGlobalModData.Add(initLoot);
 
 --fill containers
 
-local function addItems(roomType, containerType, container, itemLocations, itemTypes)
+local function addItems(container, itemData, itemTypes)
 
-    if not itemTypes or #itemTypes <= 0 then
-        return
-    end
+    for i = 1, itemData.rolls do
+        local randomInst0 = newrandom();
+        local randomChance = randomInst0:random(10);
 
-    for itemLocation, itemData in pairs(itemLocations) do
+        if randomChance <= itemData.chance then
+            local randomInst1 = newrandom();
+            local randomPick = randomInst1:random(#itemTypes);
 
-        if itemLocation == roomType and itemData.containers[containerType] then
-
-            for i=1, itemData.rolls do
-
-                local randomInst0 = newrandom();
-                local randomChance = randomInst0:random(10);
-
-                if randomChance <= itemData.chance then
-
-                    local randomInst1 = newrandom();
-                    local randomPick = randomInst1:random(#itemTypes);
-
-                    local randomCount = 1
-                    if itemData.max > 1 then
-                        local randomInst2 = newrandom();
-                        randomCount = randomInst2:random(itemData.max);
-                    end
-
-                    ammoMakerAddItemTypeToInventory(container, itemTypes[randomPick], randomCount);
-
-                end
-
+            local randomCount = 1;
+            if itemData.max > 1 then
+                local randomInst2 = newrandom();
+                randomCount = randomInst2:random(itemData.max);
             end
 
+            ammoMakerAddItemTypeToInventory(container, itemTypes[randomPick], randomCount);
         end
-
     end
 
 end
 
 local function addLootToContainer(roomType, containerType, container)
 
-    --add regular ammo parts
-    if SandboxVars.ammomakerOptions.SpawnRegularAmmoParts == true then
-
-        addItems(roomType, containerType, container, ammoPartsRegularLocations, ammoPartsRegularTypes);
-        addItems(roomType, containerType, container, ammoPartsShotgunLocations, ammoPartsShotgunTypes);
-
+    local batches = {};
+    local function addBatch(enabled, locations, itemTypes)
+        local itemData = locations[roomType];
+        if enabled == true and itemData and itemData.containers[containerType] and #itemTypes > 0 then
+            batches[#batches + 1] = { itemData = itemData, itemTypes = itemTypes };
+        end
     end
 
-    --add boxed ammo parts
-    if SandboxVars.ammomakerOptions.SpawnBoxedAmmoParts == true then
+    local options = SandboxVars.ammomakerOptions;
+    addBatch(options.SpawnRegularAmmoParts, ammoPartsRegularLocations, ammoPartsRegularTypes);
+    addBatch(options.SpawnRegularAmmoParts, ammoPartsShotgunLocations, ammoPartsShotgunTypes);
+    addBatch(options.SpawnBoxedAmmoParts, ammoPartsBoxLocations, ammoPartsBoxTypes);
+    addBatch(options.SpawnBoxedAmmoParts, ammoPartsBoxShotgunLocations, ammoPartsBoxShotgunTypes);
+    addBatch(options.SpawnOldAmmoParts, ammoPartsOldLocations, ammoPartsOldTypes);
+    addBatch(options.SpawnBaggedAmmoParts, ammoPartsBagLocations, ammoPartsBagTypes);
+    addBatch(options.SpawnMilitaryAmmoParts, ammoPartsMilLocations, ammoPartsMilTypes);
+    addBatch(options.SpawnRecipeMagazines, magazineLocations, magazineTypes);
 
-        addItems(roomType, containerType, container, ammoPartsBoxLocations, ammoPartsBoxTypes);
-        addItems(roomType, containerType, container, ammoPartsBoxShotgunLocations, ammoPartsBoxShotgunTypes);
-
+    if #batches == 0 or not instanceof(container, "ItemContainer") then
+        return;
     end
 
-    --add old ammo parts
-    if SandboxVars.ammomakerOptions.SpawnOldAmmoParts == true then
-
-        addItems(roomType, containerType, container, ammoPartsOldLocations, ammoPartsOldTypes);
-
+    local function fillContainer()
+        for _, batch in ipairs(batches) do
+            addItems(container, batch.itemData, batch.itemTypes);
+        end
     end
 
-    --add bagged ammo parts
-    if SandboxVars.ammomakerOptions.SpawnBaggedAmmoParts == true then
+    local parent = container:getParent();
+    local square = parent and parent:getSquare();
+    if square and parent:getObjectIndex() >= 0 and parent:getContainerIndex(container) >= 0 then
+        local x, y, z = square:getX(), square:getY(), square:getZ();
 
-        addItems(roomType, containerType, container, ammoPartsBagLocations, ammoPartsBagTypes);
-
+        -- One complete container per job. BP Lib can pause before the next fill.
+        local ticket = AmmoMakerJobs.defer(function()
+            local liveSquare = getWorld():getCell():getGridSquare(x, y, z);
+            if liveSquare == square and parent:getSquare() == square
+                and parent:getObjectIndex() >= 0 and parent:getContainerIndex(container) >= 0 then
+                fillContainer();
+            end
+        end);
+        if ticket then
+            return;
+        end
     end
 
-    --add military ammo parts
-    if SandboxVars.ammomakerOptions.SpawnMilitaryAmmoParts == true then
-
-        addItems(roomType, containerType, container, ammoPartsMilLocations, ammoPartsMilTypes);
-
-    end
-
-    --add ammo world magazines
-    if SandboxVars.ammomakerOptions.SpawnRecipeMagazines == true then
-
-        addItems(roomType, containerType, container, magazineLocations, magazineTypes);
-
-    end
+    -- Containers still being created need their loot before vanilla attaches or publishes them.
+    -- Fill inline also when the queue is full so the loot roll is preserved.
+    fillContainer();
 
 end
 
