@@ -1,0 +1,8 @@
+name=NeatUI_Framework
+id=NuiFramework
+poster=poster.png
+icon=icon1.png
+author=Rocco, Afyrmo
+modversion=1.0.11
+versionMin=42.0.2
+description=Shared UI framework for Neat mods, providing reusable interface components, styling, shared UI assets, and compatibility helpers for Project Zomboid Build 42. <LINE> Build Support: Build 42. <LINE> Includes compatibility helpers for UI API changes across Build 42 versions. <LINE> Linux dedicated server compatibility: Lua file paths and line endings remain normalized to reduce the chance of checksum issues on case-sensitive servers. <LINE> Multiplayer/server compatibility: empty animation/actiongroup media folders are included because this framework does not ship custom animation files.
