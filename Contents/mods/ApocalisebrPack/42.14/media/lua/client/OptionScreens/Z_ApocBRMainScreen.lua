@@ -1,15 +1,14 @@
 -- Client title-screen presentation for ApocBR. Keeping a distinct filename
 -- lets the vanilla MainScreen.lua load and register its own callbacks first.
-local function hasApocBRClientApi()
-    -- The title state runs before GameClient.client becomes true, so isClient()
-    -- is false here even in the client application. The agent exposes this API
-    -- only in client processes, making its presence the client-side gate.
-    return true
+-- The client agent exposes this API before mod Lua loads. Without it, leave
+-- the vanilla title screen in place.
+local api = ApocBRClientApi
+if type(api) ~= "table" or type(api.status) ~= "function" then
+    return
 end
 
 local function supportsProxy()
-    local api = ApocBRClientApi
-    if not hasApocBRClientApi() or not api.requestProxyStatus or not api.requestProxyActivation
+    if not api.requestProxyStatus or not api.requestProxyActivation
             or not api.pollProxy or not api.releaseProxyQuery then
         return false
     end
@@ -19,7 +18,7 @@ local function supportsProxy()
 end
 
 local PROXY_PREFERENCE_FILE = "ApocBRProxyPreference.txt"
-local preferenceStorage = hasApocBRClientApi() and getModStorage and getModStorage("APOCALISEBR_PACK")
+local preferenceStorage = getModStorage and getModStorage("APOCALISEBR_PACK")
 
 local function loadProxyPreference()
     local reader
@@ -36,7 +35,7 @@ end
 
 ApocBRMainMenu = ApocBRMainMenu or {}
 if ApocBRMainMenu.proxyEnabled == nil then
-    ApocBRMainMenu.proxyEnabled = hasApocBRClientApi() and loadProxyPreference()
+    ApocBRMainMenu.proxyEnabled = loadProxyPreference()
 end
 
 local function setProxyPreference(_, index, selected)
@@ -159,7 +158,7 @@ local function cancelLogin(attempt)
         pendingAuthorization = nil
         if attempt.authId then cancelledAuthorizationId = attempt.authId end
         if attempt.stage == "probe" then
-            ApocBRClientApi.releaseProxyQuery(attempt.proxyIp, attempt.proxyPort)
+            api.releaseProxyQuery(attempt.proxyIp, attempt.proxyPort)
         end
     end
     attempt.closing = true
@@ -167,9 +166,8 @@ end
 
 function ApocBRMainMenu.connectToServer(server, card)
     local screen = MainScreen and MainScreen.instance
-    if not hasApocBRClientApi() or pendingAuthorization or not screen or screen.apocBRLogin then return end
+    if pendingAuthorization or not screen or screen.apocBRLogin then return end
 
-    local api = ApocBRClientApi
     local status = api.status()
     if not status.steamReady or not status.steamId then
         card.ticketState = getText("UI_ApocBR_Auth_SteamUnavailable")
@@ -339,7 +337,7 @@ local function probeProxy(attempt, ip, now)
 end
 
 local function retryProxyProbe(attempt, now)
-    ApocBRClientApi.releaseProxyQuery(attempt.proxyIp, attempt.proxyPort)
+    api.releaseProxyQuery(attempt.proxyIp, attempt.proxyPort)
     scheduleProxyStatus(attempt, now)
 end
 
@@ -387,7 +385,6 @@ local function handleProxyResult(attempt, result, now)
 end
 
 local function pollAuthorization(screen)
-    local api = ApocBRClientApi
     if cancelledAuthorizationId then
         if not api.pollSteamAuthorization(cancelledAuthorizationId) then return end
         cancelledAuthorizationId = nil
@@ -822,12 +819,12 @@ local function createMenuControls(screen)
 end
 
 local function customizeTitleMenu(screen)
-    if not hasApocBRClientApi() or not screen or screen.inGame then
+    if not screen or screen.inGame then
         return
     end
 
     screen.apocBRCustomMenu = true
-    local development = ApocBRClientApi.status and ApocBRClientApi.status().development == true
+    local development = api.status().development == true
     if not screen.apocBRControls and supportsProxy() then
         createMenuControls(screen)
         screen.apocBRLayout = nil
@@ -1026,7 +1023,7 @@ local function updateLoginPresentation(screen, layout)
 end
 
 local function layoutMenu(screen)
-    if not screen.apocBRCustomMenu or not hasApocBRClientApi() then return end
+    if not screen.apocBRCustomMenu then return end
 
     pollAuthorization(screen)
     if screen.apocBRRebuildCards then customizeTitleMenu(screen) end
@@ -1064,10 +1061,6 @@ local function layoutMenu(screen)
 end
 
 Events.OnMainMenuEnter.Add(function()
-    if not hasApocBRClientApi() then
-        return
-    end
-
     local screen = MainScreen and MainScreen.instance
     if not screen or screen.inGame then
         return
