@@ -1,0 +1,23 @@
+module Base
+{
+    /* Receita de craft removida (ShivasBR) - costume nao e craftavel.
+    craftRecipe RE4R_ADA
+    {
+        timedAction = Making,
+        time = 200,
+        AllowBatchCraft = false,
+        Tags = InHandCraft,
+        category = Cosplay,
+        SkillRequired = Tailoring:0,
+
+        inputs
+        {
+            item 1 [Base.RippedSheets],
+        }
+        outputs
+        {
+            item 1 Cos.RE4R_ADA,
+        }
+    }
+    */
+}

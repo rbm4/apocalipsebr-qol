@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="utf-8"?>
+<fileGuidTable>
+<files>
+        <path>media/clothing/clothingItems/daryl.xml</path>
+        <guid>dbb09f0f-1c1a-4a2e-ae08-01b4ff824202</guid>
+</files>
+<files>
+        <path>media/clothing/clothingItems/rick_grimes.xml</path>
+        <guid>29385bc9-1db9-4e07-a951-df85b7f18048</guid>
+</files>
+<files>
+        <path>media/clothing/clothingItems/claire.xml</path>
+        <guid>3eddfd93-bd30-4750-b6ca-77f1c7afb3b3</guid>
+</files>
+<files>
+        <path>media/clothing/clothingItems/power.xml</path>
+        <guid>c67c669b-464d-4efa-b7ed-2eda6b846e02</guid>
+</files>
+<files>
+        <path>media/clothing/clothingItems/ada_wong.xml</path>
+        <guid>827dcc74-0002-46b2-8f22-add4858e50e1</guid>
+</files>
+<files>
+        <path>media/clothing/clothingItems/jill_retribution.xml</path>
+        <guid>036e27a6-0aad-4086-9f92-18f452b30a3e</guid>
+</files>
+<files>
+        <path>media/clothing/clothingItems/jill_suit.xml</path>
+        <guid>33ca89ee-e188-41d0-a94e-74454589d5ae</guid>
+</files>
+<files>
+        <path>media/clothing/clothingItems/joel.xml</path>
+        <guid>4a309b7d-f04e-41d4-af85-cfaa0cde0cab</guid>
+</files>
+<files>
+        <path>media/clothing/clothingItems/lady_hunk_mask.xml</path>
+        <guid>d9db084c-9f48-4736-82d3-15a96825190a</guid>
+</files>
+<files>
+        <path>media/clothing/clothingItems/lady_hunk_mask_leggings.xml</path>
+        <guid>f73e66c3-ca8f-4d42-a597-7576093c1e6e</guid>
+</files>
+<files>
+        <path>media/clothing/clothingItems/lady_hunk_no_mask.xml</path>
+        <guid>24b25e18-ddfc-4707-a88b-ce4987532d61</guid>
+</files>
+<files>
+        <path>media/clothing/clothingItems/lady_hunk_no_mask_leggings.xml</path>
+        <guid>f82a3f1a-0db2-47a5-8074-37e5e52d5b58</guid>
+</files>
+<files>
+        <path>media/clothing/clothingItems/leon.xml</path>
+        <guid>1128748e-184c-4396-8714-cf9192b57d09</guid>
+</files>
+<files>
+        <path>media/clothing/clothingItems/leon_rpd.xml</path>
+        <guid>c6b4fbab-da59-400e-86b6-369ed5b37416</guid>
+</files>
+<files>
+        <path>media/clothing/clothingItems/negan.xml</path>
+        <guid>b1f56a89-95c2-4443-bf3d-e993f5c6e894</guid>
+</files>
+<files>
+        <path>media/clothing/clothingItems/piers_nivans.xml</path>
+        <guid>76e8bdd8-56be-4d28-b3bf-e7fe6feba3d7</guid>
+</files>
+<files>
+        <path>media/clothing/clothingItems/quiet.xml</path>
+        <guid>392e5415-c292-442f-8910-5b52dc501b71</guid>
+</files>
+<files>
+        <path>media/clothing/clothingItems/re3_jill.xml</path>
+        <guid>da0f97a9-e40d-46a4-850d-52216a3bd209</guid>
+</files>
+<files>
+        <path>media/clothing/clothingItems/re4_leon.xml</path>
+        <guid>4cdf05da-a359-42cb-9ebe-a39dba945c6b</guid>
+</files>
+<files>
+        <path>media/clothing/clothingItems/re5_chris.xml</path>
+        <guid>e9e266a9-b92e-40ab-9ce6-36dc4150dbcf</guid>
+</files>
+<files>
+        <path>media/clothing/clothingItems/suit2b.xml</path>
+        <guid>d2dee3f3-5f8f-4e71-a93e-32e0d6b257f7</guid>
+</files>
+<files>
+        <path>media/clothing/clothingItems/alanwake.xml</path>
+        <guid>90b9a8b0-50ef-4dc8-8c37-792b79b9e685</guid>
+</files>
+<files>
+        <path>media/clothing/clothingItems/carlos.xml</path>
+        <guid>97fc2069-8532-4426-9c2c-63ad295ba1a4</guid>
+</files>
+<files>
+        <path>media/clothing/clothingItems/helga.xml</path>
+        <guid>50b608fc-575d-4f42-9340-80f49d696862</guid>
+</files>
+<files>
+        <path>media/clothing/clothingItems/tifa.xml</path>
+        <guid>81cd4243-74cd-45dc-b8c1-cd4b3c9cbfef</guid>
+</files>
+<files>
+        <path>media/clothing/clothingItems/john_wick.xml</path>
+        <guid>5db9c893-de0e-4bcc-b4e7-068193734ed7</guid>
+</files>
+<files>
+        <path>media/clothing/clothingItems/lala.xml</path>
+        <guid>e1358761-9d70-4f11-890b-a31efa7bbb97</guid>
+</files>
+<files>
+        <path>media/clothing/clothingItems/re2_hunk.xml</path>
+        <guid>104f221e-6ffe-4f06-a7e9-7993564140d8</guid>
+</files>
+<files>
+        <path>media/clothing/clothingItems/sherry.xml</path>
+        <guid>28b42e85-e56d-4c9b-8577-5539c45cbfa3</guid>
+</files>
+<files>
+        <path>media/clothing/clothingItems/price.xml</path>
+        <guid>764a94aa-345b-4919-99b4-57a02285e339</guid>
+</files>
+<files>
+        <path>media/clothing/clothingItems/voymastina_girls_frontline.xml</path>
+        <guid>1c486758-8f9a-4167-a37b-aca834865f7c</guid>
+</files>
+<files>
+        <path>media/clothing/clothingItems/suomi_girls_frontline.xml</path>
+        <guid>11729d1e-11f7-4970-b9a8-9a9893d5be4b</guid>
+</files>
+<files>
+        <path>media/clothing/clothingItems/speedstar_girls_frontline.xml</path>
+        <guid>65c72b22-4357-46f3-ae96-e017c37e1834</guid>
+</files>
+<files>
+        <path>media/clothing/clothingItems/pa15_girls_frontline.xml</path>
+        <guid>ec843961-8b4d-4060-89e3-fc3367d67639</guid>
+</files>
+<files>
+        <path>media/clothing/clothingItems/astral_luminous_girls_frontline.xml</path>
+        <guid>5d21454d-e13f-412e-85eb-788c3cd89e81</guid>
+</files>
+<files>
+        <path>media/clothing/clothingItems/klukai_girls_frontline.xml</path>
+        <guid>efec361a-de34-4638-977e-b23fc03cb4eb</guid>
+</files>
+<files>
+        <path>media/clothing/clothingItems/aa12_girls_frontline.xml</path>
+        <guid>46709c89-205c-49cc-b0a9-59ea6a0317a3</guid>
+</files>
+<files>
+        <path>media/clothing/clothingItems/nagant_girls_frontline.xml</path>
+        <guid>861f7867-0c6c-4c64-ad20-8183131530e3</guid>
+</files>
+<files>
+        <path>media/clothing/clothingItems/lenna_girls_frontline.xml</path>
+        <guid>e931cf5a-121b-4177-9642-791e6a4469a8</guid>
+</files>
+</fileGuidTable>

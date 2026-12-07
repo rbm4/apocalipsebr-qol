@@ -1,0 +1,11 @@
+{
+  "ContextMenu_KC_Read": "Estudar documento",
+  "ContextMenu_KC_Used": "Já estudado",
+  "ContextMenu_KC_Rejected": "Não é possível estudar este documento agora",
+  "ContextMenu_KC_Done": "Conhecimento adquirido",
+  "ContextMenu_KC_ReadXP": "Estudar documento (+%1 XP base)",
+  "ContextMenu_KC_Requires": "Requer %1 nível %2",
+  "ContextMenu_KC_NoSkill": "Nenhuma habilidade elegível",
+  "ContextMenu_KC_Result": "Conhecimento adquirido (+%1 XP)",
+  "ContextMenu_KC_Queued": "Documento estudado. XP pendente."
+}

@@ -1,0 +1,54 @@
+require "Items/SuburbsDistributions"
+require "Items/ProceduralDistributions"
+require "Vehicles/VehicleDistributions"
+require "Items/ItemPicker"
+
+local Skins =
+{
+    "Skins.ada_wong",
+    "Skins.claire",
+    "Skins.daryl",
+    "Skins.jill_retribution",
+    "Skins.jill_suit",
+    "Skins.joel",
+    "Skins.lady_hunk_mask",
+    "Skins.lady_hunk_mask_leggings",
+    "Skins.lady_hunk_no_mask",
+    "Skins.lady_hunk_no_mask_leggings",
+    "Skins.leon",
+    "Skins.leon_rpd",
+    "Skins.negan",
+    "Skins.piers_nivans",
+    "Skins.power",
+    "Skins.quiet",
+    "Skins.re3_jill",
+    "Skins.re4_leon",
+    "Skins.re5_chris",
+    "Skins.rick_grimes",
+    "Skins.suit2b",
+    "Skins.alanwake",
+    "Skins.carlos",
+    "Skins.helga",
+    "Skins.tifa",
+    "Skins.john_wick",
+    "Skins.lala",
+    "Skins.re2_hunk",
+    "Skins.sherry",
+    "Skins.price",
+    "Skins.voymastina_girls_frontline",
+    "Skins.suomi_girls_frontline",
+    "Skins.speedstar_girls_frontline",
+    "Skins.pa15_girls_frontline",
+    "Skins.astral_luminous_girls_frontline",
+    "Skins.klukai_girls_frontline",
+    "Skins.aa12_girls_frontline",
+    "Skins.nagant_girls_frontline",
+    "Skins.lenna_girls_frontline",
+}
+
+local variantCount = #Skins
+
+for _, item in pairs(Skins) do
+    table.insert(ProceduralDistributions.list["ArmyStorageOutfit"].items, item)
+    table.insert(ProceduralDistributions.list["ArmyStorageOutfit"].items, 1 / variantCount)
+end

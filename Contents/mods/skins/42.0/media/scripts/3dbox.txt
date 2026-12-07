@@ -1,0 +1,13 @@
+module Skins
+{
+    imports
+    {
+        Base
+    }
+
+    model 3dbox
+    {
+        mesh = WorldItems/Clothing/3dbox,
+        scale = 1
+    }
+}

@@ -1,0 +1,746 @@
+module Base
+{
+    /* Todas as receitas de craft removidas (ShivasBR) - skins nao craftaveis.
+       Para reativar, apague os marcadores de comentario de bloco no inicio e no fim.
+    craftRecipe ada_wong
+    {
+        timedAction = Making,
+        time = 200,
+        AllowBatchCraft = false,
+        Tags = InHandCraft,
+        category = Cosplay,
+        SkillRequired = Tailoring:0,
+
+        inputs
+        {
+            item 1 [Base.RippedSheets],
+        }
+        outputs
+        {
+            item 1 Skins.ada_wong,
+        }
+    }
+
+    craftRecipe claire
+    {
+        timedAction = Making,
+        time = 200,
+        AllowBatchCraft = false,
+        Tags = InHandCraft,
+        category = Cosplay,
+        SkillRequired = Tailoring:0,
+
+        inputs
+        {
+            item 1 [Base.RippedSheets],
+        }
+        outputs
+        {
+            item 1 Skins.claire,
+        }
+    }
+
+    craftRecipe daryl
+    {
+        timedAction = Making,
+        time = 200,
+        AllowBatchCraft = false,
+        Tags = InHandCraft,
+        category = Cosplay,
+        SkillRequired = Tailoring:0,
+
+        inputs
+        {
+            item 1 [Base.RippedSheets],
+        }
+        outputs
+        {
+            item 1 Skins.daryl,
+        }
+    }
+
+    craftRecipe jill_retribution
+    {
+        timedAction = Making,
+        time = 200,
+        AllowBatchCraft = false,
+        Tags = InHandCraft,
+        category = Cosplay,
+        SkillRequired = Tailoring:0,
+
+        inputs
+        {
+            item 1 [Base.RippedSheets],
+        }
+        outputs
+        {
+            item 1 Skins.jill_retribution,
+        }
+    }
+
+    craftRecipe jill_suit
+    {
+        timedAction = Making,
+        time = 200,
+        AllowBatchCraft = false,
+        Tags = InHandCraft,
+        category = Cosplay,
+        SkillRequired = Tailoring:0,
+
+        inputs
+        {
+            item 1 [Base.RippedSheets],
+        }
+        outputs
+        {
+            item 1 Skins.jill_suit,
+        }
+    }
+
+    craftRecipe joel
+    {
+        timedAction = Making,
+        time = 200,
+        AllowBatchCraft = false,
+        Tags = InHandCraft,
+        category = Cosplay,
+        SkillRequired = Tailoring:0,
+
+        inputs
+        {
+            item 1 [Base.RippedSheets],
+        }
+        outputs
+        {
+            item 1 Skins.joel,
+        }
+    }
+
+    craftRecipe lady_hunk_mask
+    {
+        timedAction = Making,
+        time = 200,
+        AllowBatchCraft = false,
+        Tags = InHandCraft,
+        category = Cosplay,
+        SkillRequired = Tailoring:0,
+
+        inputs
+        {
+            item 1 [Base.RippedSheets],
+        }
+        outputs
+        {
+            item 1 Skins.lady_hunk_mask,
+        }
+    }
+
+    craftRecipe lady_hunk_mask_leggings
+    {
+        timedAction = Making,
+        time = 200,
+        AllowBatchCraft = false,
+        Tags = InHandCraft,
+        category = Cosplay,
+        SkillRequired = Tailoring:0,
+
+        inputs
+        {
+            item 1 [Base.RippedSheets],
+        }
+        outputs
+        {
+            item 1 Skins.lady_hunk_mask_leggings,
+        }
+    }
+
+    craftRecipe lady_hunk_no_mask
+    {
+        timedAction = Making,
+        time = 200,
+        AllowBatchCraft = false,
+        Tags = InHandCraft,
+        category = Cosplay,
+        SkillRequired = Tailoring:0,
+
+        inputs
+        {
+            item 1 [Base.RippedSheets],
+        }
+        outputs
+        {
+            item 1 Skins.lady_hunk_no_mask,
+        }
+    }
+
+    craftRecipe lady_hunk_no_mask_leggings
+    {
+        timedAction = Making,
+        time = 200,
+        AllowBatchCraft = false,
+        Tags = InHandCraft,
+        category = Cosplay,
+        SkillRequired = Tailoring:0,
+
+        inputs
+        {
+            item 1 [Base.RippedSheets],
+        }
+        outputs
+        {
+            item 1 Skins.lady_hunk_no_mask_leggings,
+        }
+    }
+
+    craftRecipe leon
+    {
+        timedAction = Making,
+        time = 200,
+        AllowBatchCraft = false,
+        Tags = InHandCraft,
+        category = Cosplay,
+        SkillRequired = Tailoring:0,
+
+        inputs
+        {
+            item 1 [Base.RippedSheets],
+        }
+        outputs
+        {
+            item 1 Skins.leon,
+        }
+    }
+
+    craftRecipe leon_rpd
+    {
+        timedAction = Making,
+        time = 200,
+        AllowBatchCraft = false,
+        Tags = InHandCraft,
+        category = Cosplay,
+        SkillRequired = Tailoring:0,
+
+        inputs
+        {
+            item 1 [Base.RippedSheets],
+        }
+        outputs
+        {
+            item 1 Skins.leon_rpd,
+        }
+    }
+
+    craftRecipe negan
+    {
+        timedAction = Making,
+        time = 200,
+        AllowBatchCraft = false,
+        Tags = InHandCraft,
+        category = Cosplay,
+        SkillRequired = Tailoring:0,
+
+        inputs
+        {
+            item 1 [Base.RippedSheets],
+        }
+        outputs
+        {
+            item 1 Skins.negan,
+        }
+    }
+
+    craftRecipe piers_nivans
+    {
+        timedAction = Making,
+        time = 200,
+        AllowBatchCraft = false,
+        Tags = InHandCraft,
+        category = Cosplay,
+        SkillRequired = Tailoring:0,
+
+        inputs
+        {
+            item 1 [Base.RippedSheets],
+        }
+        outputs
+        {
+            item 1 Skins.piers_nivans,
+        }
+    }
+
+    craftRecipe power
+    {
+        timedAction = Making,
+        time = 200,
+        AllowBatchCraft = false,
+        Tags = InHandCraft,
+        category = Cosplay,
+        SkillRequired = Tailoring:0,
+
+        inputs
+        {
+            item 1 [Base.RippedSheets],
+        }
+        outputs
+        {
+            item 1 Skins.power,
+        }
+    }
+
+    craftRecipe quiet
+    {
+        timedAction = Making,
+        time = 200,
+        AllowBatchCraft = false,
+        Tags = InHandCraft,
+        category = Cosplay,
+        SkillRequired = Tailoring:0,
+
+        inputs
+        {
+            item 1 [Base.RippedSheets],
+        }
+        outputs
+        {
+            item 1 Skins.quiet,
+        }
+    }
+
+    craftRecipe re3_jill
+    {
+        timedAction = Making,
+        time = 200,
+        AllowBatchCraft = false,
+        Tags = InHandCraft,
+        category = Cosplay,
+        SkillRequired = Tailoring:0,
+
+        inputs
+        {
+            item 1 [Base.RippedSheets],
+        }
+        outputs
+        {
+            item 1 Skins.re3_jill,
+        }
+    }
+
+    craftRecipe re4_leon
+    {
+        timedAction = Making,
+        time = 200,
+        AllowBatchCraft = false,
+        Tags = InHandCraft,
+        category = Cosplay,
+        SkillRequired = Tailoring:0,
+
+        inputs
+        {
+            item 1 [Base.RippedSheets],
+        }
+        outputs
+        {
+            item 1 Skins.re4_leon,
+        }
+    }
+
+    craftRecipe re5_chris
+    {
+        timedAction = Making,
+        time = 200,
+        AllowBatchCraft = false,
+        Tags = InHandCraft,
+        category = Cosplay,
+        SkillRequired = Tailoring:0,
+
+        inputs
+        {
+            item 1 [Base.RippedSheets],
+        }
+        outputs
+        {
+            item 1 Skins.re5_chris,
+        }
+    }
+
+    craftRecipe rick_grimes
+    {
+        timedAction = Making,
+        time = 200,
+        AllowBatchCraft = false,
+        Tags = InHandCraft,
+        category = Cosplay,
+        SkillRequired = Tailoring:0,
+
+        inputs
+        {
+            item 1 [Base.RippedSheets],
+        }
+        outputs
+        {
+            item 1 Skins.rick_grimes,
+        }
+    }
+
+    craftRecipe suit2b
+    {
+        timedAction = Making,
+        time = 200,
+        AllowBatchCraft = false,
+        Tags = InHandCraft,
+        category = Cosplay,
+        SkillRequired = Tailoring:0,
+
+        inputs
+        {
+            item 1 [Base.RippedSheets],
+        }
+        outputs
+        {
+            item 1 Skins.suit2b,
+        }
+    }
+
+    craftRecipe alanwake
+    {
+        timedAction = Making,
+        time = 200,
+        AllowBatchCraft = false,
+        Tags = InHandCraft,
+        category = Cosplay,
+        SkillRequired = Tailoring:0,
+
+        inputs
+        {
+            item 1 [Base.RippedSheets],
+        }
+        outputs
+        {
+            item 1 Skins.alanwake,
+        }
+    }
+
+    craftRecipe carlos
+    {
+        timedAction = Making,
+        time = 200,
+        AllowBatchCraft = false,
+        Tags = InHandCraft,
+        category = Cosplay,
+        SkillRequired = Tailoring:0,
+
+        inputs
+        {
+            item 1 [Base.RippedSheets],
+        }
+        outputs
+        {
+            item 1 Skins.carlos,
+        }
+    }
+
+    craftRecipe helga
+    {
+        timedAction = Making,
+        time = 200,
+        AllowBatchCraft = false,
+        Tags = InHandCraft,
+        category = Cosplay,
+        SkillRequired = Tailoring:0,
+
+        inputs
+        {
+            item 1 [Base.RippedSheets],
+        }
+        outputs
+        {
+            item 1 Skins.helga,
+        }
+    }
+
+    craftRecipe tifa
+    {
+        timedAction = Making,
+        time = 200,
+        AllowBatchCraft = false,
+        Tags = InHandCraft,
+        category = Cosplay,
+        SkillRequired = Tailoring:0,
+
+        inputs
+        {
+            item 1 [Base.RippedSheets],
+        }
+        outputs
+        {
+            item 1 Skins.tifa,
+        }
+    }
+
+    craftRecipe john_wick
+    {
+        timedAction = Making,
+        time = 200,
+        AllowBatchCraft = false,
+        Tags = InHandCraft,
+        category = Cosplay,
+        SkillRequired = Tailoring:0,
+
+        inputs
+        {
+            item 1 [Base.RippedSheets],
+        }
+        outputs
+        {
+            item 1 Skins.john_wick,
+        }
+    }
+
+    craftRecipe lala
+    {
+        timedAction = Making,
+        time = 200,
+        AllowBatchCraft = false,
+        Tags = InHandCraft,
+        category = Cosplay,
+        SkillRequired = Tailoring:0,
+
+        inputs
+        {
+            item 1 [Base.RippedSheets],
+        }
+        outputs
+        {
+            item 1 Skins.lala,
+        }
+    }
+
+    craftRecipe re2_hunk
+    {
+        timedAction = Making,
+        time = 200,
+        AllowBatchCraft = false,
+        Tags = InHandCraft,
+        category = Cosplay,
+        SkillRequired = Tailoring:0,
+
+        inputs
+        {
+            item 1 [Base.RippedSheets],
+        }
+        outputs
+        {
+            item 1 Skins.re2_hunk,
+        }
+    }
+
+    craftRecipe sherry
+    {
+        timedAction = Making,
+        time = 200,
+        AllowBatchCraft = false,
+        Tags = InHandCraft,
+        category = Cosplay,
+        SkillRequired = Tailoring:0,
+
+        inputs
+        {
+            item 1 [Base.RippedSheets],
+        }
+        outputs
+        {
+            item 1 Skins.sherry,
+        }
+    }
+
+    craftRecipe price
+    {
+        timedAction = Making,
+        time = 200,
+        AllowBatchCraft = false,
+        Tags = InHandCraft,
+        category = Cosplay,
+        SkillRequired = Tailoring:0,
+
+        inputs
+        {
+            item 1 [Base.RippedSheets],
+        }
+        outputs
+        {
+            item 1 Skins.price,
+        }
+    }
+
+    craftRecipe voymastina_girls_frontline
+    {
+        timedAction = Making,
+        time = 200,
+        AllowBatchCraft = false,
+        Tags = InHandCraft,
+        category = Cosplay,
+        SkillRequired = Tailoring:0,
+
+        inputs
+        {
+            item 1 [Base.RippedSheets],
+        }
+        outputs
+        {
+            item 1 Skins.voymastina_girls_frontline,
+        }
+    }
+
+    craftRecipe suomi_girls_frontline
+    {
+        timedAction = Making,
+        time = 200,
+        AllowBatchCraft = false,
+        Tags = InHandCraft,
+        category = Cosplay,
+        SkillRequired = Tailoring:0,
+
+        inputs
+        {
+            item 1 [Base.RippedSheets],
+        }
+        outputs
+        {
+            item 1 Skins.suomi_girls_frontline,
+        }
+    }
+
+    craftRecipe speedstar_girls_frontline
+    {
+        timedAction = Making,
+        time = 200,
+        AllowBatchCraft = false,
+        Tags = InHandCraft,
+        category = Cosplay,
+        SkillRequired = Tailoring:0,
+
+        inputs
+        {
+            item 1 [Base.RippedSheets],
+        }
+        outputs
+        {
+            item 1 Skins.speedstar_girls_frontline,
+        }
+    }
+
+    craftRecipe pa15_girls_frontline
+    {
+        timedAction = Making,
+        time = 200,
+        AllowBatchCraft = false,
+        Tags = InHandCraft,
+        category = Cosplay,
+        SkillRequired = Tailoring:0,
+
+        inputs
+        {
+            item 1 [Base.RippedSheets],
+        }
+        outputs
+        {
+            item 1 Skins.pa15_girls_frontline,
+        }
+    }
+
+    craftRecipe astral_luminous_girls_frontline
+    {
+        timedAction = Making,
+        time = 200,
+        AllowBatchCraft = false,
+        Tags = InHandCraft,
+        category = Cosplay,
+        SkillRequired = Tailoring:0,
+
+        inputs
+        {
+            item 1 [Base.RippedSheets],
+        }
+        outputs
+        {
+            item 1 Skins.astral_luminous_girls_frontline,
+        }
+    }
+
+    craftRecipe klukai_girls_frontline
+    {
+        timedAction = Making,
+        time = 200,
+        AllowBatchCraft = false,
+        Tags = InHandCraft,
+        category = Cosplay,
+        SkillRequired = Tailoring:0,
+
+        inputs
+        {
+            item 1 [Base.RippedSheets],
+        }
+        outputs
+        {
+            item 1 Skins.klukai_girls_frontline,
+        }
+    }
+
+    craftRecipe aa12_girls_frontline
+    {
+        timedAction = Making,
+        time = 200,
+        AllowBatchCraft = false,
+        Tags = InHandCraft,
+        category = Cosplay,
+        SkillRequired = Tailoring:0,
+
+        inputs
+        {
+            item 1 [Base.RippedSheets],
+        }
+        outputs
+        {
+            item 1 Skins.aa12_girls_frontline,
+        }
+    }
+
+    craftRecipe nagant_girls_frontline
+    {
+        timedAction = Making,
+        time = 200,
+        AllowBatchCraft = false,
+        Tags = InHandCraft,
+        category = Cosplay,
+        SkillRequired = Tailoring:0,
+
+        inputs
+        {
+            item 1 [Base.RippedSheets],
+        }
+        outputs
+        {
+            item 1 Skins.nagant_girls_frontline,
+        }
+    }
+
+    craftRecipe lenna_girls_frontline
+    {
+        timedAction = Making,
+        time = 200,
+        AllowBatchCraft = false,
+        Tags = InHandCraft,
+        category = Cosplay,
+        SkillRequired = Tailoring:0,
+
+        inputs
+        {
+            item 1 [Base.RippedSheets],
+        }
+        outputs
+        {
+            item 1 Skins.lenna_girls_frontline,
+        }
+    }
+    */
+}

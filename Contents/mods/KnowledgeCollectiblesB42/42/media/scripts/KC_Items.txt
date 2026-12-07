@@ -1,0 +1,5378 @@
+module KnowledgeCollectibles {
+    item Fitness_XP01 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on physical training (+5 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Fitness_XP02 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on physical training (+10 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Fitness_XP03 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on physical training (+25 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Fitness_XP04 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on physical training (+50 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Fitness_XP05 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to physical training (+75 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Fitness_XP06 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to physical training (+100 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Fitness_XP07 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to physical training (+150 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Fitness_XP08 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on physical training (+250 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Fitness_XP09 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on physical training (+350 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Fitness_XP10 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on physical training (+500 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Fitness_XP11 {
+        ItemType = base:normal,
+        DisplayName = Training papers on physical training (+750 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Fitness_XP12 {
+        ItemType = base:normal,
+        DisplayName = Training papers on physical training (+1000 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Fitness_XP13 {
+        ItemType = base:normal,
+        DisplayName = Training papers on physical training (+1250 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Fitness_XP14 {
+        ItemType = base:normal,
+        DisplayName = Professional handbook on physical training (+1500 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Fitness_XP15 {
+        ItemType = base:normal,
+        DisplayName = Professional handbook on physical training (+1750 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Fitness_XP16 {
+        ItemType = base:normal,
+        DisplayName = Collected memoirs on physical training (+2000 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Strength_XP01 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on strength training (+5 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Strength_XP02 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on strength training (+10 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Strength_XP03 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on strength training (+25 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Strength_XP04 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on strength training (+50 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Strength_XP05 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to strength training (+75 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Strength_XP06 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to strength training (+100 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Strength_XP07 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to strength training (+150 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Strength_XP08 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on strength training (+250 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Strength_XP09 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on strength training (+350 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Strength_XP10 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on strength training (+500 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Strength_XP11 {
+        ItemType = base:normal,
+        DisplayName = Training papers on strength training (+750 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Strength_XP12 {
+        ItemType = base:normal,
+        DisplayName = Training papers on strength training (+1000 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Strength_XP13 {
+        ItemType = base:normal,
+        DisplayName = Training papers on strength training (+1250 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Strength_XP14 {
+        ItemType = base:normal,
+        DisplayName = Professional handbook on strength training (+1500 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Strength_XP15 {
+        ItemType = base:normal,
+        DisplayName = Professional handbook on strength training (+1750 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Strength_XP16 {
+        ItemType = base:normal,
+        DisplayName = Collected memoirs on strength training (+2000 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Sprinting_XP01 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on track running (+5 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Sprinting_XP02 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on track running (+10 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Sprinting_XP03 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on track running (+25 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Sprinting_XP04 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on track running (+50 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Sprinting_XP05 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to track running (+75 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Sprinting_XP06 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to track running (+100 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Sprinting_XP07 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to track running (+150 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Sprinting_XP08 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on track running (+250 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Sprinting_XP09 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on track running (+350 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Sprinting_XP10 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on track running (+500 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Sprinting_XP11 {
+        ItemType = base:normal,
+        DisplayName = Training papers on track running (+750 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Sprinting_XP12 {
+        ItemType = base:normal,
+        DisplayName = Training papers on track running (+1000 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Sprinting_XP13 {
+        ItemType = base:normal,
+        DisplayName = Training papers on track running (+1250 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Sprinting_XP14 {
+        ItemType = base:normal,
+        DisplayName = Professional handbook on track running (+1500 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Sprinting_XP15 {
+        ItemType = base:normal,
+        DisplayName = Professional handbook on track running (+1750 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Sprinting_XP16 {
+        ItemType = base:normal,
+        DisplayName = Collected memoirs on track running (+2000 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Lightfoot_XP01 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on quiet footwork (+5 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Lightfoot_XP02 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on quiet footwork (+10 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Lightfoot_XP03 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on quiet footwork (+25 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Lightfoot_XP04 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on quiet footwork (+50 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Lightfoot_XP05 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to quiet footwork (+75 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Lightfoot_XP06 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to quiet footwork (+100 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Lightfoot_XP07 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to quiet footwork (+150 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Lightfoot_XP08 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on quiet footwork (+250 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Lightfoot_XP09 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on quiet footwork (+350 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Lightfoot_XP10 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on quiet footwork (+500 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Lightfoot_XP11 {
+        ItemType = base:normal,
+        DisplayName = Training papers on quiet footwork (+750 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Lightfoot_XP12 {
+        ItemType = base:normal,
+        DisplayName = Training papers on quiet footwork (+1000 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Lightfoot_XP13 {
+        ItemType = base:normal,
+        DisplayName = Training papers on quiet footwork (+1250 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Lightfoot_XP14 {
+        ItemType = base:normal,
+        DisplayName = Professional handbook on quiet footwork (+1500 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Lightfoot_XP15 {
+        ItemType = base:normal,
+        DisplayName = Professional handbook on quiet footwork (+1750 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Lightfoot_XP16 {
+        ItemType = base:normal,
+        DisplayName = Collected memoirs on quiet footwork (+2000 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Nimble_XP01 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on balance drills (+5 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Nimble_XP02 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on balance drills (+10 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Nimble_XP03 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on balance drills (+25 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Nimble_XP04 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on balance drills (+50 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Nimble_XP05 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to balance drills (+75 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Nimble_XP06 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to balance drills (+100 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Nimble_XP07 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to balance drills (+150 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Nimble_XP08 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on balance drills (+250 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Nimble_XP09 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on balance drills (+350 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Nimble_XP10 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on balance drills (+500 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Nimble_XP11 {
+        ItemType = base:normal,
+        DisplayName = Training papers on balance drills (+750 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Nimble_XP12 {
+        ItemType = base:normal,
+        DisplayName = Training papers on balance drills (+1000 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Nimble_XP13 {
+        ItemType = base:normal,
+        DisplayName = Training papers on balance drills (+1250 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Nimble_XP14 {
+        ItemType = base:normal,
+        DisplayName = Professional handbook on balance drills (+1500 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Nimble_XP15 {
+        ItemType = base:normal,
+        DisplayName = Professional handbook on balance drills (+1750 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Nimble_XP16 {
+        ItemType = base:normal,
+        DisplayName = Collected memoirs on balance drills (+2000 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Sneak_XP01 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on concealment (+5 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Sneak_XP02 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on concealment (+10 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Sneak_XP03 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on concealment (+25 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Sneak_XP04 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on concealment (+50 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Sneak_XP05 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to concealment (+75 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Sneak_XP06 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to concealment (+100 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Sneak_XP07 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to concealment (+150 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Sneak_XP08 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on concealment (+250 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Sneak_XP09 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on concealment (+350 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Sneak_XP10 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on concealment (+500 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Sneak_XP11 {
+        ItemType = base:normal,
+        DisplayName = Training papers on concealment (+750 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Sneak_XP12 {
+        ItemType = base:normal,
+        DisplayName = Training papers on concealment (+1000 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Sneak_XP13 {
+        ItemType = base:normal,
+        DisplayName = Training papers on concealment (+1250 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Sneak_XP14 {
+        ItemType = base:normal,
+        DisplayName = Professional handbook on concealment (+1500 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Sneak_XP15 {
+        ItemType = base:normal,
+        DisplayName = Professional handbook on concealment (+1750 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Sneak_XP16 {
+        ItemType = base:normal,
+        DisplayName = Collected memoirs on concealment (+2000 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Axe_XP01 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on axe handling (+5 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Axe_XP02 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on axe handling (+10 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Axe_XP03 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on axe handling (+25 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Axe_XP04 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on axe handling (+50 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Axe_XP05 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to axe handling (+75 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Axe_XP06 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to axe handling (+100 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Axe_XP07 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to axe handling (+150 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Axe_XP08 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on axe handling (+250 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Axe_XP09 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on axe handling (+350 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Axe_XP10 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on axe handling (+500 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Axe_XP11 {
+        ItemType = base:normal,
+        DisplayName = Training papers on axe handling (+750 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Axe_XP12 {
+        ItemType = base:normal,
+        DisplayName = Training papers on axe handling (+1000 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Axe_XP13 {
+        ItemType = base:normal,
+        DisplayName = Training papers on axe handling (+1250 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Axe_XP14 {
+        ItemType = base:normal,
+        DisplayName = Professional handbook on axe handling (+1500 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Axe_XP15 {
+        ItemType = base:normal,
+        DisplayName = Professional handbook on axe handling (+1750 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Axe_XP16 {
+        ItemType = base:normal,
+        DisplayName = Collected memoirs on axe handling (+2000 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Blunt_XP01 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on club defence (+5 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Blunt_XP02 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on club defence (+10 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Blunt_XP03 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on club defence (+25 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Blunt_XP04 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on club defence (+50 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Blunt_XP05 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to club defence (+75 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Blunt_XP06 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to club defence (+100 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Blunt_XP07 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to club defence (+150 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Blunt_XP08 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on club defence (+250 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Blunt_XP09 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on club defence (+350 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Blunt_XP10 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on club defence (+500 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Blunt_XP11 {
+        ItemType = base:normal,
+        DisplayName = Training papers on club defence (+750 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Blunt_XP12 {
+        ItemType = base:normal,
+        DisplayName = Training papers on club defence (+1000 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Blunt_XP13 {
+        ItemType = base:normal,
+        DisplayName = Training papers on club defence (+1250 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Blunt_XP14 {
+        ItemType = base:normal,
+        DisplayName = Professional handbook on club defence (+1500 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Blunt_XP15 {
+        ItemType = base:normal,
+        DisplayName = Professional handbook on club defence (+1750 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Blunt_XP16 {
+        ItemType = base:normal,
+        DisplayName = Collected memoirs on club defence (+2000 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item SmallBlunt_XP01 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on short baton defence (+5 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item SmallBlunt_XP02 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on short baton defence (+10 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item SmallBlunt_XP03 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on short baton defence (+25 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item SmallBlunt_XP04 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on short baton defence (+50 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item SmallBlunt_XP05 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to short baton defence (+75 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item SmallBlunt_XP06 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to short baton defence (+100 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item SmallBlunt_XP07 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to short baton defence (+150 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item SmallBlunt_XP08 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on short baton defence (+250 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item SmallBlunt_XP09 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on short baton defence (+350 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item SmallBlunt_XP10 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on short baton defence (+500 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item SmallBlunt_XP11 {
+        ItemType = base:normal,
+        DisplayName = Training papers on short baton defence (+750 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item SmallBlunt_XP12 {
+        ItemType = base:normal,
+        DisplayName = Training papers on short baton defence (+1000 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item SmallBlunt_XP13 {
+        ItemType = base:normal,
+        DisplayName = Training papers on short baton defence (+1250 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item SmallBlunt_XP14 {
+        ItemType = base:normal,
+        DisplayName = Professional handbook on short baton defence (+1500 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item SmallBlunt_XP15 {
+        ItemType = base:normal,
+        DisplayName = Professional handbook on short baton defence (+1750 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item SmallBlunt_XP16 {
+        ItemType = base:normal,
+        DisplayName = Collected memoirs on short baton defence (+2000 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item LongBlade_XP01 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on sword handling (+5 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item LongBlade_XP02 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on sword handling (+10 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item LongBlade_XP03 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on sword handling (+25 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item LongBlade_XP04 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on sword handling (+50 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item LongBlade_XP05 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to sword handling (+75 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item LongBlade_XP06 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to sword handling (+100 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item LongBlade_XP07 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to sword handling (+150 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item LongBlade_XP08 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on sword handling (+250 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item LongBlade_XP09 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on sword handling (+350 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item LongBlade_XP10 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on sword handling (+500 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item LongBlade_XP11 {
+        ItemType = base:normal,
+        DisplayName = Training papers on sword handling (+750 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item LongBlade_XP12 {
+        ItemType = base:normal,
+        DisplayName = Training papers on sword handling (+1000 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item LongBlade_XP13 {
+        ItemType = base:normal,
+        DisplayName = Training papers on sword handling (+1250 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item LongBlade_XP14 {
+        ItemType = base:normal,
+        DisplayName = Professional handbook on sword handling (+1500 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item LongBlade_XP15 {
+        ItemType = base:normal,
+        DisplayName = Professional handbook on sword handling (+1750 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item LongBlade_XP16 {
+        ItemType = base:normal,
+        DisplayName = Collected memoirs on sword handling (+2000 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item SmallBlade_XP01 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on knife handling (+5 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item SmallBlade_XP02 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on knife handling (+10 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item SmallBlade_XP03 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on knife handling (+25 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item SmallBlade_XP04 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on knife handling (+50 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item SmallBlade_XP05 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to knife handling (+75 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item SmallBlade_XP06 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to knife handling (+100 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item SmallBlade_XP07 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to knife handling (+150 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item SmallBlade_XP08 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on knife handling (+250 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item SmallBlade_XP09 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on knife handling (+350 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item SmallBlade_XP10 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on knife handling (+500 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item SmallBlade_XP11 {
+        ItemType = base:normal,
+        DisplayName = Training papers on knife handling (+750 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item SmallBlade_XP12 {
+        ItemType = base:normal,
+        DisplayName = Training papers on knife handling (+1000 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item SmallBlade_XP13 {
+        ItemType = base:normal,
+        DisplayName = Training papers on knife handling (+1250 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item SmallBlade_XP14 {
+        ItemType = base:normal,
+        DisplayName = Professional handbook on knife handling (+1500 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item SmallBlade_XP15 {
+        ItemType = base:normal,
+        DisplayName = Professional handbook on knife handling (+1750 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item SmallBlade_XP16 {
+        ItemType = base:normal,
+        DisplayName = Collected memoirs on knife handling (+2000 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Spear_XP01 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on spear drills (+5 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Spear_XP02 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on spear drills (+10 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Spear_XP03 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on spear drills (+25 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Spear_XP04 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on spear drills (+50 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Spear_XP05 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to spear drills (+75 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Spear_XP06 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to spear drills (+100 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Spear_XP07 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to spear drills (+150 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Spear_XP08 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on spear drills (+250 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Spear_XP09 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on spear drills (+350 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Spear_XP10 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on spear drills (+500 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Spear_XP11 {
+        ItemType = base:normal,
+        DisplayName = Training papers on spear drills (+750 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Spear_XP12 {
+        ItemType = base:normal,
+        DisplayName = Training papers on spear drills (+1000 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Spear_XP13 {
+        ItemType = base:normal,
+        DisplayName = Training papers on spear drills (+1250 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Spear_XP14 {
+        ItemType = base:normal,
+        DisplayName = Professional handbook on spear drills (+1500 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Spear_XP15 {
+        ItemType = base:normal,
+        DisplayName = Professional handbook on spear drills (+1750 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Spear_XP16 {
+        ItemType = base:normal,
+        DisplayName = Collected memoirs on spear drills (+2000 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Maintenance_XP01 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on tool upkeep (+5 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Maintenance_XP02 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on tool upkeep (+10 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Maintenance_XP03 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on tool upkeep (+25 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Maintenance_XP04 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on tool upkeep (+50 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Maintenance_XP05 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to tool upkeep (+75 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Maintenance_XP06 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to tool upkeep (+100 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Maintenance_XP07 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to tool upkeep (+150 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Maintenance_XP08 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on tool upkeep (+250 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Maintenance_XP09 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on tool upkeep (+350 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Maintenance_XP10 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on tool upkeep (+500 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Maintenance_XP11 {
+        ItemType = base:normal,
+        DisplayName = Training papers on tool upkeep (+750 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Maintenance_XP12 {
+        ItemType = base:normal,
+        DisplayName = Training papers on tool upkeep (+1000 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Maintenance_XP13 {
+        ItemType = base:normal,
+        DisplayName = Training papers on tool upkeep (+1250 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Maintenance_XP14 {
+        ItemType = base:normal,
+        DisplayName = Professional handbook on tool upkeep (+1500 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Maintenance_XP15 {
+        ItemType = base:normal,
+        DisplayName = Professional handbook on tool upkeep (+1750 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Maintenance_XP16 {
+        ItemType = base:normal,
+        DisplayName = Collected memoirs on tool upkeep (+2000 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Aiming_XP01 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on marksmanship (+5 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Aiming_XP02 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on marksmanship (+10 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Aiming_XP03 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on marksmanship (+25 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Aiming_XP04 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on marksmanship (+50 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Aiming_XP05 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to marksmanship (+75 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Aiming_XP06 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to marksmanship (+100 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Aiming_XP07 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to marksmanship (+150 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Aiming_XP08 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on marksmanship (+250 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Aiming_XP09 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on marksmanship (+350 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Aiming_XP10 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on marksmanship (+500 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Aiming_XP11 {
+        ItemType = base:normal,
+        DisplayName = Training papers on marksmanship (+750 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Aiming_XP12 {
+        ItemType = base:normal,
+        DisplayName = Training papers on marksmanship (+1000 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Aiming_XP13 {
+        ItemType = base:normal,
+        DisplayName = Training papers on marksmanship (+1250 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Aiming_XP14 {
+        ItemType = base:normal,
+        DisplayName = Professional handbook on marksmanship (+1500 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Aiming_XP15 {
+        ItemType = base:normal,
+        DisplayName = Professional handbook on marksmanship (+1750 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Aiming_XP16 {
+        ItemType = base:normal,
+        DisplayName = Collected memoirs on marksmanship (+2000 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Reloading_XP01 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on firearm loading (+5 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Reloading_XP02 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on firearm loading (+10 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Reloading_XP03 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on firearm loading (+25 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Reloading_XP04 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on firearm loading (+50 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Reloading_XP05 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to firearm loading (+75 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Reloading_XP06 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to firearm loading (+100 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Reloading_XP07 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to firearm loading (+150 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Reloading_XP08 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on firearm loading (+250 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Reloading_XP09 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on firearm loading (+350 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Reloading_XP10 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on firearm loading (+500 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Reloading_XP11 {
+        ItemType = base:normal,
+        DisplayName = Training papers on firearm loading (+750 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Reloading_XP12 {
+        ItemType = base:normal,
+        DisplayName = Training papers on firearm loading (+1000 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Reloading_XP13 {
+        ItemType = base:normal,
+        DisplayName = Training papers on firearm loading (+1250 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Reloading_XP14 {
+        ItemType = base:normal,
+        DisplayName = Professional handbook on firearm loading (+1500 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Reloading_XP15 {
+        ItemType = base:normal,
+        DisplayName = Professional handbook on firearm loading (+1750 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Reloading_XP16 {
+        ItemType = base:normal,
+        DisplayName = Collected memoirs on firearm loading (+2000 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Woodwork_XP01 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on woodworking (+5 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Woodwork_XP02 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on woodworking (+10 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Woodwork_XP03 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on woodworking (+25 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Woodwork_XP04 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on woodworking (+50 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Woodwork_XP05 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to woodworking (+75 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Woodwork_XP06 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to woodworking (+100 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Woodwork_XP07 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to woodworking (+150 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Woodwork_XP08 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on woodworking (+250 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Woodwork_XP09 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on woodworking (+350 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Woodwork_XP10 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on woodworking (+500 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Woodwork_XP11 {
+        ItemType = base:normal,
+        DisplayName = Training papers on woodworking (+750 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Woodwork_XP12 {
+        ItemType = base:normal,
+        DisplayName = Training papers on woodworking (+1000 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Woodwork_XP13 {
+        ItemType = base:normal,
+        DisplayName = Training papers on woodworking (+1250 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Woodwork_XP14 {
+        ItemType = base:normal,
+        DisplayName = Professional handbook on woodworking (+1500 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Woodwork_XP15 {
+        ItemType = base:normal,
+        DisplayName = Professional handbook on woodworking (+1750 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Woodwork_XP16 {
+        ItemType = base:normal,
+        DisplayName = Collected memoirs on woodworking (+2000 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Cooking_XP01 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on country cooking (+5 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Cooking_XP02 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on country cooking (+10 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Cooking_XP03 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on country cooking (+25 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Cooking_XP04 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on country cooking (+50 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Cooking_XP05 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to country cooking (+75 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Cooking_XP06 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to country cooking (+100 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Cooking_XP07 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to country cooking (+150 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Cooking_XP08 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on country cooking (+250 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Cooking_XP09 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on country cooking (+350 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Cooking_XP10 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on country cooking (+500 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Cooking_XP11 {
+        ItemType = base:normal,
+        DisplayName = Training papers on country cooking (+750 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Cooking_XP12 {
+        ItemType = base:normal,
+        DisplayName = Training papers on country cooking (+1000 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Cooking_XP13 {
+        ItemType = base:normal,
+        DisplayName = Training papers on country cooking (+1250 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Cooking_XP14 {
+        ItemType = base:normal,
+        DisplayName = Professional handbook on country cooking (+1500 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Cooking_XP15 {
+        ItemType = base:normal,
+        DisplayName = Professional handbook on country cooking (+1750 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Cooking_XP16 {
+        ItemType = base:normal,
+        DisplayName = Collected memoirs on country cooking (+2000 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Electricity_XP01 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on electrical wiring (+5 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Electricity_XP02 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on electrical wiring (+10 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Electricity_XP03 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on electrical wiring (+25 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Electricity_XP04 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on electrical wiring (+50 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Electricity_XP05 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to electrical wiring (+75 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Electricity_XP06 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to electrical wiring (+100 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Electricity_XP07 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to electrical wiring (+150 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Electricity_XP08 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on electrical wiring (+250 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Electricity_XP09 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on electrical wiring (+350 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Electricity_XP10 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on electrical wiring (+500 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Electricity_XP11 {
+        ItemType = base:normal,
+        DisplayName = Training papers on electrical wiring (+750 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Electricity_XP12 {
+        ItemType = base:normal,
+        DisplayName = Training papers on electrical wiring (+1000 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Electricity_XP13 {
+        ItemType = base:normal,
+        DisplayName = Training papers on electrical wiring (+1250 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Electricity_XP14 {
+        ItemType = base:normal,
+        DisplayName = Professional handbook on electrical wiring (+1500 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Electricity_XP15 {
+        ItemType = base:normal,
+        DisplayName = Professional handbook on electrical wiring (+1750 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Electricity_XP16 {
+        ItemType = base:normal,
+        DisplayName = Collected memoirs on electrical wiring (+2000 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Mechanics_XP01 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on engine repair (+5 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Mechanics_XP02 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on engine repair (+10 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Mechanics_XP03 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on engine repair (+25 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Mechanics_XP04 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on engine repair (+50 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Mechanics_XP05 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to engine repair (+75 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Mechanics_XP06 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to engine repair (+100 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Mechanics_XP07 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to engine repair (+150 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Mechanics_XP08 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on engine repair (+250 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Mechanics_XP09 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on engine repair (+350 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Mechanics_XP10 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on engine repair (+500 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Mechanics_XP11 {
+        ItemType = base:normal,
+        DisplayName = Training papers on engine repair (+750 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Mechanics_XP12 {
+        ItemType = base:normal,
+        DisplayName = Training papers on engine repair (+1000 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Mechanics_XP13 {
+        ItemType = base:normal,
+        DisplayName = Training papers on engine repair (+1250 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Mechanics_XP14 {
+        ItemType = base:normal,
+        DisplayName = Professional handbook on engine repair (+1500 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Mechanics_XP15 {
+        ItemType = base:normal,
+        DisplayName = Professional handbook on engine repair (+1750 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Mechanics_XP16 {
+        ItemType = base:normal,
+        DisplayName = Collected memoirs on engine repair (+2000 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item MetalWelding_XP01 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on metal welding (+5 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item MetalWelding_XP02 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on metal welding (+10 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item MetalWelding_XP03 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on metal welding (+25 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item MetalWelding_XP04 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on metal welding (+50 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item MetalWelding_XP05 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to metal welding (+75 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item MetalWelding_XP06 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to metal welding (+100 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item MetalWelding_XP07 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to metal welding (+150 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item MetalWelding_XP08 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on metal welding (+250 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item MetalWelding_XP09 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on metal welding (+350 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item MetalWelding_XP10 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on metal welding (+500 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item MetalWelding_XP11 {
+        ItemType = base:normal,
+        DisplayName = Training papers on metal welding (+750 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item MetalWelding_XP12 {
+        ItemType = base:normal,
+        DisplayName = Training papers on metal welding (+1000 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item MetalWelding_XP13 {
+        ItemType = base:normal,
+        DisplayName = Training papers on metal welding (+1250 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item MetalWelding_XP14 {
+        ItemType = base:normal,
+        DisplayName = Professional handbook on metal welding (+1500 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item MetalWelding_XP15 {
+        ItemType = base:normal,
+        DisplayName = Professional handbook on metal welding (+1750 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item MetalWelding_XP16 {
+        ItemType = base:normal,
+        DisplayName = Collected memoirs on metal welding (+2000 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Blacksmith_XP01 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on blacksmithing (+5 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Blacksmith_XP02 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on blacksmithing (+10 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Blacksmith_XP03 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on blacksmithing (+25 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Blacksmith_XP04 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on blacksmithing (+50 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Blacksmith_XP05 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to blacksmithing (+75 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Blacksmith_XP06 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to blacksmithing (+100 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Blacksmith_XP07 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to blacksmithing (+150 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Blacksmith_XP08 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on blacksmithing (+250 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Blacksmith_XP09 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on blacksmithing (+350 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Blacksmith_XP10 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on blacksmithing (+500 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Blacksmith_XP11 {
+        ItemType = base:normal,
+        DisplayName = Training papers on blacksmithing (+750 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Blacksmith_XP12 {
+        ItemType = base:normal,
+        DisplayName = Training papers on blacksmithing (+1000 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Blacksmith_XP13 {
+        ItemType = base:normal,
+        DisplayName = Training papers on blacksmithing (+1250 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Blacksmith_XP14 {
+        ItemType = base:normal,
+        DisplayName = Professional handbook on blacksmithing (+1500 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Blacksmith_XP15 {
+        ItemType = base:normal,
+        DisplayName = Professional handbook on blacksmithing (+1750 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Blacksmith_XP16 {
+        ItemType = base:normal,
+        DisplayName = Collected memoirs on blacksmithing (+2000 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Melting_XP01 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on metal casting (+5 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Melting_XP02 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on metal casting (+10 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Melting_XP03 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on metal casting (+25 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Melting_XP04 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on metal casting (+50 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Melting_XP05 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to metal casting (+75 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Melting_XP06 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to metal casting (+100 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Melting_XP07 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to metal casting (+150 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Melting_XP08 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on metal casting (+250 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Melting_XP09 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on metal casting (+350 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Melting_XP10 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on metal casting (+500 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Melting_XP11 {
+        ItemType = base:normal,
+        DisplayName = Training papers on metal casting (+750 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Melting_XP12 {
+        ItemType = base:normal,
+        DisplayName = Training papers on metal casting (+1000 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Melting_XP13 {
+        ItemType = base:normal,
+        DisplayName = Training papers on metal casting (+1250 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Melting_XP14 {
+        ItemType = base:normal,
+        DisplayName = Professional handbook on metal casting (+1500 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Melting_XP15 {
+        ItemType = base:normal,
+        DisplayName = Professional handbook on metal casting (+1750 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Melting_XP16 {
+        ItemType = base:normal,
+        DisplayName = Collected memoirs on metal casting (+2000 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Tailoring_XP01 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on garment repair (+5 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Tailoring_XP02 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on garment repair (+10 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Tailoring_XP03 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on garment repair (+25 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Tailoring_XP04 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on garment repair (+50 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Tailoring_XP05 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to garment repair (+75 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Tailoring_XP06 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to garment repair (+100 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Tailoring_XP07 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to garment repair (+150 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Tailoring_XP08 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on garment repair (+250 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Tailoring_XP09 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on garment repair (+350 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Tailoring_XP10 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on garment repair (+500 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Tailoring_XP11 {
+        ItemType = base:normal,
+        DisplayName = Training papers on garment repair (+750 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Tailoring_XP12 {
+        ItemType = base:normal,
+        DisplayName = Training papers on garment repair (+1000 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Tailoring_XP13 {
+        ItemType = base:normal,
+        DisplayName = Training papers on garment repair (+1250 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Tailoring_XP14 {
+        ItemType = base:normal,
+        DisplayName = Professional handbook on garment repair (+1500 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Tailoring_XP15 {
+        ItemType = base:normal,
+        DisplayName = Professional handbook on garment repair (+1750 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Tailoring_XP16 {
+        ItemType = base:normal,
+        DisplayName = Collected memoirs on garment repair (+2000 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Masonry_XP01 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on bricklaying (+5 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Masonry_XP02 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on bricklaying (+10 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Masonry_XP03 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on bricklaying (+25 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Masonry_XP04 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on bricklaying (+50 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Masonry_XP05 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to bricklaying (+75 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Masonry_XP06 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to bricklaying (+100 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Masonry_XP07 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to bricklaying (+150 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Masonry_XP08 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on bricklaying (+250 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Masonry_XP09 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on bricklaying (+350 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Masonry_XP10 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on bricklaying (+500 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Masonry_XP11 {
+        ItemType = base:normal,
+        DisplayName = Training papers on bricklaying (+750 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Masonry_XP12 {
+        ItemType = base:normal,
+        DisplayName = Training papers on bricklaying (+1000 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Masonry_XP13 {
+        ItemType = base:normal,
+        DisplayName = Training papers on bricklaying (+1250 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Masonry_XP14 {
+        ItemType = base:normal,
+        DisplayName = Professional handbook on bricklaying (+1500 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Masonry_XP15 {
+        ItemType = base:normal,
+        DisplayName = Professional handbook on bricklaying (+1750 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Masonry_XP16 {
+        ItemType = base:normal,
+        DisplayName = Collected memoirs on bricklaying (+2000 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Pottery_XP01 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on pottery (+5 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Pottery_XP02 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on pottery (+10 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Pottery_XP03 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on pottery (+25 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Pottery_XP04 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on pottery (+50 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Pottery_XP05 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to pottery (+75 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Pottery_XP06 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to pottery (+100 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Pottery_XP07 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to pottery (+150 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Pottery_XP08 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on pottery (+250 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Pottery_XP09 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on pottery (+350 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Pottery_XP10 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on pottery (+500 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Pottery_XP11 {
+        ItemType = base:normal,
+        DisplayName = Training papers on pottery (+750 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Pottery_XP12 {
+        ItemType = base:normal,
+        DisplayName = Training papers on pottery (+1000 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Pottery_XP13 {
+        ItemType = base:normal,
+        DisplayName = Training papers on pottery (+1250 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Pottery_XP14 {
+        ItemType = base:normal,
+        DisplayName = Professional handbook on pottery (+1500 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Pottery_XP15 {
+        ItemType = base:normal,
+        DisplayName = Professional handbook on pottery (+1750 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Pottery_XP16 {
+        ItemType = base:normal,
+        DisplayName = Collected memoirs on pottery (+2000 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Carving_XP01 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on wood carving (+5 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Carving_XP02 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on wood carving (+10 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Carving_XP03 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on wood carving (+25 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Carving_XP04 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on wood carving (+50 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Carving_XP05 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to wood carving (+75 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Carving_XP06 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to wood carving (+100 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Carving_XP07 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to wood carving (+150 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Carving_XP08 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on wood carving (+250 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Carving_XP09 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on wood carving (+350 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Carving_XP10 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on wood carving (+500 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Carving_XP11 {
+        ItemType = base:normal,
+        DisplayName = Training papers on wood carving (+750 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Carving_XP12 {
+        ItemType = base:normal,
+        DisplayName = Training papers on wood carving (+1000 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Carving_XP13 {
+        ItemType = base:normal,
+        DisplayName = Training papers on wood carving (+1250 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Carving_XP14 {
+        ItemType = base:normal,
+        DisplayName = Professional handbook on wood carving (+1500 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Carving_XP15 {
+        ItemType = base:normal,
+        DisplayName = Professional handbook on wood carving (+1750 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Carving_XP16 {
+        ItemType = base:normal,
+        DisplayName = Collected memoirs on wood carving (+2000 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Glassmaking_XP01 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on glassmaking (+5 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Glassmaking_XP02 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on glassmaking (+10 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Glassmaking_XP03 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on glassmaking (+25 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Glassmaking_XP04 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on glassmaking (+50 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Glassmaking_XP05 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to glassmaking (+75 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Glassmaking_XP06 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to glassmaking (+100 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Glassmaking_XP07 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to glassmaking (+150 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Glassmaking_XP08 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on glassmaking (+250 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Glassmaking_XP09 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on glassmaking (+350 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Glassmaking_XP10 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on glassmaking (+500 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Glassmaking_XP11 {
+        ItemType = base:normal,
+        DisplayName = Training papers on glassmaking (+750 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Glassmaking_XP12 {
+        ItemType = base:normal,
+        DisplayName = Training papers on glassmaking (+1000 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Glassmaking_XP13 {
+        ItemType = base:normal,
+        DisplayName = Training papers on glassmaking (+1250 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Glassmaking_XP14 {
+        ItemType = base:normal,
+        DisplayName = Professional handbook on glassmaking (+1500 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Glassmaking_XP15 {
+        ItemType = base:normal,
+        DisplayName = Professional handbook on glassmaking (+1750 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Glassmaking_XP16 {
+        ItemType = base:normal,
+        DisplayName = Collected memoirs on glassmaking (+2000 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item FlintKnapping_XP01 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on flint knapping (+5 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item FlintKnapping_XP02 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on flint knapping (+10 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item FlintKnapping_XP03 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on flint knapping (+25 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item FlintKnapping_XP04 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on flint knapping (+50 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item FlintKnapping_XP05 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to flint knapping (+75 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item FlintKnapping_XP06 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to flint knapping (+100 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item FlintKnapping_XP07 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to flint knapping (+150 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item FlintKnapping_XP08 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on flint knapping (+250 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item FlintKnapping_XP09 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on flint knapping (+350 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item FlintKnapping_XP10 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on flint knapping (+500 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item FlintKnapping_XP11 {
+        ItemType = base:normal,
+        DisplayName = Training papers on flint knapping (+750 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item FlintKnapping_XP12 {
+        ItemType = base:normal,
+        DisplayName = Training papers on flint knapping (+1000 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item FlintKnapping_XP13 {
+        ItemType = base:normal,
+        DisplayName = Training papers on flint knapping (+1250 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item FlintKnapping_XP14 {
+        ItemType = base:normal,
+        DisplayName = Professional handbook on flint knapping (+1500 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item FlintKnapping_XP15 {
+        ItemType = base:normal,
+        DisplayName = Professional handbook on flint knapping (+1750 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item FlintKnapping_XP16 {
+        ItemType = base:normal,
+        DisplayName = Collected memoirs on flint knapping (+2000 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Farming_XP01 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on crop cultivation (+5 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Farming_XP02 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on crop cultivation (+10 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Farming_XP03 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on crop cultivation (+25 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Farming_XP04 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on crop cultivation (+50 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Farming_XP05 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to crop cultivation (+75 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Farming_XP06 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to crop cultivation (+100 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Farming_XP07 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to crop cultivation (+150 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Farming_XP08 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on crop cultivation (+250 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Farming_XP09 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on crop cultivation (+350 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Farming_XP10 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on crop cultivation (+500 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Farming_XP11 {
+        ItemType = base:normal,
+        DisplayName = Training papers on crop cultivation (+750 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Farming_XP12 {
+        ItemType = base:normal,
+        DisplayName = Training papers on crop cultivation (+1000 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Farming_XP13 {
+        ItemType = base:normal,
+        DisplayName = Training papers on crop cultivation (+1250 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Farming_XP14 {
+        ItemType = base:normal,
+        DisplayName = Professional handbook on crop cultivation (+1500 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Farming_XP15 {
+        ItemType = base:normal,
+        DisplayName = Professional handbook on crop cultivation (+1750 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Farming_XP16 {
+        ItemType = base:normal,
+        DisplayName = Collected memoirs on crop cultivation (+2000 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Husbandry_XP01 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on livestock care (+5 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Husbandry_XP02 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on livestock care (+10 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Husbandry_XP03 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on livestock care (+25 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Husbandry_XP04 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on livestock care (+50 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Husbandry_XP05 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to livestock care (+75 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Husbandry_XP06 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to livestock care (+100 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Husbandry_XP07 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to livestock care (+150 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Husbandry_XP08 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on livestock care (+250 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Husbandry_XP09 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on livestock care (+350 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Husbandry_XP10 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on livestock care (+500 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Husbandry_XP11 {
+        ItemType = base:normal,
+        DisplayName = Training papers on livestock care (+750 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Husbandry_XP12 {
+        ItemType = base:normal,
+        DisplayName = Training papers on livestock care (+1000 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Husbandry_XP13 {
+        ItemType = base:normal,
+        DisplayName = Training papers on livestock care (+1250 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Husbandry_XP14 {
+        ItemType = base:normal,
+        DisplayName = Professional handbook on livestock care (+1500 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Husbandry_XP15 {
+        ItemType = base:normal,
+        DisplayName = Professional handbook on livestock care (+1750 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Husbandry_XP16 {
+        ItemType = base:normal,
+        DisplayName = Collected memoirs on livestock care (+2000 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Butchering_XP01 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on meat preparation (+5 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Butchering_XP02 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on meat preparation (+10 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Butchering_XP03 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on meat preparation (+25 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Butchering_XP04 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on meat preparation (+50 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Butchering_XP05 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to meat preparation (+75 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Butchering_XP06 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to meat preparation (+100 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Butchering_XP07 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to meat preparation (+150 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Butchering_XP08 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on meat preparation (+250 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Butchering_XP09 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on meat preparation (+350 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Butchering_XP10 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on meat preparation (+500 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Butchering_XP11 {
+        ItemType = base:normal,
+        DisplayName = Training papers on meat preparation (+750 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Butchering_XP12 {
+        ItemType = base:normal,
+        DisplayName = Training papers on meat preparation (+1000 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Butchering_XP13 {
+        ItemType = base:normal,
+        DisplayName = Training papers on meat preparation (+1250 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Butchering_XP14 {
+        ItemType = base:normal,
+        DisplayName = Professional handbook on meat preparation (+1500 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Butchering_XP15 {
+        ItemType = base:normal,
+        DisplayName = Professional handbook on meat preparation (+1750 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Butchering_XP16 {
+        ItemType = base:normal,
+        DisplayName = Collected memoirs on meat preparation (+2000 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Fishing_XP01 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on freshwater fishing (+5 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Fishing_XP02 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on freshwater fishing (+10 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Fishing_XP03 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on freshwater fishing (+25 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Fishing_XP04 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on freshwater fishing (+50 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Fishing_XP05 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to freshwater fishing (+75 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Fishing_XP06 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to freshwater fishing (+100 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Fishing_XP07 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to freshwater fishing (+150 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Fishing_XP08 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on freshwater fishing (+250 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Fishing_XP09 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on freshwater fishing (+350 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Fishing_XP10 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on freshwater fishing (+500 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Fishing_XP11 {
+        ItemType = base:normal,
+        DisplayName = Training papers on freshwater fishing (+750 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Fishing_XP12 {
+        ItemType = base:normal,
+        DisplayName = Training papers on freshwater fishing (+1000 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Fishing_XP13 {
+        ItemType = base:normal,
+        DisplayName = Training papers on freshwater fishing (+1250 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Fishing_XP14 {
+        ItemType = base:normal,
+        DisplayName = Professional handbook on freshwater fishing (+1500 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Fishing_XP15 {
+        ItemType = base:normal,
+        DisplayName = Professional handbook on freshwater fishing (+1750 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Fishing_XP16 {
+        ItemType = base:normal,
+        DisplayName = Collected memoirs on freshwater fishing (+2000 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Trapping_XP01 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on animal trapping (+5 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Trapping_XP02 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on animal trapping (+10 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Trapping_XP03 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on animal trapping (+25 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Trapping_XP04 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on animal trapping (+50 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Trapping_XP05 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to animal trapping (+75 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Trapping_XP06 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to animal trapping (+100 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Trapping_XP07 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to animal trapping (+150 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Trapping_XP08 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on animal trapping (+250 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Trapping_XP09 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on animal trapping (+350 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Trapping_XP10 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on animal trapping (+500 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Trapping_XP11 {
+        ItemType = base:normal,
+        DisplayName = Training papers on animal trapping (+750 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Trapping_XP12 {
+        ItemType = base:normal,
+        DisplayName = Training papers on animal trapping (+1000 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Trapping_XP13 {
+        ItemType = base:normal,
+        DisplayName = Training papers on animal trapping (+1250 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Trapping_XP14 {
+        ItemType = base:normal,
+        DisplayName = Professional handbook on animal trapping (+1500 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Trapping_XP15 {
+        ItemType = base:normal,
+        DisplayName = Professional handbook on animal trapping (+1750 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Trapping_XP16 {
+        ItemType = base:normal,
+        DisplayName = Collected memoirs on animal trapping (+2000 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item PlantScavenging_XP01 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on wild plants (+5 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item PlantScavenging_XP02 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on wild plants (+10 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item PlantScavenging_XP03 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on wild plants (+25 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item PlantScavenging_XP04 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on wild plants (+50 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item PlantScavenging_XP05 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to wild plants (+75 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item PlantScavenging_XP06 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to wild plants (+100 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item PlantScavenging_XP07 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to wild plants (+150 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item PlantScavenging_XP08 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on wild plants (+250 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item PlantScavenging_XP09 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on wild plants (+350 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item PlantScavenging_XP10 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on wild plants (+500 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item PlantScavenging_XP11 {
+        ItemType = base:normal,
+        DisplayName = Training papers on wild plants (+750 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item PlantScavenging_XP12 {
+        ItemType = base:normal,
+        DisplayName = Training papers on wild plants (+1000 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item PlantScavenging_XP13 {
+        ItemType = base:normal,
+        DisplayName = Training papers on wild plants (+1250 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item PlantScavenging_XP14 {
+        ItemType = base:normal,
+        DisplayName = Professional handbook on wild plants (+1500 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item PlantScavenging_XP15 {
+        ItemType = base:normal,
+        DisplayName = Professional handbook on wild plants (+1750 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item PlantScavenging_XP16 {
+        ItemType = base:normal,
+        DisplayName = Collected memoirs on wild plants (+2000 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Tracking_XP01 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on animal tracks (+5 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Tracking_XP02 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on animal tracks (+10 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Tracking_XP03 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on animal tracks (+25 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Tracking_XP04 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on animal tracks (+50 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Tracking_XP05 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to animal tracks (+75 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Tracking_XP06 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to animal tracks (+100 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Tracking_XP07 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to animal tracks (+150 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Tracking_XP08 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on animal tracks (+250 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Tracking_XP09 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on animal tracks (+350 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Tracking_XP10 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on animal tracks (+500 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Tracking_XP11 {
+        ItemType = base:normal,
+        DisplayName = Training papers on animal tracks (+750 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Tracking_XP12 {
+        ItemType = base:normal,
+        DisplayName = Training papers on animal tracks (+1000 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Tracking_XP13 {
+        ItemType = base:normal,
+        DisplayName = Training papers on animal tracks (+1250 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Tracking_XP14 {
+        ItemType = base:normal,
+        DisplayName = Professional handbook on animal tracks (+1500 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Tracking_XP15 {
+        ItemType = base:normal,
+        DisplayName = Professional handbook on animal tracks (+1750 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Tracking_XP16 {
+        ItemType = base:normal,
+        DisplayName = Collected memoirs on animal tracks (+2000 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Doctor_XP01 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on emergency first aid (+5 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Doctor_XP02 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on emergency first aid (+10 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Doctor_XP03 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on emergency first aid (+25 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Doctor_XP04 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on emergency first aid (+50 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Doctor_XP05 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to emergency first aid (+75 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Doctor_XP06 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to emergency first aid (+100 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Doctor_XP07 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to emergency first aid (+150 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Doctor_XP08 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on emergency first aid (+250 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Doctor_XP09 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on emergency first aid (+350 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Doctor_XP10 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on emergency first aid (+500 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Doctor_XP11 {
+        ItemType = base:normal,
+        DisplayName = Training papers on emergency first aid (+750 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Doctor_XP12 {
+        ItemType = base:normal,
+        DisplayName = Training papers on emergency first aid (+1000 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Doctor_XP13 {
+        ItemType = base:normal,
+        DisplayName = Training papers on emergency first aid (+1250 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Doctor_XP14 {
+        ItemType = base:normal,
+        DisplayName = Professional handbook on emergency first aid (+1500 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Doctor_XP15 {
+        ItemType = base:normal,
+        DisplayName = Professional handbook on emergency first aid (+1750 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Doctor_XP16 {
+        ItemType = base:normal,
+        DisplayName = Collected memoirs on emergency first aid (+2000 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Swimming_XP01 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on swimming (+5 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Swimming_XP02 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on swimming (+10 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Swimming_XP03 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on swimming (+25 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Swimming_XP04 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on swimming (+50 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Swimming_XP05 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to swimming (+75 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Swimming_XP06 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to swimming (+100 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Swimming_XP07 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to swimming (+150 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Swimming_XP08 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on swimming (+250 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Swimming_XP09 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on swimming (+350 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Swimming_XP10 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on swimming (+500 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Swimming_XP11 {
+        ItemType = base:normal,
+        DisplayName = Training papers on swimming (+750 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Swimming_XP12 {
+        ItemType = base:normal,
+        DisplayName = Training papers on swimming (+1000 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Swimming_XP13 {
+        ItemType = base:normal,
+        DisplayName = Training papers on swimming (+1250 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Swimming_XP14 {
+        ItemType = base:normal,
+        DisplayName = Professional handbook on swimming (+1500 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Swimming_XP15 {
+        ItemType = base:normal,
+        DisplayName = Professional handbook on swimming (+1750 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Swimming_XP16 {
+        ItemType = base:normal,
+        DisplayName = Collected memoirs on swimming (+2000 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Art_XP01 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on art (+5 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Art_XP02 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on art (+10 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Art_XP03 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on art (+25 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Art_XP04 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on art (+50 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Art_XP05 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to art (+75 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Art_XP06 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to art (+100 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Art_XP07 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to art (+150 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Art_XP08 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on art (+250 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Art_XP09 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on art (+350 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Art_XP10 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on art (+500 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Art_XP11 {
+        ItemType = base:normal,
+        DisplayName = Training papers on art (+750 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Art_XP12 {
+        ItemType = base:normal,
+        DisplayName = Training papers on art (+1000 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Art_XP13 {
+        ItemType = base:normal,
+        DisplayName = Training papers on art (+1250 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Art_XP14 {
+        ItemType = base:normal,
+        DisplayName = Professional handbook on art (+1500 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Art_XP15 {
+        ItemType = base:normal,
+        DisplayName = Professional handbook on art (+1750 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Art_XP16 {
+        ItemType = base:normal,
+        DisplayName = Collected memoirs on art (+2000 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Cleaning_XP01 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on cleaning (+5 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Cleaning_XP02 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on cleaning (+10 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Cleaning_XP03 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on cleaning (+25 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Cleaning_XP04 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on cleaning (+50 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Cleaning_XP05 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to cleaning (+75 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Cleaning_XP06 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to cleaning (+100 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Cleaning_XP07 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to cleaning (+150 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Cleaning_XP08 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on cleaning (+250 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Cleaning_XP09 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on cleaning (+350 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Cleaning_XP10 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on cleaning (+500 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Cleaning_XP11 {
+        ItemType = base:normal,
+        DisplayName = Training papers on cleaning (+750 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Cleaning_XP12 {
+        ItemType = base:normal,
+        DisplayName = Training papers on cleaning (+1000 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Cleaning_XP13 {
+        ItemType = base:normal,
+        DisplayName = Training papers on cleaning (+1250 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Cleaning_XP14 {
+        ItemType = base:normal,
+        DisplayName = Professional handbook on cleaning (+1500 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Cleaning_XP15 {
+        ItemType = base:normal,
+        DisplayName = Professional handbook on cleaning (+1750 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Cleaning_XP16 {
+        ItemType = base:normal,
+        DisplayName = Collected memoirs on cleaning (+2000 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Dancing_XP01 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on dancing (+5 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Dancing_XP02 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on dancing (+10 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Dancing_XP03 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on dancing (+25 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Dancing_XP04 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on dancing (+50 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Dancing_XP05 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to dancing (+75 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Dancing_XP06 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to dancing (+100 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Dancing_XP07 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to dancing (+150 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Dancing_XP08 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on dancing (+250 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Dancing_XP09 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on dancing (+350 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Dancing_XP10 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on dancing (+500 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Dancing_XP11 {
+        ItemType = base:normal,
+        DisplayName = Training papers on dancing (+750 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Dancing_XP12 {
+        ItemType = base:normal,
+        DisplayName = Training papers on dancing (+1000 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Dancing_XP13 {
+        ItemType = base:normal,
+        DisplayName = Training papers on dancing (+1250 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Dancing_XP14 {
+        ItemType = base:normal,
+        DisplayName = Professional handbook on dancing (+1500 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Dancing_XP15 {
+        ItemType = base:normal,
+        DisplayName = Professional handbook on dancing (+1750 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Dancing_XP16 {
+        ItemType = base:normal,
+        DisplayName = Collected memoirs on dancing (+2000 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Meditation_XP01 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on meditation (+5 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Meditation_XP02 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on meditation (+10 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Meditation_XP03 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on meditation (+25 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Meditation_XP04 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on meditation (+50 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Meditation_XP05 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to meditation (+75 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Meditation_XP06 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to meditation (+100 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Meditation_XP07 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to meditation (+150 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Meditation_XP08 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on meditation (+250 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Meditation_XP09 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on meditation (+350 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Meditation_XP10 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on meditation (+500 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Meditation_XP11 {
+        ItemType = base:normal,
+        DisplayName = Training papers on meditation (+750 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Meditation_XP12 {
+        ItemType = base:normal,
+        DisplayName = Training papers on meditation (+1000 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Meditation_XP13 {
+        ItemType = base:normal,
+        DisplayName = Training papers on meditation (+1250 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Meditation_XP14 {
+        ItemType = base:normal,
+        DisplayName = Professional handbook on meditation (+1500 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Meditation_XP15 {
+        ItemType = base:normal,
+        DisplayName = Professional handbook on meditation (+1750 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Meditation_XP16 {
+        ItemType = base:normal,
+        DisplayName = Collected memoirs on meditation (+2000 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Music_XP01 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on music (+5 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Music_XP02 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on music (+10 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Music_XP03 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on music (+25 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Music_XP04 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on music (+50 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Music_XP05 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to music (+75 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Music_XP06 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to music (+100 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Music_XP07 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to music (+150 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Music_XP08 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on music (+250 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Music_XP09 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on music (+350 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Music_XP10 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on music (+500 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Music_XP11 {
+        ItemType = base:normal,
+        DisplayName = Training papers on music (+750 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Music_XP12 {
+        ItemType = base:normal,
+        DisplayName = Training papers on music (+1000 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Music_XP13 {
+        ItemType = base:normal,
+        DisplayName = Training papers on music (+1250 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Music_XP14 {
+        ItemType = base:normal,
+        DisplayName = Professional handbook on music (+1500 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Music_XP15 {
+        ItemType = base:normal,
+        DisplayName = Professional handbook on music (+1750 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Music_XP16 {
+        ItemType = base:normal,
+        DisplayName = Collected memoirs on music (+2000 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Side_L_XP01 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on left-side adaptation (+5 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Side_L_XP02 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on left-side adaptation (+10 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Side_L_XP03 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on left-side adaptation (+25 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Side_L_XP04 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on left-side adaptation (+50 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Side_L_XP05 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to left-side adaptation (+75 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Side_L_XP06 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to left-side adaptation (+100 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Side_L_XP07 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to left-side adaptation (+150 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Side_L_XP08 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on left-side adaptation (+250 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Side_L_XP09 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on left-side adaptation (+350 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Side_L_XP10 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on left-side adaptation (+500 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Side_L_XP11 {
+        ItemType = base:normal,
+        DisplayName = Training papers on left-side adaptation (+750 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Side_L_XP12 {
+        ItemType = base:normal,
+        DisplayName = Training papers on left-side adaptation (+1000 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Side_L_XP13 {
+        ItemType = base:normal,
+        DisplayName = Training papers on left-side adaptation (+1250 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Side_L_XP14 {
+        ItemType = base:normal,
+        DisplayName = Professional handbook on left-side adaptation (+1500 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Side_L_XP15 {
+        ItemType = base:normal,
+        DisplayName = Professional handbook on left-side adaptation (+1750 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Side_L_XP16 {
+        ItemType = base:normal,
+        DisplayName = Collected memoirs on left-side adaptation (+2000 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Side_R_XP01 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on right-side adaptation (+5 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Side_R_XP02 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on right-side adaptation (+10 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Side_R_XP03 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on right-side adaptation (+25 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Side_R_XP04 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on right-side adaptation (+50 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Side_R_XP05 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to right-side adaptation (+75 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Side_R_XP06 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to right-side adaptation (+100 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Side_R_XP07 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to right-side adaptation (+150 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Side_R_XP08 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on right-side adaptation (+250 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Side_R_XP09 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on right-side adaptation (+350 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Side_R_XP10 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on right-side adaptation (+500 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Side_R_XP11 {
+        ItemType = base:normal,
+        DisplayName = Training papers on right-side adaptation (+750 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Side_R_XP12 {
+        ItemType = base:normal,
+        DisplayName = Training papers on right-side adaptation (+1000 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Side_R_XP13 {
+        ItemType = base:normal,
+        DisplayName = Training papers on right-side adaptation (+1250 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Side_R_XP14 {
+        ItemType = base:normal,
+        DisplayName = Professional handbook on right-side adaptation (+1500 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Side_R_XP15 {
+        ItemType = base:normal,
+        DisplayName = Professional handbook on right-side adaptation (+1750 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Side_R_XP16 {
+        ItemType = base:normal,
+        DisplayName = Collected memoirs on right-side adaptation (+2000 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item ProstFamiliarity_XP01 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on prosthesis familiarity (+5 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item ProstFamiliarity_XP02 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on prosthesis familiarity (+10 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item ProstFamiliarity_XP03 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on prosthesis familiarity (+25 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item ProstFamiliarity_XP04 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on prosthesis familiarity (+50 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item ProstFamiliarity_XP05 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to prosthesis familiarity (+75 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item ProstFamiliarity_XP06 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to prosthesis familiarity (+100 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item ProstFamiliarity_XP07 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to prosthesis familiarity (+150 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item ProstFamiliarity_XP08 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on prosthesis familiarity (+250 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item ProstFamiliarity_XP09 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on prosthesis familiarity (+350 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item ProstFamiliarity_XP10 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on prosthesis familiarity (+500 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item ProstFamiliarity_XP11 {
+        ItemType = base:normal,
+        DisplayName = Training papers on prosthesis familiarity (+750 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item ProstFamiliarity_XP12 {
+        ItemType = base:normal,
+        DisplayName = Training papers on prosthesis familiarity (+1000 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item ProstFamiliarity_XP13 {
+        ItemType = base:normal,
+        DisplayName = Training papers on prosthesis familiarity (+1250 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item ProstFamiliarity_XP14 {
+        ItemType = base:normal,
+        DisplayName = Professional handbook on prosthesis familiarity (+1500 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item ProstFamiliarity_XP15 {
+        ItemType = base:normal,
+        DisplayName = Professional handbook on prosthesis familiarity (+1750 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item ProstFamiliarity_XP16 {
+        ItemType = base:normal,
+        DisplayName = Collected memoirs on prosthesis familiarity (+2000 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item MartialArts_XP01 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on martial arts (+5 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item MartialArts_XP02 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on martial arts (+10 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item MartialArts_XP03 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on martial arts (+25 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item MartialArts_XP04 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on martial arts (+50 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item MartialArts_XP05 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to martial arts (+75 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item MartialArts_XP06 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to martial arts (+100 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item MartialArts_XP07 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to martial arts (+150 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item MartialArts_XP08 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on martial arts (+250 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item MartialArts_XP09 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on martial arts (+350 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item MartialArts_XP10 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on martial arts (+500 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item MartialArts_XP11 {
+        ItemType = base:normal,
+        DisplayName = Training papers on martial arts (+750 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item MartialArts_XP12 {
+        ItemType = base:normal,
+        DisplayName = Training papers on martial arts (+1000 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item MartialArts_XP13 {
+        ItemType = base:normal,
+        DisplayName = Training papers on martial arts (+1250 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item MartialArts_XP14 {
+        ItemType = base:normal,
+        DisplayName = Professional handbook on martial arts (+1500 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item MartialArts_XP15 {
+        ItemType = base:normal,
+        DisplayName = Professional handbook on martial arts (+1750 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item MartialArts_XP16 {
+        ItemType = base:normal,
+        DisplayName = Collected memoirs on martial arts (+2000 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Universal_XP01 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on general field studies (+5 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Universal_XP02 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on general field studies (+10 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Universal_XP03 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on general field studies (+25 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Universal_XP04 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on general field studies (+50 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Universal_XP05 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to general field studies (+75 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Universal_XP06 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to general field studies (+100 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Universal_XP07 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to general field studies (+150 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Universal_XP08 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on general field studies (+250 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Universal_XP09 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on general field studies (+350 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Universal_XP10 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on general field studies (+500 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Universal_XP11 {
+        ItemType = base:normal,
+        DisplayName = Training papers on general field studies (+750 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Universal_XP12 {
+        ItemType = base:normal,
+        DisplayName = Training papers on general field studies (+1000 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Universal_XP13 {
+        ItemType = base:normal,
+        DisplayName = Training papers on general field studies (+1250 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Universal_XP14 {
+        ItemType = base:normal,
+        DisplayName = Professional handbook on general field studies (+1500 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Universal_XP15 {
+        ItemType = base:normal,
+        DisplayName = Professional handbook on general field studies (+1750 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Universal_XP16 {
+        ItemType = base:normal,
+        DisplayName = Collected memoirs on general field studies (+2000 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Random_XP01 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on assorted field notes (+5 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Random_XP02 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on assorted field notes (+10 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Random_XP03 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on assorted field notes (+25 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Random_XP04 {
+        ItemType = base:normal,
+        DisplayName = 1993 clipping on assorted field notes (+50 XP),
+        Icon = Newspaper,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Random_XP05 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to assorted field notes (+75 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Random_XP06 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to assorted field notes (+100 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Random_XP07 {
+        ItemType = base:normal,
+        DisplayName = Pocket guide to assorted field notes (+150 XP),
+        Icon = Magazine,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Random_XP08 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on assorted field notes (+250 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Random_XP09 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on assorted field notes (+350 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Random_XP10 {
+        ItemType = base:normal,
+        DisplayName = Field notebook on assorted field notes (+500 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Random_XP11 {
+        ItemType = base:normal,
+        DisplayName = Training papers on assorted field notes (+750 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Random_XP12 {
+        ItemType = base:normal,
+        DisplayName = Training papers on assorted field notes (+1000 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Random_XP13 {
+        ItemType = base:normal,
+        DisplayName = Training papers on assorted field notes (+1250 XP),
+        Icon = Notebook,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Random_XP14 {
+        ItemType = base:normal,
+        DisplayName = Professional handbook on assorted field notes (+1500 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Random_XP15 {
+        ItemType = base:normal,
+        DisplayName = Professional handbook on assorted field notes (+1750 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+    item Random_XP16 {
+        ItemType = base:normal,
+        DisplayName = Collected memoirs on assorted field notes (+2000 XP),
+        Icon = Book,
+        Weight = 0.1,
+        DisplayCategory = Literature,
+    }
+}

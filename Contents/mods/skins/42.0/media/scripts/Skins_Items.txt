@@ -1,0 +1,787 @@
+module Skins
+{
+    imports
+	{
+	Base 
+	}
+
+    item ada_wong
+    {
+        DisplayCategory = Clothing,
+        ItemType = base:clothing,
+        Icon = 2dbox,
+        BodyLocation = base:shoes,
+        ClothingItem = ada_wong,
+        BloodLocation = Trousers;Jumper;Hands;Shoes,
+        NeckProtectionModifier = 0,
+        StompPower = 1,
+        CanHaveHoles = false,
+        RunSpeedModifier = 1,
+        CombatSpeedModifier = 1,
+        ScratchDefense = 0,
+        BiteDefense = 0,
+        Insulation = 0.55,
+        WindResistance = 0.5,
+        WorldStaticModel = 3dbox,
+    }
+
+    item claire
+    {
+        DisplayCategory = Clothing,
+        ItemType = base:clothing,
+        Icon = 2dbox,
+        BodyLocation = Shoes,
+        ClothingItem = claire,
+        BloodLocation = Trousers;Jumper;Hands;Shoes,
+        NeckProtectionModifier = 0,
+        StompPower = 1,
+        CanHaveHoles = false,
+        RunSpeedModifier = 1,
+        CombatSpeedModifier = 1,
+        ScratchDefense = 0,
+        BiteDefense = 0,
+        Insulation = 0.55,
+        WindResistance = 0.5,
+        WorldStaticModel = 3dbox,
+    }
+
+    item daryl
+    {
+        DisplayCategory = Clothing,
+        ItemType = base:clothing,
+        Icon = 2dbox,
+        BodyLocation = Shoes,
+        ClothingItem = daryl,
+        BloodLocation = Trousers;Jumper;Hands;Shoes,
+        NeckProtectionModifier = 0,
+        StompPower = 1,
+        CanHaveHoles = false,
+        RunSpeedModifier = 1,
+        CombatSpeedModifier = 1,
+        ScratchDefense = 0,
+        BiteDefense = 0,
+        Insulation = 0.55,
+        WindResistance = 0.5,
+        WorldStaticModel = 3dbox,
+    }
+
+    item jill_retribution
+    {
+        DisplayCategory = Clothing,
+        ItemType = base:clothing,
+        Icon = 2dbox,
+        BodyLocation = Shoes,
+        ClothingItem = jill_retribution,
+        BloodLocation = Trousers;Jumper;Hands;Shoes,
+        NeckProtectionModifier = 0,
+        StompPower = 1,
+        CanHaveHoles = false,
+        RunSpeedModifier = 1,
+        CombatSpeedModifier = 1,
+        ScratchDefense = 0,
+        BiteDefense = 0,
+        Insulation = 0.55,
+        WindResistance = 0.5,
+        WorldStaticModel = 3dbox,
+    }
+
+    item jill_suit
+    {
+        DisplayCategory = Clothing,
+        ItemType = base:clothing,
+        Icon = 2dbox,
+        BodyLocation = Shoes,
+        ClothingItem = jill_suit,
+        BloodLocation = Trousers;Jumper;Hands;Shoes,
+        NeckProtectionModifier = 0,
+        StompPower = 1,
+        CanHaveHoles = false,
+        RunSpeedModifier = 1,
+        CombatSpeedModifier = 1,
+        ScratchDefense = 0,
+        BiteDefense = 0,
+        Insulation = 0.55,
+        WindResistance = 0.5,
+        WorldStaticModel = 3dbox,
+    }
+
+    item joel
+    {
+        DisplayCategory = Clothing,
+        ItemType = base:clothing,
+        Icon = 2dbox,
+        BodyLocation = Shoes,
+        ClothingItem = joel,
+        BloodLocation = Trousers;Jumper;Hands;Shoes,
+        NeckProtectionModifier = 0,
+        StompPower = 1,
+        CanHaveHoles = false,
+        RunSpeedModifier = 1,
+        CombatSpeedModifier = 1,
+        ScratchDefense = 0,
+        BiteDefense = 0,
+        Insulation = 0.55,
+        WindResistance = 0.5,
+        WorldStaticModel = 3dbox,
+    }
+
+    item lady_hunk_mask
+    {
+        DisplayCategory = Clothing,
+        ItemType = base:clothing,
+        Icon = 2dbox,
+        BodyLocation = Shoes,
+        ClothingItem = lady_hunk_mask,
+        BloodLocation = Trousers;Jumper;Hands;Shoes,
+        NeckProtectionModifier = 0,
+        StompPower = 1,
+        CanHaveHoles = false,
+        RunSpeedModifier = 1,
+        CombatSpeedModifier = 1,
+        ScratchDefense = 0,
+        BiteDefense = 0,
+        Insulation = 0.55,
+        WindResistance = 0.5,
+        WorldStaticModel = 3dbox,
+    }
+
+    item lady_hunk_mask_leggings
+    {
+        DisplayCategory = Clothing,
+        ItemType = base:clothing,
+        Icon = 2dbox,
+        BodyLocation = Shoes,
+        ClothingItem = lady_hunk_mask_leggings,
+        BloodLocation = Trousers;Jumper;Hands;Shoes,
+        NeckProtectionModifier = 0,
+        StompPower = 1,
+        CanHaveHoles = false,
+        RunSpeedModifier = 1,
+        CombatSpeedModifier = 1,
+        ScratchDefense = 0,
+        BiteDefense = 0,
+        Insulation = 0.55,
+        WindResistance = 0.5,
+        WorldStaticModel = 3dbox,
+    }
+
+    item lady_hunk_no_mask
+    {
+        DisplayCategory = Clothing,
+        ItemType = base:clothing,
+        Icon = 2dbox,
+        BodyLocation = Shoes,
+        ClothingItem = lady_hunk_no_mask,
+        BloodLocation = Trousers;Jumper;Hands;Shoes,
+        NeckProtectionModifier = 0,
+        StompPower = 1,
+        CanHaveHoles = false,
+        RunSpeedModifier = 1,
+        CombatSpeedModifier = 1,
+        ScratchDefense = 0,
+        BiteDefense = 0,
+        Insulation = 0.55,
+        WindResistance = 0.5,
+        WorldStaticModel = 3dbox,
+    }
+
+    item lady_hunk_no_mask_leggings
+    {
+        DisplayCategory = Clothing,
+        ItemType = base:clothing,
+        Icon = 2dbox,
+        BodyLocation = Shoes,
+        ClothingItem = lady_hunk_no_mask_leggings,
+        BloodLocation = Trousers;Jumper;Hands;Shoes,
+        NeckProtectionModifier = 0,
+        StompPower = 1,
+        CanHaveHoles = false,
+        RunSpeedModifier = 1,
+        CombatSpeedModifier = 1,
+        ScratchDefense = 0,
+        BiteDefense = 0,
+        Insulation = 0.55,
+        WindResistance = 0.5,
+        WorldStaticModel = 3dbox,
+    }
+
+    item leon
+    {
+        DisplayCategory = Clothing,
+        ItemType = base:clothing,
+        Icon = 2dbox,
+        BodyLocation = Shoes,
+        ClothingItem = leon,
+        BloodLocation = Trousers;Jumper;Hands;Shoes,
+        NeckProtectionModifier = 0,
+        StompPower = 1,
+        CanHaveHoles = false,
+        RunSpeedModifier = 1,
+        CombatSpeedModifier = 1,
+        ScratchDefense = 0,
+        BiteDefense = 0,
+        Insulation = 0.55,
+        WindResistance = 0.5,
+        WorldStaticModel = 3dbox,
+    }
+
+    item leon_rpd
+    {
+        DisplayCategory = Clothing,
+        ItemType = base:clothing,
+        Icon = 2dbox,
+        BodyLocation = Shoes,
+        ClothingItem = leon_rpd,
+        BloodLocation = Trousers;Jumper;Hands;Shoes,
+        NeckProtectionModifier = 0,
+        StompPower = 1,
+        CanHaveHoles = false,
+        RunSpeedModifier = 1,
+        CombatSpeedModifier = 1,
+        ScratchDefense = 0,
+        BiteDefense = 0,
+        Insulation = 0.55,
+        WindResistance = 0.5,
+        WorldStaticModel = 3dbox,
+    }
+
+    item negan
+    {
+        DisplayCategory = Clothing,
+        ItemType = base:clothing,
+        Icon = 2dbox,
+        BodyLocation = Shoes,
+        ClothingItem = negan,
+        BloodLocation = Trousers;Jumper;Hands;Shoes,
+        NeckProtectionModifier = 0,
+        StompPower = 1,
+        CanHaveHoles = false,
+        RunSpeedModifier = 1,
+        CombatSpeedModifier = 1,
+        ScratchDefense = 0,
+        BiteDefense = 0,
+        Insulation = 0.55,
+        WindResistance = 0.5,
+        WorldStaticModel = 3dbox,
+    }
+
+    item piers_nivans
+    {
+        DisplayCategory = Clothing,
+        ItemType = base:clothing,
+        Icon = 2dbox,
+        BodyLocation = Shoes,
+        ClothingItem = piers_nivans,
+        BloodLocation = Trousers;Jumper;Hands;Shoes,
+        NeckProtectionModifier = 0,
+        StompPower = 1,
+        CanHaveHoles = false,
+        RunSpeedModifier = 1,
+        CombatSpeedModifier = 1,
+        ScratchDefense = 0,
+        BiteDefense = 0,
+        Insulation = 0.55,
+        WindResistance = 0.5,
+        WorldStaticModel = 3dbox,
+    }
+
+    item power
+    {
+        DisplayCategory = Clothing,
+        ItemType = base:clothing,
+        Icon = 2dbox,
+        BodyLocation = Shoes,
+        ClothingItem = power,
+        BloodLocation = Trousers;Jumper;Hands;Shoes,
+        NeckProtectionModifier = 0,
+        StompPower = 1,
+        CanHaveHoles = false,
+        RunSpeedModifier = 1,
+        CombatSpeedModifier = 1,
+        ScratchDefense = 0,
+        BiteDefense = 0,
+        Insulation = 0.55,
+        WindResistance = 0.5,
+        WorldStaticModel = 3dbox,
+    }
+
+    item quiet
+    {
+        DisplayCategory = Clothing,
+        ItemType = base:clothing,
+        Icon = 2dbox,
+        BodyLocation = Shoes,
+        ClothingItem = quiet,
+        BloodLocation = Trousers;Jumper;Hands;Shoes,
+        NeckProtectionModifier = 0,
+        StompPower = 1,
+        CanHaveHoles = false,
+        RunSpeedModifier = 1,
+        CombatSpeedModifier = 1,
+        ScratchDefense = 0,
+        BiteDefense = 0,
+        Insulation = 0.55,
+        WindResistance = 0.5,
+        WorldStaticModel = 3dbox,
+    }
+
+    item re3_jill
+    {
+        DisplayCategory = Clothing,
+        ItemType = base:clothing,
+        Icon = 2dbox,
+        BodyLocation = Shoes,
+        ClothingItem = re3_jill,
+        BloodLocation = Trousers;Jumper;Hands;Shoes,
+        NeckProtectionModifier = 0,
+        StompPower = 1,
+        CanHaveHoles = false,
+        RunSpeedModifier = 1,
+        CombatSpeedModifier = 1,
+        ScratchDefense = 0,
+        BiteDefense = 0,
+        Insulation = 0.55,
+        WindResistance = 0.5,
+        WorldStaticModel = 3dbox,
+    }
+
+    item re4_leon
+    {
+        DisplayCategory = Clothing,
+        ItemType = base:clothing,
+        Icon = 2dbox,
+        BodyLocation = Shoes,
+        ClothingItem = re4_leon,
+        BloodLocation = Trousers;Jumper;Hands;Shoes,
+        NeckProtectionModifier = 0,
+        StompPower = 1,
+        CanHaveHoles = false,
+        RunSpeedModifier = 1,
+        CombatSpeedModifier = 1,
+        ScratchDefense = 0,
+        BiteDefense = 0,
+        Insulation = 0.55,
+        WindResistance = 0.5,
+        WorldStaticModel = 3dbox,
+    }
+
+    item re5_chris
+    {
+        DisplayCategory = Clothing,
+        ItemType = base:clothing,
+        Icon = 2dbox,
+        BodyLocation = Shoes,
+        ClothingItem = re5_chris,
+        BloodLocation = Trousers;Jumper;Hands;Shoes,
+        NeckProtectionModifier = 0,
+        StompPower = 1,
+        CanHaveHoles = false,
+        RunSpeedModifier = 1,
+        CombatSpeedModifier = 1,
+        ScratchDefense = 0,
+        BiteDefense = 0,
+        Insulation = 0.55,
+        WindResistance = 0.5,
+        WorldStaticModel = 3dbox,
+    }
+
+    item rick_grimes
+    {
+        DisplayCategory = Clothing,
+        ItemType = base:clothing,
+        Icon = 2dbox,
+        BodyLocation = Shoes,
+        ClothingItem = rick_grimes,
+        BloodLocation = Trousers;Jumper;Hands;Shoes,
+        NeckProtectionModifier = 0,
+        StompPower = 1,
+        CanHaveHoles = false,
+        RunSpeedModifier = 1,
+        CombatSpeedModifier = 1,
+        ScratchDefense = 0,
+        BiteDefense = 0,
+        Insulation = 0.55,
+        WindResistance = 0.5,
+        WorldStaticModel = 3dbox,
+    }
+
+    item suit2b
+    {
+        DisplayCategory = Clothing,
+        ItemType = base:clothing,
+        Icon = 2dbox,
+        BodyLocation = Shoes,
+        ClothingItem = suit2b,
+        BloodLocation = Trousers;Jumper;Hands;Shoes,
+        NeckProtectionModifier = 0,
+        StompPower = 1,
+        CanHaveHoles = false,
+        RunSpeedModifier = 1,
+        CombatSpeedModifier = 1,
+        ScratchDefense = 0,
+        BiteDefense = 0,
+        Insulation = 0.55,
+        WindResistance = 0.5,
+        WorldStaticModel = 3dbox,
+    }
+
+    item alanwake
+    {
+        DisplayCategory = Clothing,
+        ItemType = base:clothing,
+        Icon = 2dbox,
+        BodyLocation = Shoes,
+        ClothingItem = alanwake,
+        BloodLocation = Trousers;Jumper;Hands;Shoes,
+        NeckProtectionModifier = 0,
+        StompPower = 1,
+        CanHaveHoles = false,
+        RunSpeedModifier = 1,
+        CombatSpeedModifier = 1,
+        ScratchDefense = 0,
+        BiteDefense = 0,
+        Insulation = 0.55,
+        WindResistance = 0.5,
+        WorldStaticModel = 3dbox,
+    }
+
+    item carlos
+    {
+        DisplayCategory = Clothing,
+        ItemType = base:clothing,
+        Icon = 2dbox,
+        BodyLocation = Shoes,
+        ClothingItem = carlos,
+        BloodLocation = Trousers;Jumper;Hands;Shoes,
+        NeckProtectionModifier = 0,
+        StompPower = 1,
+        CanHaveHoles = false,
+        RunSpeedModifier = 1,
+        CombatSpeedModifier = 1,
+        ScratchDefense = 0,
+        BiteDefense = 0,
+        Insulation = 0.55,
+        WindResistance = 0.5,
+        WorldStaticModel = 3dbox,
+    }
+
+    item helga
+    {
+        DisplayCategory = Clothing,
+        ItemType = base:clothing,
+        Icon = 2dbox,
+        BodyLocation = Shoes,
+        ClothingItem = helga,
+        BloodLocation = Trousers;Jumper;Hands;Shoes,
+        NeckProtectionModifier = 0,
+        StompPower = 1,
+        CanHaveHoles = false,
+        RunSpeedModifier = 1,
+        CombatSpeedModifier = 1,
+        ScratchDefense = 0,
+        BiteDefense = 0,
+        Insulation = 0.55,
+        WindResistance = 0.5,
+        WorldStaticModel = 3dbox,
+    }
+
+    item tifa
+    {
+        DisplayCategory = Clothing,
+        ItemType = base:clothing,
+        Icon = 2dbox,
+        BodyLocation = Shoes,
+        ClothingItem = tifa,
+        BloodLocation = Trousers;Jumper;Hands;Shoes,
+        NeckProtectionModifier = 0,
+        StompPower = 1,
+        CanHaveHoles = false,
+        RunSpeedModifier = 1,
+        CombatSpeedModifier = 1,
+        ScratchDefense = 0,
+        BiteDefense = 0,
+        Insulation = 0.55,
+        WindResistance = 0.5,
+        WorldStaticModel = 3dbox,
+    }
+
+    item john_wick
+    {
+        DisplayCategory = Clothing,
+        ItemType = base:clothing,
+        Icon = 2dbox,
+        BodyLocation = Shoes,
+        ClothingItem = john_wick,
+        BloodLocation = Trousers;Jumper;Hands;Shoes,
+        NeckProtectionModifier = 0,
+        StompPower = 1,
+        CanHaveHoles = false,
+        RunSpeedModifier = 1,
+        CombatSpeedModifier = 1,
+        ScratchDefense = 0,
+        BiteDefense = 0,
+        Insulation = 0.55,
+        WindResistance = 0.5,
+        WorldStaticModel = 3dbox,
+    }
+
+    item lala
+    {
+        DisplayCategory = Clothing,
+        ItemType = base:clothing,
+        Icon = 2dbox,
+        BodyLocation = Shoes,
+        ClothingItem = lala,
+        BloodLocation = Trousers;Jumper;Hands;Shoes,
+        NeckProtectionModifier = 0,
+        StompPower = 1,
+        CanHaveHoles = false,
+        RunSpeedModifier = 1,
+        CombatSpeedModifier = 1,
+        ScratchDefense = 0,
+        BiteDefense = 0,
+        Insulation = 0.55,
+        WindResistance = 0.5,
+        WorldStaticModel = 3dbox,
+    }
+
+    item re2_hunk
+    {
+        DisplayCategory = Clothing,
+        ItemType = base:clothing,
+        Icon = 2dbox,
+        BodyLocation = Shoes,
+        ClothingItem = re2_hunk,
+        BloodLocation = Trousers;Jumper;Hands;Shoes,
+        NeckProtectionModifier = 0,
+        StompPower = 1,
+        CanHaveHoles = false,
+        RunSpeedModifier = 1,
+        CombatSpeedModifier = 1,
+        ScratchDefense = 0,
+        BiteDefense = 0,
+        Insulation = 0.55,
+        WindResistance = 0.5,
+        WorldStaticModel = 3dbox,
+    }
+
+    item sherry
+    {
+        DisplayCategory = Clothing,
+        ItemType = base:clothing,
+        Icon = 2dbox,
+        BodyLocation = Shoes,
+        ClothingItem = sherry,
+        BloodLocation = Trousers;Jumper;Hands;Shoes,
+        NeckProtectionModifier = 0,
+        StompPower = 1,
+        CanHaveHoles = false,
+        RunSpeedModifier = 1,
+        CombatSpeedModifier = 1,
+        ScratchDefense = 0,
+        BiteDefense = 0,
+        Insulation = 0.55,
+        WindResistance = 0.5,
+        WorldStaticModel = 3dbox,
+    }
+
+    item price
+    {
+        DisplayCategory = Clothing,
+        ItemType = base:clothing,
+        Icon = 2dbox,
+        BodyLocation = Shoes,
+        ClothingItem = price,
+        BloodLocation = Trousers;Jumper;Hands;Shoes,
+        NeckProtectionModifier = 0,
+        StompPower = 1,
+        CanHaveHoles = false,
+        RunSpeedModifier = 1,
+        CombatSpeedModifier = 1,
+        ScratchDefense = 0,
+        BiteDefense = 0,
+        Insulation = 0.55,
+        WindResistance = 0.5,
+        WorldStaticModel = 3dbox,
+    }
+	
+	    item voymastina_girls_frontline
+    {
+        DisplayCategory = Clothing,
+        ItemType = base:clothing,
+        Icon = 2dbox,
+        BodyLocation = Shoes,
+        ClothingItem = voymastina_girls_frontline,
+        BloodLocation = Trousers;Jumper;Hands;Shoes,
+        NeckProtectionModifier = 0,
+        StompPower = 1,
+        CanHaveHoles = false,
+        RunSpeedModifier = 1,
+        CombatSpeedModifier = 1,
+        ScratchDefense = 0,
+        BiteDefense = 0,
+        Insulation = 0.55,
+        WindResistance = 0.5,
+        WorldStaticModel = 3dbox,
+    }
+
+    item suomi_girls_frontline
+    {
+        DisplayCategory = Clothing,
+        ItemType = base:clothing,
+        Icon = 2dbox,
+        BodyLocation = Shoes,
+        ClothingItem = suomi_girls_frontline,
+        BloodLocation = Trousers;Jumper;Hands;Shoes,
+        NeckProtectionModifier = 0,
+        StompPower = 1,
+        CanHaveHoles = false,
+        RunSpeedModifier = 1,
+        CombatSpeedModifier = 1,
+        ScratchDefense = 0,
+        BiteDefense = 0,
+        Insulation = 0.55,
+        WindResistance = 0.5,
+        WorldStaticModel = 3dbox,
+    }
+
+    item speedstar_girls_frontline
+    {
+        DisplayCategory = Clothing,
+        ItemType = base:clothing,
+        Icon = 2dbox,
+        BodyLocation = Shoes,
+        ClothingItem = speedstar_girls_frontline,
+        BloodLocation = Trousers;Jumper;Hands;Shoes,
+        NeckProtectionModifier = 0,
+        StompPower = 1,
+        CanHaveHoles = false,
+        RunSpeedModifier = 1,
+        CombatSpeedModifier = 1,
+        ScratchDefense = 0,
+        BiteDefense = 0,
+        Insulation = 0.55,
+        WindResistance = 0.5,
+        WorldStaticModel = 3dbox,
+    }
+
+    item pa15_girls_frontline
+    {
+        DisplayCategory = Clothing,
+        ItemType = base:clothing,
+        Icon = 2dbox,
+        BodyLocation = Shoes,
+        ClothingItem = pa15_girls_frontline,
+        BloodLocation = Trousers;Jumper;Hands;Shoes,
+        NeckProtectionModifier = 0,
+        StompPower = 1,
+        CanHaveHoles = false,
+        RunSpeedModifier = 1,
+        CombatSpeedModifier = 1,
+        ScratchDefense = 0,
+        BiteDefense = 0,
+        Insulation = 0.55,
+        WindResistance = 0.5,
+        WorldStaticModel = 3dbox,
+    }
+
+    item astral_luminous_girls_frontline
+    {
+        DisplayCategory = Clothing,
+        ItemType = base:clothing,
+        Icon = 2dbox,
+        BodyLocation = Shoes,
+        ClothingItem = astral_luminous_girls_frontline,
+        BloodLocation = Trousers;Jumper;Hands;Shoes,
+        NeckProtectionModifier = 0,
+        StompPower = 1,
+        CanHaveHoles = false,
+        RunSpeedModifier = 1,
+        CombatSpeedModifier = 1,
+        ScratchDefense = 0,
+        BiteDefense = 0,
+        Insulation = 0.55,
+        WindResistance = 0.5,
+        WorldStaticModel = 3dbox,
+    }
+
+    item klukai_girls_frontline
+    {
+        DisplayCategory = Clothing,
+        ItemType = base:clothing,
+        Icon = 2dbox,
+        BodyLocation = Shoes,
+        ClothingItem = klukai_girls_frontline,
+        BloodLocation = Trousers;Jumper;Hands;Shoes,
+        NeckProtectionModifier = 0,
+        StompPower = 1,
+        CanHaveHoles = false,
+        RunSpeedModifier = 1,
+        CombatSpeedModifier = 1,
+        ScratchDefense = 0,
+        BiteDefense = 0,
+        Insulation = 0.55,
+        WindResistance = 0.5,
+        WorldStaticModel = 3dbox,
+    }
+
+    item aa12_girls_frontline
+    {
+        DisplayCategory = Clothing,
+        ItemType = base:clothing,
+        Icon = 2dbox,
+        BodyLocation = Shoes,
+        ClothingItem = aa12_girls_frontline,
+        BloodLocation = Trousers;Jumper;Hands;Shoes,
+        NeckProtectionModifier = 0,
+        StompPower = 1,
+        CanHaveHoles = false,
+        RunSpeedModifier = 1,
+        CombatSpeedModifier = 1,
+        ScratchDefense = 0,
+        BiteDefense = 0,
+        Insulation = 0.55,
+        WindResistance = 0.5,
+        WorldStaticModel = 3dbox,
+    }
+
+    item nagant_girls_frontline
+    {
+        DisplayCategory = Clothing,
+        ItemType = base:clothing,
+        Icon = 2dbox,
+        BodyLocation = Shoes,
+        ClothingItem = nagant_girls_frontline,
+        BloodLocation = Trousers;Jumper;Hands;Shoes,
+        NeckProtectionModifier = 0,
+        StompPower = 1,
+        CanHaveHoles = false,
+        RunSpeedModifier = 1,
+        CombatSpeedModifier = 1,
+        ScratchDefense = 0,
+        BiteDefense = 0,
+        Insulation = 0.55,
+        WindResistance = 0.5,
+        WorldStaticModel = 3dbox,
+    }
+
+    item lenna_girls_frontline
+    {
+        DisplayCategory = Clothing,
+        ItemType = base:clothing,
+        Icon = 2dbox,
+        BodyLocation = Shoes,
+        ClothingItem = lenna_girls_frontline,
+        BloodLocation = Trousers;Jumper;Hands;Shoes,
+        NeckProtectionModifier = 0,
+        StompPower = 1,
+        CanHaveHoles = false,
+        RunSpeedModifier = 1,
+        CombatSpeedModifier = 1,
+        ScratchDefense = 0,
+        BiteDefense = 0,
+        Insulation = 0.55,
+        WindResistance = 0.5,
+        WorldStaticModel = 3dbox,
+    }
+}

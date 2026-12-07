@@ -1,0 +1,186 @@
+VERSION = 1,
+option KC.GlobalEnabled { type = boolean, default = true, page = KC_General, translation = KC_GlobalEnabled, }
+option KC.Global { type = double, min = 0.01, max = 100, default = 0.01, page = KC_General, translation = KC_Global, }
+option KC.Destroy { type = boolean, default = true, page = KC_General, translation = KC_Destroy, }
+option KC.Seconds { type = integer, min = 5, max = 180, default = 12, page = KC_General, translation = KC_Seconds, }
+option KC.Log { type = boolean, default = true, page = KC_General, translation = KC_Log, }
+option KC.Category_AgilityEnabled { type = boolean, default = true, page = KC_Categories, translation = KC_Category_AgilityEnabled, }
+option KC.Category_Agility { type = double, min = 0.01, max = 100, default = 100, page = KC_Categories, translation = KC_Category_Agility, }
+option KC.Category_CraftingEnabled { type = boolean, default = true, page = KC_Categories, translation = KC_Category_CraftingEnabled, }
+option KC.Category_Crafting { type = double, min = 0.01, max = 100, default = 100, page = KC_Categories, translation = KC_Category_Crafting, }
+option KC.Category_FarmingEnabled { type = boolean, default = true, page = KC_Categories, translation = KC_Category_FarmingEnabled, }
+option KC.Category_Farming { type = double, min = 0.01, max = 100, default = 100, page = KC_Categories, translation = KC_Category_Farming, }
+option KC.Category_FirearmEnabled { type = boolean, default = true, page = KC_Categories, translation = KC_Category_FirearmEnabled, }
+option KC.Category_Firearm { type = double, min = 0.01, max = 100, default = 100, page = KC_Categories, translation = KC_Category_Firearm, }
+option KC.Category_MeleeEnabled { type = boolean, default = true, page = KC_Categories, translation = KC_Category_MeleeEnabled, }
+option KC.Category_Melee { type = double, min = 0.01, max = 100, default = 100, page = KC_Categories, translation = KC_Category_Melee, }
+option KC.Category_PhysicalEnabled { type = boolean, default = true, page = KC_Categories, translation = KC_Category_PhysicalEnabled, }
+option KC.Category_Physical { type = double, min = 0.01, max = 100, default = 100, page = KC_Categories, translation = KC_Category_Physical, }
+option KC.Category_SpecialEnabled { type = boolean, default = true, page = KC_Categories, translation = KC_Category_SpecialEnabled, }
+option KC.Category_Special { type = double, min = 0.01, max = 100, default = 100, page = KC_Categories, translation = KC_Category_Special, }
+option KC.Category_SurvivalEnabled { type = boolean, default = true, page = KC_Categories, translation = KC_Category_SurvivalEnabled, }
+option KC.Category_Survival { type = double, min = 0.01, max = 100, default = 100, page = KC_Categories, translation = KC_Category_Survival, }
+option KC.Category_LifestyleEnabled { type = boolean, default = true, page = KC_Categories, translation = KC_Category_LifestyleEnabled, }
+option KC.Category_Lifestyle { type = double, min = 0.01, max = 100, default = 100, page = KC_Categories, translation = KC_Category_Lifestyle, }
+option KC.Category_MedicalEnabled { type = boolean, default = true, page = KC_Categories, translation = KC_Category_MedicalEnabled, }
+option KC.Category_Medical { type = double, min = 0.01, max = 100, default = 100, page = KC_Categories, translation = KC_Category_Medical, }
+option KC.Skill_FitnessEnabled { type = boolean, default = true, page = KC_Skills, translation = KC_Skill_FitnessEnabled, }
+option KC.Skill_Fitness { type = double, min = 0.01, max = 100, default = 100, page = KC_Skills, translation = KC_Skill_Fitness, }
+option KC.Skill_StrengthEnabled { type = boolean, default = true, page = KC_Skills, translation = KC_Skill_StrengthEnabled, }
+option KC.Skill_Strength { type = double, min = 0.01, max = 100, default = 100, page = KC_Skills, translation = KC_Skill_Strength, }
+option KC.Skill_SprintingEnabled { type = boolean, default = true, page = KC_Skills, translation = KC_Skill_SprintingEnabled, }
+option KC.Skill_Sprinting { type = double, min = 0.01, max = 100, default = 100, page = KC_Skills, translation = KC_Skill_Sprinting, }
+option KC.Skill_LightfootEnabled { type = boolean, default = true, page = KC_Skills, translation = KC_Skill_LightfootEnabled, }
+option KC.Skill_Lightfoot { type = double, min = 0.01, max = 100, default = 100, page = KC_Skills, translation = KC_Skill_Lightfoot, }
+option KC.Skill_NimbleEnabled { type = boolean, default = true, page = KC_Skills, translation = KC_Skill_NimbleEnabled, }
+option KC.Skill_Nimble { type = double, min = 0.01, max = 100, default = 100, page = KC_Skills, translation = KC_Skill_Nimble, }
+option KC.Skill_SneakEnabled { type = boolean, default = true, page = KC_Skills, translation = KC_Skill_SneakEnabled, }
+option KC.Skill_Sneak { type = double, min = 0.01, max = 100, default = 100, page = KC_Skills, translation = KC_Skill_Sneak, }
+option KC.Skill_AxeEnabled { type = boolean, default = true, page = KC_Skills, translation = KC_Skill_AxeEnabled, }
+option KC.Skill_Axe { type = double, min = 0.01, max = 100, default = 100, page = KC_Skills, translation = KC_Skill_Axe, }
+option KC.Skill_BluntEnabled { type = boolean, default = true, page = KC_Skills, translation = KC_Skill_BluntEnabled, }
+option KC.Skill_Blunt { type = double, min = 0.01, max = 100, default = 100, page = KC_Skills, translation = KC_Skill_Blunt, }
+option KC.Skill_SmallBluntEnabled { type = boolean, default = true, page = KC_Skills, translation = KC_Skill_SmallBluntEnabled, }
+option KC.Skill_SmallBlunt { type = double, min = 0.01, max = 100, default = 100, page = KC_Skills, translation = KC_Skill_SmallBlunt, }
+option KC.Skill_LongBladeEnabled { type = boolean, default = true, page = KC_Skills, translation = KC_Skill_LongBladeEnabled, }
+option KC.Skill_LongBlade { type = double, min = 0.01, max = 100, default = 100, page = KC_Skills, translation = KC_Skill_LongBlade, }
+option KC.Skill_SmallBladeEnabled { type = boolean, default = true, page = KC_Skills, translation = KC_Skill_SmallBladeEnabled, }
+option KC.Skill_SmallBlade { type = double, min = 0.01, max = 100, default = 100, page = KC_Skills, translation = KC_Skill_SmallBlade, }
+option KC.Skill_SpearEnabled { type = boolean, default = true, page = KC_Skills, translation = KC_Skill_SpearEnabled, }
+option KC.Skill_Spear { type = double, min = 0.01, max = 100, default = 100, page = KC_Skills, translation = KC_Skill_Spear, }
+option KC.Skill_MaintenanceEnabled { type = boolean, default = true, page = KC_Skills, translation = KC_Skill_MaintenanceEnabled, }
+option KC.Skill_Maintenance { type = double, min = 0.01, max = 100, default = 100, page = KC_Skills, translation = KC_Skill_Maintenance, }
+option KC.Skill_AimingEnabled { type = boolean, default = true, page = KC_Skills, translation = KC_Skill_AimingEnabled, }
+option KC.Skill_Aiming { type = double, min = 0.01, max = 100, default = 100, page = KC_Skills, translation = KC_Skill_Aiming, }
+option KC.Skill_ReloadingEnabled { type = boolean, default = true, page = KC_Skills, translation = KC_Skill_ReloadingEnabled, }
+option KC.Skill_Reloading { type = double, min = 0.01, max = 100, default = 100, page = KC_Skills, translation = KC_Skill_Reloading, }
+option KC.Skill_WoodworkEnabled { type = boolean, default = true, page = KC_Skills, translation = KC_Skill_WoodworkEnabled, }
+option KC.Skill_Woodwork { type = double, min = 0.01, max = 100, default = 100, page = KC_Skills, translation = KC_Skill_Woodwork, }
+option KC.Skill_CookingEnabled { type = boolean, default = true, page = KC_Skills, translation = KC_Skill_CookingEnabled, }
+option KC.Skill_Cooking { type = double, min = 0.01, max = 100, default = 100, page = KC_Skills, translation = KC_Skill_Cooking, }
+option KC.Skill_ElectricityEnabled { type = boolean, default = true, page = KC_Skills, translation = KC_Skill_ElectricityEnabled, }
+option KC.Skill_Electricity { type = double, min = 0.01, max = 100, default = 100, page = KC_Skills, translation = KC_Skill_Electricity, }
+option KC.Skill_MechanicsEnabled { type = boolean, default = true, page = KC_Skills, translation = KC_Skill_MechanicsEnabled, }
+option KC.Skill_Mechanics { type = double, min = 0.01, max = 100, default = 100, page = KC_Skills, translation = KC_Skill_Mechanics, }
+option KC.Skill_MetalWeldingEnabled { type = boolean, default = true, page = KC_Skills, translation = KC_Skill_MetalWeldingEnabled, }
+option KC.Skill_MetalWelding { type = double, min = 0.01, max = 100, default = 100, page = KC_Skills, translation = KC_Skill_MetalWelding, }
+option KC.Skill_BlacksmithEnabled { type = boolean, default = true, page = KC_Skills, translation = KC_Skill_BlacksmithEnabled, }
+option KC.Skill_Blacksmith { type = double, min = 0.01, max = 100, default = 100, page = KC_Skills, translation = KC_Skill_Blacksmith, }
+option KC.Skill_MeltingEnabled { type = boolean, default = true, page = KC_Skills, translation = KC_Skill_MeltingEnabled, }
+option KC.Skill_Melting { type = double, min = 0.01, max = 100, default = 100, page = KC_Skills, translation = KC_Skill_Melting, }
+option KC.Skill_TailoringEnabled { type = boolean, default = true, page = KC_Skills, translation = KC_Skill_TailoringEnabled, }
+option KC.Skill_Tailoring { type = double, min = 0.01, max = 100, default = 100, page = KC_Skills, translation = KC_Skill_Tailoring, }
+option KC.Skill_MasonryEnabled { type = boolean, default = true, page = KC_Skills, translation = KC_Skill_MasonryEnabled, }
+option KC.Skill_Masonry { type = double, min = 0.01, max = 100, default = 100, page = KC_Skills, translation = KC_Skill_Masonry, }
+option KC.Skill_PotteryEnabled { type = boolean, default = true, page = KC_Skills, translation = KC_Skill_PotteryEnabled, }
+option KC.Skill_Pottery { type = double, min = 0.01, max = 100, default = 100, page = KC_Skills, translation = KC_Skill_Pottery, }
+option KC.Skill_CarvingEnabled { type = boolean, default = true, page = KC_Skills, translation = KC_Skill_CarvingEnabled, }
+option KC.Skill_Carving { type = double, min = 0.01, max = 100, default = 100, page = KC_Skills, translation = KC_Skill_Carving, }
+option KC.Skill_GlassmakingEnabled { type = boolean, default = true, page = KC_Skills, translation = KC_Skill_GlassmakingEnabled, }
+option KC.Skill_Glassmaking { type = double, min = 0.01, max = 100, default = 100, page = KC_Skills, translation = KC_Skill_Glassmaking, }
+option KC.Skill_FlintKnappingEnabled { type = boolean, default = true, page = KC_Skills, translation = KC_Skill_FlintKnappingEnabled, }
+option KC.Skill_FlintKnapping { type = double, min = 0.01, max = 100, default = 100, page = KC_Skills, translation = KC_Skill_FlintKnapping, }
+option KC.Skill_FarmingEnabled { type = boolean, default = true, page = KC_Skills, translation = KC_Skill_FarmingEnabled, }
+option KC.Skill_Farming { type = double, min = 0.01, max = 100, default = 100, page = KC_Skills, translation = KC_Skill_Farming, }
+option KC.Skill_HusbandryEnabled { type = boolean, default = true, page = KC_Skills, translation = KC_Skill_HusbandryEnabled, }
+option KC.Skill_Husbandry { type = double, min = 0.01, max = 100, default = 100, page = KC_Skills, translation = KC_Skill_Husbandry, }
+option KC.Skill_ButcheringEnabled { type = boolean, default = true, page = KC_Skills, translation = KC_Skill_ButcheringEnabled, }
+option KC.Skill_Butchering { type = double, min = 0.01, max = 100, default = 100, page = KC_Skills, translation = KC_Skill_Butchering, }
+option KC.Skill_FishingEnabled { type = boolean, default = true, page = KC_Skills, translation = KC_Skill_FishingEnabled, }
+option KC.Skill_Fishing { type = double, min = 0.01, max = 100, default = 100, page = KC_Skills, translation = KC_Skill_Fishing, }
+option KC.Skill_TrappingEnabled { type = boolean, default = true, page = KC_Skills, translation = KC_Skill_TrappingEnabled, }
+option KC.Skill_Trapping { type = double, min = 0.01, max = 100, default = 100, page = KC_Skills, translation = KC_Skill_Trapping, }
+option KC.Skill_PlantScavengingEnabled { type = boolean, default = true, page = KC_Skills, translation = KC_Skill_PlantScavengingEnabled, }
+option KC.Skill_PlantScavenging { type = double, min = 0.01, max = 100, default = 100, page = KC_Skills, translation = KC_Skill_PlantScavenging, }
+option KC.Skill_TrackingEnabled { type = boolean, default = true, page = KC_Skills, translation = KC_Skill_TrackingEnabled, }
+option KC.Skill_Tracking { type = double, min = 0.01, max = 100, default = 100, page = KC_Skills, translation = KC_Skill_Tracking, }
+option KC.Skill_DoctorEnabled { type = boolean, default = true, page = KC_Skills, translation = KC_Skill_DoctorEnabled, }
+option KC.Skill_Doctor { type = double, min = 0.01, max = 100, default = 100, page = KC_Skills, translation = KC_Skill_Doctor, }
+option KC.Skill_UniversalEnabled { type = boolean, default = true, page = KC_Skills, translation = KC_Skill_UniversalEnabled, }
+option KC.Skill_Universal { type = double, min = 0.01, max = 100, default = 100, page = KC_Skills, translation = KC_Skill_Universal, }
+option KC.Skill_RandomEnabled { type = boolean, default = true, page = KC_Skills, translation = KC_Skill_RandomEnabled, }
+option KC.Skill_Random { type = double, min = 0.01, max = 100, default = 100, page = KC_Skills, translation = KC_Skill_Random, }
+option KC.Skill_SwimmingEnabled { type = boolean, default = true, page = KC_Skills, translation = KC_Skill_SwimmingEnabled, }
+option KC.Skill_Swimming { type = double, min = 0.01, max = 100, default = 100, page = KC_Skills, translation = KC_Skill_Swimming, }
+option KC.Skill_ArtEnabled { type = boolean, default = true, page = KC_Skills, translation = KC_Skill_ArtEnabled, }
+option KC.Skill_Art { type = double, min = 0.01, max = 100, default = 100, page = KC_Skills, translation = KC_Skill_Art, }
+option KC.Skill_CleaningEnabled { type = boolean, default = true, page = KC_Skills, translation = KC_Skill_CleaningEnabled, }
+option KC.Skill_Cleaning { type = double, min = 0.01, max = 100, default = 100, page = KC_Skills, translation = KC_Skill_Cleaning, }
+option KC.Skill_DancingEnabled { type = boolean, default = true, page = KC_Skills, translation = KC_Skill_DancingEnabled, }
+option KC.Skill_Dancing { type = double, min = 0.01, max = 100, default = 100, page = KC_Skills, translation = KC_Skill_Dancing, }
+option KC.Skill_MeditationEnabled { type = boolean, default = true, page = KC_Skills, translation = KC_Skill_MeditationEnabled, }
+option KC.Skill_Meditation { type = double, min = 0.01, max = 100, default = 100, page = KC_Skills, translation = KC_Skill_Meditation, }
+option KC.Skill_MusicEnabled { type = boolean, default = true, page = KC_Skills, translation = KC_Skill_MusicEnabled, }
+option KC.Skill_Music { type = double, min = 0.01, max = 100, default = 100, page = KC_Skills, translation = KC_Skill_Music, }
+option KC.Skill_Side_LEnabled { type = boolean, default = true, page = KC_Skills, translation = KC_Skill_Side_LEnabled, }
+option KC.Skill_Side_L { type = double, min = 0.01, max = 100, default = 100, page = KC_Skills, translation = KC_Skill_Side_L, }
+option KC.Skill_Side_REnabled { type = boolean, default = true, page = KC_Skills, translation = KC_Skill_Side_REnabled, }
+option KC.Skill_Side_R { type = double, min = 0.01, max = 100, default = 100, page = KC_Skills, translation = KC_Skill_Side_R, }
+option KC.Skill_ProstFamiliarityEnabled { type = boolean, default = true, page = KC_Skills, translation = KC_Skill_ProstFamiliarityEnabled, }
+option KC.Skill_ProstFamiliarity { type = double, min = 0.01, max = 100, default = 100, page = KC_Skills, translation = KC_Skill_ProstFamiliarity, }
+option KC.Skill_MartialArtsEnabled { type = boolean, default = true, page = KC_Skills, translation = KC_Skill_MartialArtsEnabled, }
+option KC.Skill_MartialArts { type = double, min = 0.01, max = 100, default = 100, page = KC_Skills, translation = KC_Skill_MartialArts, }
+option KC.Rarity_CommonEnabled { type = boolean, default = true, page = KC_Rarity, translation = KC_Rarity_CommonEnabled, }
+option KC.Rarity_Common { type = double, min = 0.01, max = 100, default = 100, page = KC_Rarity, translation = KC_Rarity_Common, }
+option KC.Rarity_UncommonEnabled { type = boolean, default = true, page = KC_Rarity, translation = KC_Rarity_UncommonEnabled, }
+option KC.Rarity_Uncommon { type = double, min = 0.01, max = 100, default = 50, page = KC_Rarity, translation = KC_Rarity_Uncommon, }
+option KC.Rarity_RareEnabled { type = boolean, default = true, page = KC_Rarity, translation = KC_Rarity_RareEnabled, }
+option KC.Rarity_Rare { type = double, min = 0.01, max = 100, default = 30, page = KC_Rarity, translation = KC_Rarity_Rare, }
+option KC.Rarity_EpicEnabled { type = boolean, default = true, page = KC_Rarity, translation = KC_Rarity_EpicEnabled, }
+option KC.Rarity_Epic { type = double, min = 0.01, max = 100, default = 20, page = KC_Rarity, translation = KC_Rarity_Epic, }
+option KC.Rarity_LegendaryEnabled { type = boolean, default = true, page = KC_Rarity, translation = KC_Rarity_LegendaryEnabled, }
+option KC.Rarity_Legendary { type = double, min = 0.01, max = 100, default = 10, page = KC_Rarity, translation = KC_Rarity_Legendary, }
+option KC.Rarity_ExceptionalEnabled { type = boolean, default = true, page = KC_Rarity, translation = KC_Rarity_ExceptionalEnabled, }
+option KC.Rarity_Exceptional { type = double, min = 0.01, max = 100, default = 1, page = KC_Rarity, translation = KC_Rarity_Exceptional, }
+option KC.XP_1Enabled { type = boolean, default = true, page = KC_Amounts, translation = KC_XP_1Enabled, }
+option KC.XP_1 { type = double, min = 0.01, max = 100, default = 100, page = KC_Amounts, translation = KC_XP_1, }
+option KC.XP_2Enabled { type = boolean, default = true, page = KC_Amounts, translation = KC_XP_2Enabled, }
+option KC.XP_2 { type = double, min = 0.01, max = 100, default = 100, page = KC_Amounts, translation = KC_XP_2, }
+option KC.XP_3Enabled { type = boolean, default = true, page = KC_Amounts, translation = KC_XP_3Enabled, }
+option KC.XP_3 { type = double, min = 0.01, max = 100, default = 100, page = KC_Amounts, translation = KC_XP_3, }
+option KC.XP_4Enabled { type = boolean, default = true, page = KC_Amounts, translation = KC_XP_4Enabled, }
+option KC.XP_4 { type = double, min = 0.01, max = 100, default = 100, page = KC_Amounts, translation = KC_XP_4, }
+option KC.XP_5Enabled { type = boolean, default = true, page = KC_Amounts, translation = KC_XP_5Enabled, }
+option KC.XP_5 { type = double, min = 0.01, max = 100, default = 100, page = KC_Amounts, translation = KC_XP_5, }
+option KC.XP_6Enabled { type = boolean, default = true, page = KC_Amounts, translation = KC_XP_6Enabled, }
+option KC.XP_6 { type = double, min = 0.01, max = 100, default = 100, page = KC_Amounts, translation = KC_XP_6, }
+option KC.XP_7Enabled { type = boolean, default = true, page = KC_Amounts, translation = KC_XP_7Enabled, }
+option KC.XP_7 { type = double, min = 0.01, max = 100, default = 100, page = KC_Amounts, translation = KC_XP_7, }
+option KC.XP_8Enabled { type = boolean, default = true, page = KC_Amounts, translation = KC_XP_8Enabled, }
+option KC.XP_8 { type = double, min = 0.01, max = 100, default = 100, page = KC_Amounts, translation = KC_XP_8, }
+option KC.XP_9Enabled { type = boolean, default = true, page = KC_Amounts, translation = KC_XP_9Enabled, }
+option KC.XP_9 { type = double, min = 0.01, max = 100, default = 100, page = KC_Amounts, translation = KC_XP_9, }
+option KC.XP_10Enabled { type = boolean, default = true, page = KC_Amounts, translation = KC_XP_10Enabled, }
+option KC.XP_10 { type = double, min = 0.01, max = 100, default = 100, page = KC_Amounts, translation = KC_XP_10, }
+option KC.XP_11Enabled { type = boolean, default = true, page = KC_Amounts, translation = KC_XP_11Enabled, }
+option KC.XP_11 { type = double, min = 0.01, max = 100, default = 100, page = KC_Amounts, translation = KC_XP_11, }
+option KC.XP_12Enabled { type = boolean, default = true, page = KC_Amounts, translation = KC_XP_12Enabled, }
+option KC.XP_12 { type = double, min = 0.01, max = 100, default = 100, page = KC_Amounts, translation = KC_XP_12, }
+option KC.XP_13Enabled { type = boolean, default = true, page = KC_Amounts, translation = KC_XP_13Enabled, }
+option KC.XP_13 { type = double, min = 0.01, max = 100, default = 100, page = KC_Amounts, translation = KC_XP_13, }
+option KC.XP_14Enabled { type = boolean, default = true, page = KC_Amounts, translation = KC_XP_14Enabled, }
+option KC.XP_14 { type = double, min = 0.01, max = 100, default = 100, page = KC_Amounts, translation = KC_XP_14, }
+option KC.XP_15Enabled { type = boolean, default = true, page = KC_Amounts, translation = KC_XP_15Enabled, }
+option KC.XP_15 { type = double, min = 0.01, max = 100, default = 100, page = KC_Amounts, translation = KC_XP_15, }
+option KC.XP_16Enabled { type = boolean, default = true, page = KC_Amounts, translation = KC_XP_16Enabled, }
+option KC.XP_16 { type = double, min = 0.01, max = 100, default = 100, page = KC_Amounts, translation = KC_XP_16, }
+option KC.Location_LibraryEnabled { type = boolean, default = true, page = KC_Locations, translation = KC_Location_LibraryEnabled, }
+option KC.Location_Library { type = double, min = 0.01, max = 100, default = 100, page = KC_Locations, translation = KC_Location_Library, }
+option KC.Location_MedicalEnabled { type = boolean, default = true, page = KC_Locations, translation = KC_Location_MedicalEnabled, }
+option KC.Location_Medical { type = double, min = 0.01, max = 100, default = 100, page = KC_Locations, translation = KC_Location_Medical, }
+option KC.Location_IndustrialEnabled { type = boolean, default = true, page = KC_Locations, translation = KC_Location_IndustrialEnabled, }
+option KC.Location_Industrial { type = double, min = 0.01, max = 100, default = 100, page = KC_Locations, translation = KC_Location_Industrial, }
+option KC.Location_RuralEnabled { type = boolean, default = true, page = KC_Locations, translation = KC_Location_RuralEnabled, }
+option KC.Location_Rural { type = double, min = 0.01, max = 100, default = 100, page = KC_Locations, translation = KC_Location_Rural, }
+option KC.Location_FoodEnabled { type = boolean, default = true, page = KC_Locations, translation = KC_Location_FoodEnabled, }
+option KC.Location_Food { type = double, min = 0.01, max = 100, default = 100, page = KC_Locations, translation = KC_Location_Food, }
+option KC.Location_PoliceEnabled { type = boolean, default = true, page = KC_Locations, translation = KC_Location_PoliceEnabled, }
+option KC.Location_Police { type = double, min = 0.01, max = 100, default = 100, page = KC_Locations, translation = KC_Location_Police, }
+option KC.Location_FitnessEnabled { type = boolean, default = true, page = KC_Locations, translation = KC_Location_FitnessEnabled, }
+option KC.Location_Fitness { type = double, min = 0.01, max = 100, default = 100, page = KC_Locations, translation = KC_Location_Fitness, }
+option KC.Location_OutdoorEnabled { type = boolean, default = true, page = KC_Locations, translation = KC_Location_OutdoorEnabled, }
+option KC.Location_Outdoor { type = double, min = 0.01, max = 100, default = 100, page = KC_Locations, translation = KC_Location_Outdoor, }
+option KC.Location_ResidentialEnabled { type = boolean, default = true, page = KC_Locations, translation = KC_Location_ResidentialEnabled, }
+option KC.Location_Residential { type = double, min = 0.01, max = 100, default = 100, page = KC_Locations, translation = KC_Location_Residential, }
+option KC.Location_OtherEnabled { type = boolean, default = true, page = KC_Locations, translation = KC_Location_OtherEnabled, }
+option KC.Location_Other { type = double, min = 0.01, max = 100, default = 100, page = KC_Locations, translation = KC_Location_Other, }

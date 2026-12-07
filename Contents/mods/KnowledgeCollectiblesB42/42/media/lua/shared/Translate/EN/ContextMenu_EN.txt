@@ -1,0 +1,11 @@
+ContextMenu_EN = {
+    ContextMenu_KC_Read = "Study document",
+    ContextMenu_KC_Used = "Already studied",
+    ContextMenu_KC_Rejected = "This document cannot be studied right now",
+    ContextMenu_KC_Done = "Knowledge gained",
+    ContextMenu_KC_ReadXP = "Study document (+%1 base XP)",
+    ContextMenu_KC_Requires = "Requires %1 level %2",
+    ContextMenu_KC_NoSkill = "No eligible skill",
+    ContextMenu_KC_Result = "Knowledge gained (+%1 XP)",
+    ContextMenu_KC_Queued = "Document studied. XP is pending.",
+}

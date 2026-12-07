@@ -382,9 +382,8 @@ function MM.beginSet(state)
             return
         end
 
-        -- Vanilla equip/unequip logic: it only reads .player and .exeData, so it
-        -- can be called without an open panel.
-        if not ISFitnessUI.equipItems({ player = player, exeData = state.exeData }) then
+        -- Vanilla records removed gear in itemsToReequip when preparing a set.
+        if not ISFitnessUI.equipItems({ player = player, exeData = state.exeData, itemsToReequip = {} }) then
             MM.stop(player, getText("UI_MM_stop_noitem"), true)
             return
         end

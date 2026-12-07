@@ -1,0 +1,32 @@
+module Cos
+{
+
+   imports
+	{
+	Base 
+	}
+
+ 
+ item RE4R_ADA
+    {
+        DisplayCategory = Clothing,
+        ItemType = base:clothing,
+        Icon = 2dbox,
+        BodyLocation = base:shoes,
+        ClothingItem = RE4R_ADA,
+        BloodLocation = Trousers;Jumper;Hands;Shoes,
+        NeckProtectionModifier = 0,
+        StompPower = 1,
+        CanHaveHoles = false,
+        RunSpeedModifier = 1,
+        CombatSpeedModifier = 1,
+        ScratchDefense = 0,
+        BiteDefense = 0,
+        Insulation = 0.55,
+        WindResistance = 0.5,
+        WorldStaticModel = 3dbox,
+    }
+
+
+
+}

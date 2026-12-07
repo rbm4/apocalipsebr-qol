@@ -1,0 +1,15 @@
+module Base
+{
+    /* Patch: zera o peso do dinheiro (Base.Money). Por ser carregado depois do
+       vanilla, esta definicao sobrescreve a original (Weight = 0.01 -> 0).
+       Tambem afeta o dinheiro ja existente no inventario. */
+    item Money
+    {
+        DisplayCategory = Junk,
+        Weight = 0,
+        Type = Normal,
+        DisplayName = Money,
+        Icon = Money,
+        WorldStaticModel = Money,
+    }
+}
