@@ -39,8 +39,8 @@ DAMN.ArmorProtection.map = {
     DAMNFrontRightArmor = {"WindowFrontRight"},
     DAMNRearLeftArmor = {"WindowRearLeft"},
     DAMNRearRightArmor = {"WindowRearRight"},
-    DAMNBackLeftArmor = {"WindowRearLeft"},
-    DAMNBackRightArmor = {"WindowRearRight"},
+    DAMNBackLeftArmor = {"WindowBackLeft"},
+    DAMNBackRightArmor = {"WindowBackRight"},
 
     -- Side body armor: protects door panels from side collisions and zombie hits.
     damnSideArmor = {"DoorFrontLeft", "DoorFrontRight", "DoorRearLeft", "DoorRearRight"},
@@ -72,6 +72,22 @@ DAMN.ArmorProtection.drainMax = {
     DEF89Guards = 2
 }
 
+-- Older layouts can use the back armor IDs for their rear-door windows.
+local fallbackWindowParts = {
+    WindowBackLeft = "WindowRearLeft",
+    WindowBackRight = "WindowRearRight"
+}
+
+-- Preserve the wear rates for these side-window armor items.
+local windowArmorDrainByItem = {
+    ["Base.85gmBbodyFrontWindowArmorW"] = 4,
+    ["Base.85gmBbodyRearWindowArmorW"] = 4,
+    ["Base.85gmBbodyWagonBackWindowArmorW"] = 4,
+    ["Base.87fordB700DoubleDoorArmor"] = 4,
+    ["Base.87fordB700SideArmor"] = 4,
+    ["Base.87fordB700SideArmorPrison"] = 4
+}
+
 -- Applies generic armor protection for all DAMN armor parts present on the vehicle.
 -- Called from DAMN.inVehicleUpdateTask for every damnlib-managed vehicle.
 -- Throttled to run at most once per second to avoid flooding the part-update buffer.
@@ -86,13 +102,16 @@ function DAMN.ArmorProtection.apply(vehicle)
 
     for armorPartId, protectedPartIds in pairs(DAMN.ArmorProtection.map) do
         local armor = vehicle:getPartById(armorPartId)
-        if armor and armor:getInventoryItem() and armor:getCondition() > 0 then
-            local maxDrain = DAMN.ArmorProtection.drainMax[armorPartId] or 2
+        local item = armor and armor:getInventoryItem()
+        if item and armor:getCondition() > 0 then
             -- Only drain this armor part once per tick, even if multiple protected parts needed healing.
             local armorDrained = false
 
             for _, ppId in ipairs(protectedPartIds) do
                 local pp = vehicle:getPartById(ppId)
+                if not pp and fallbackWindowParts[ppId] then
+                    pp = vehicle:getPartById(fallbackWindowParts[ppId])
+                end
                 if pp then
                     local md = pp:getModData()
                     -- Support both the current key and the legacy key for saveCond.
@@ -102,6 +121,8 @@ function DAMN.ArmorProtection.apply(vehicle)
                         DAMN.Armor:setPartCondition(pp, saveCond)
 
                         if not armorDrained then
+                            local maxDrain = windowArmorDrainByItem[item:getFullType()]
+                                or DAMN.ArmorProtection.drainMax[armorPartId] or 2
                             local drain = ZombRandBetween(0, maxDrain)
                             if drain > 0 then
                                 DAMN.Armor:setPartCondition(armor, math.max(0, armor:getCondition() - drain))

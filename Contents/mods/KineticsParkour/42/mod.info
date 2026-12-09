@@ -1,0 +1,11 @@
+name=KJ KINETICS - Parkour
+id=KineticsParkour
+version=1.2.20
+versionMin=42.21
+icon=icon.png
+poster=poster.png
+author=King James
+description=Climb a wall onto the flat top behind it, 1 floor high: run into the wall (or press K / controller A) and the character jumps straight to the edge, grabs it, pulls up and stands one level up. Flat roofs, terraces and open ledges. Ledge-off: on a roof facing an open edge, the same key turns you around, hangs you from the edge and drops you one level to the ground. Edge leap: run off an open edge one or two levels up and land with a roll, no damage. Roof gap jump: run at an edge with another roof at the same level 1 to 3 tiles away and jump across. Window jump: sprint at a window and go through it into a roll, ground level only. Low climb: the climb key next to a waist-high object climbs on top of it. Hood slide: run into the side of a parked vehicle's hood and the character slides across it to the other side. Door barge: run at a closed, unlocked door and the shoulder opens it. Run-triggered moves play inside the run itself, with no stop before or after. Refuses sloped tops, parapets, second storeys, stairs, ceilings over your head, drops of two levels, low endurance and overweight (the door barge ignores weight); says why and logs each check to console.txt. Options > Mods > KINETICS - Parkour. Skill levels option (off by default): the harder moves need Nimble 2 to 4; slides, the door barge and the low climb need none. Every finished move gives Nimble XP: 4.5 at a new spot, 2.5 on the second time there, 0.5 after that (option). Each move has its own Needs and weight-limit option. With ZombieBuddy (optional) every door in the game swings away from whoever opens it, and the plain door tiles are drawn with a modelled leaf (sunken fields, lever handle, hinges, the tile's own sprite as texture; setting doorMesh=game restores the game's flat box); without it the mod is pure Lua and doors keep the game's own swing side and mesh.
+ZBVersionMin=2.3.0
+javaJarFile=media/java/client/KineticsParkour.jar
+javaPkgName=kjkp

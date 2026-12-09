@@ -1,0 +1,117 @@
+module Base
+{
+    /* KJ KINETICS - Parkour door meshes (media/models_X/IsoObject). The Java side (kjkp.DoorSwing) builds the
+       model scripts that use them at runtime, the way the game builds its own door model scripts; these entries
+       load the meshes with their Open/Close clips.
+         kjk_*      the mod's modelled leaf for the plain door tiles (DESENVOLVIMENTO/tools/door_leaf.py, Blender)
+         kjm_*      mirrored-swing copies of the game's door models (DESENVOLVIMENTO/tools/mirror_doors.py)
+         kjm_kjk_*  the modelled leaf with the mirrored swing */
+
+    animationsMesh kjk_door_w_se
+    {
+        meshFile = IsoObject/kjk_door_w_se.glb,
+        keepMeshAnimations = true,
+    }
+
+    animationsMesh kjk_door_n_sw
+    {
+        meshFile = IsoObject/kjk_door_n_sw.glb,
+        keepMeshAnimations = true,
+    }
+
+    animationsMesh kjm_kjk_door_w_se
+    {
+        meshFile = IsoObject/kjm_kjk_door_w_se.glb,
+        keepMeshAnimations = true,
+    }
+
+    animationsMesh kjm_kjk_door_n_sw
+    {
+        meshFile = IsoObject/kjm_kjk_door_n_sw.glb,
+        keepMeshAnimations = true,
+    }
+
+    animationsMesh kjm_door_w_se
+    {
+        meshFile = IsoObject/kjm_door_w_se.glb,
+        keepMeshAnimations = true,
+    }
+
+    animationsMesh kjm_door_n_sw
+    {
+        meshFile = IsoObject/kjm_door_n_sw.glb,
+        keepMeshAnimations = true,
+    }
+
+    animationsMesh kjm_door_pair_left_n
+    {
+        meshFile = IsoObject/kjm_door_pair_left_n.glb,
+        keepMeshAnimations = true,
+    }
+
+    animationsMesh kjm_door_pair_left_w
+    {
+        meshFile = IsoObject/kjm_door_pair_left_w.glb,
+        keepMeshAnimations = true,
+    }
+
+    animationsMesh kjm_door_pair_left_w_open
+    {
+        meshFile = IsoObject/kjm_door_pair_left_w_open.glb,
+        keepMeshAnimations = true,
+    }
+
+    animationsMesh kjm_door_pair_right_n
+    {
+        meshFile = IsoObject/kjm_door_pair_right_n.glb,
+        keepMeshAnimations = true,
+    }
+
+    animationsMesh kjm_door_pair_right_n_open
+    {
+        meshFile = IsoObject/kjm_door_pair_right_n_open.glb,
+        keepMeshAnimations = true,
+    }
+
+    animationsMesh kjm_door_pair_right_w
+    {
+        meshFile = IsoObject/kjm_door_pair_right_w.glb,
+        keepMeshAnimations = true,
+    }
+
+    animationsMesh kjm_fixtures_doors_02_18
+    {
+        meshFile = IsoObject/kjm_fixtures_doors_02_18.glb,
+        keepMeshAnimations = true,
+    }
+
+    animationsMesh kjm_fixtures_doors_02_19
+    {
+        meshFile = IsoObject/kjm_fixtures_doors_02_19.glb,
+        keepMeshAnimations = true,
+    }
+
+    animationsMesh kjm_carpentry_01_48
+    {
+        meshFile = IsoObject/kjm_carpentry_01_48.glb,
+        keepMeshAnimations = true,
+    }
+
+    animationsMesh kjm_carpentry_01_49
+    {
+        meshFile = IsoObject/kjm_carpentry_01_49.glb,
+        keepMeshAnimations = true,
+    }
+
+    animationsMesh kjm_fixtures_bathroom_01_48
+    {
+        meshFile = IsoObject/kjm_fixtures_bathroom_01_48.glb,
+        keepMeshAnimations = true,
+    }
+
+    animationsMesh kjm_fixtures_bathroom_01_49
+    {
+        meshFile = IsoObject/kjm_fixtures_bathroom_01_49.glb,
+        keepMeshAnimations = true,
+    }
+}
