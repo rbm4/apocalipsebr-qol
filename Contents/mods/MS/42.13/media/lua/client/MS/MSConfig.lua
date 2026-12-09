@@ -410,7 +410,9 @@ function MSConfig.createDefaultConfig(playerNum)
         config.indicators[indicatorType] = MSConfig.getDefaultIndicatorConfig(indicatorType)
     end
     
-    return config
+    require "MS/MS_PresetManager"
+    local preset = MS_PresetManager.getBundledPresetByName("Vertical 2 Rows")
+    return MS_PresetManager.mergePreset(config, preset)
 end
 
 -- ---------------------------------------------------------------------------------------- --

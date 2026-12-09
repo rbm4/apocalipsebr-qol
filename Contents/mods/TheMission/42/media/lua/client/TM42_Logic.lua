@@ -5,6 +5,7 @@ require "TM42_RewardDelivery"
 require "TM42_MissionItems"
 require "TM42_MissionCatalog"
 require "TM42_Wallet"
+require "TM42_Market"
 require "TM42_Global"
 
 TM42 = TM42 or {}
@@ -1625,6 +1626,7 @@ end
 
 -- Compra na loja. No MP o servidor valida saldo e entrega; no solo faz tudo aqui.
 function TM42.BuyShopItem(shopItemID)
+    if not TM42.ShopEnabled then return end
     local player = getPlayer()
     if not player then
         return
@@ -1696,6 +1698,7 @@ end
 
 -- Mercado entre jogadores (so em servidor; o servidor valida tudo). Devolve true se o comando saiu.
 local function sendMarketCommand(command, args)
+    if not TM42.isMarketEnabled() then return false end
     local player = getPlayer()
     if not player or not isClient() then
         return false

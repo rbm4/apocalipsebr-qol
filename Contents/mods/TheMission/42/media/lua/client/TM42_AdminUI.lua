@@ -1097,7 +1097,9 @@ function TM42_MissionConfigWindow:createChildren()
         TM42_MissionConfigWindow.onAddMission,
         "primary"
     )
-    self.shopConfigButton = addButton(self, 0, 0, S(150), BUTTON_HEIGHT, upperText(L("Shop_ConfigBtn")), self, TM42_MissionConfigWindow.onShopConfig, "default")
+    if TM42.ShopEnabled then
+        self.shopConfigButton = addButton(self, 0, 0, S(150), BUTTON_HEIGHT, upperText(L("Shop_ConfigBtn")), self, TM42_MissionConfigWindow.onShopConfig, "default")
+    end
     self.walletsButton = addButton(self, 0, 0, S(150), BUTTON_HEIGHT, upperText(L("Wallets_Btn")), self, TM42_MissionConfigWindow.onWalletsConfig, "default")
     self.globalButton = addButton(self, 0, 0, S(150), BUTTON_HEIGHT, upperText(L("Global_Btn")), self, TM42_MissionConfigWindow.onGlobalConfig, "default")
 
@@ -1197,25 +1199,29 @@ function TM42_MissionConfigWindow:applyLayout(force)
     end
 
     -- Rodape: [Adicionar missao]
-    local shopWidth = math.max(S(130), textWidth(UIFont.Small, self.shopConfigButton.title or "") + 28)
+    local shopSpace = 0
+    if self.shopConfigButton then
+        local shopWidth = math.max(S(130), textWidth(UIFont.Small, self.shopConfigButton.title or "") + 28)
+        self.shopConfigButton:setX(width - PAD - shopWidth)
+        self.shopConfigButton:setY(buttonY)
+        self.shopConfigButton:setWidth(shopWidth)
+        self.shopConfigButton:setHeight(BUTTON_HEIGHT)
+        shopSpace = shopWidth + PAD
+    end
     local walletsWidth = math.max(S(150), textWidth(UIFont.Small, self.walletsButton.title or "") + 28)
     local globalWidth = math.max(S(130), textWidth(UIFont.Small, self.globalButton.title or "") + 28)
     self.addMissionButton:setX(PAD)
     self.addMissionButton:setY(buttonY)
-    self.addMissionButton:setWidth(math.max(S(120), width - PAD * 5 - shopWidth - walletsWidth - globalWidth))
+    self.addMissionButton:setWidth(math.max(S(120), width - PAD * 4 - shopSpace - walletsWidth - globalWidth))
     self.addMissionButton:setHeight(BUTTON_HEIGHT)
-    self.globalButton:setX(width - PAD * 3 - shopWidth - walletsWidth - globalWidth)
+    self.globalButton:setX(width - PAD * 2 - shopSpace - walletsWidth - globalWidth)
     self.globalButton:setY(buttonY)
     self.globalButton:setWidth(globalWidth)
     self.globalButton:setHeight(BUTTON_HEIGHT)
-    self.walletsButton:setX(width - PAD * 2 - shopWidth - walletsWidth)
+    self.walletsButton:setX(width - PAD - shopSpace - walletsWidth)
     self.walletsButton:setY(buttonY)
     self.walletsButton:setWidth(walletsWidth)
     self.walletsButton:setHeight(BUTTON_HEIGHT)
-    self.shopConfigButton:setX(width - PAD - shopWidth)
-    self.shopConfigButton:setY(buttonY)
-    self.shopConfigButton:setWidth(shopWidth)
-    self.shopConfigButton:setHeight(BUTTON_HEIGHT)
 end
 
 function TM42_MissionConfigWindow.onShopConfig(target)
@@ -4758,6 +4764,7 @@ function TM42_ShopConfigWindow.onAddItems(target)
 end
 
 function TM42_ShopConfigWindow.onSaveClick(target)
+    if not TM42.ShopEnabled then return end
     local payload = {}
     for _, entry in ipairs(target.items) do
         payload[#payload + 1] = { id = entry.id, type = entry.type, count = entry.count, price = entry.price }
@@ -4839,6 +4846,7 @@ function TM42_ShopConfigWindow:close()
 end
 
 function TM42_ShopConfigWindow.open()
+    if not TM42.ShopEnabled then return end
     if TM42_ShopConfigWindow.instance then
         TM42_ShopConfigWindow.instance:bringToTop()
         return

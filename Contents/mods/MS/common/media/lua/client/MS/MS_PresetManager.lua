@@ -58,7 +58,7 @@ local function _deepCopy(value)
     return copy
 end
 
-local function _deepMerge(target, source)
+function MS_PresetManager.mergePreset(target, source)
     if type(source) ~= "table" then
         return target
     end
@@ -68,7 +68,7 @@ local function _deepMerge(target, source)
             if type(target[key]) ~= "table" then
                 target[key] = {}
             end
-            _deepMerge(target[key], value)
+            MS_PresetManager.mergePreset(target[key], value)
         else
             target[key] = value
         end
@@ -525,7 +525,7 @@ function MS_PresetManager.applyPreset(playerNum, presetConfig)
         baseConfig = _deepCopy(baseConfig)
     end
 
-    _deepMerge(baseConfig, presetConfig)
+    MS_PresetManager.mergePreset(baseConfig, presetConfig)
     MSConfig.saveConfig(baseConfig, playerNum)
     MS_PresetManager.refreshRuntime(playerNum)
     return true

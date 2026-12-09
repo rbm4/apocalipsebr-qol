@@ -5,6 +5,7 @@ TM42 = TM42 or {}
 require "TM42_Ambush"
 
 TM42.Module = "TM42"
+TM42.ShopEnabled = false
 TM42.GlobalHistoryKey = "TM42_MissionHistory"
 TM42.MissionCatalogKey = "TM42_AdminMissionCatalog"
 TM42.KeybindName = "TM42_OpenMissionPanel"

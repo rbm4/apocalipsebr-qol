@@ -135,6 +135,7 @@ option TM42.GlobalMaxActive
     translation = TM42_GlobalMaxActive,
 }
 
+/* Market settings are inactive while TM42.ShopEnabled is false.
 option TM42.MarketEnabled
 {
     type = boolean,
@@ -162,3 +163,4 @@ option TM42.MarketMaxListings
     page = TM42,
     translation = TM42_MarketMaxListings,
 }
+*/

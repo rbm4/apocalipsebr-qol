@@ -1553,6 +1553,10 @@ local function onClientCommand(module, command, player, args)
         return
     end
 
+    if not TM42.ShopEnabled and (command == "BuyShopItem" or command == "AdminSaveShop" or MARKET_COMMANDS[command]) then
+        return
+    end
+
     if not ensureMissionCatalogLoaded() or not ensureMissionSystemReady(false) then
         return
     end

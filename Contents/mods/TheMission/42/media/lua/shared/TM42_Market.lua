@@ -5,6 +5,7 @@
 -- Este modulo so tem constantes e regras puras (cliente e servidor usam as mesmas).
 TM42 = TM42 or {}
 
+require "TM42_Config"
 require "TM42_Wallet"
 
 TM42.MarketKey = "TM42_Market"
@@ -26,6 +27,9 @@ end
 
 -- Mercado ligado? (Sandbox TM42.MarketEnabled, padrao ligado)
 function TM42.isMarketEnabled()
+    if not TM42.ShopEnabled then
+        return false
+    end
     local value = marketSandbox("MarketEnabled")
     if value == nil then
         return true

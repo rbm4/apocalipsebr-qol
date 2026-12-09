@@ -3,6 +3,7 @@
 -- Mantem desenho e interacao ISUI separados das regras centrais em TM42_Config/TM42_Logic.
 require "TM42_Config"
 require "TM42_Wallet"
+require "TM42_Market"
 require "TM42_Joypad"
 require "ISUI/ISScrollingListBox"
 require "ISUI/ISPanel"
@@ -1513,15 +1514,15 @@ function TM42_Window:drawSummary(top)
     local x = PAD + 6
     local labelY = top + 7
     local valueY = labelY + FONT_HGT_SMALL + 1
-    local limitX = self.shopButton and (self.shopButton:getX() - 12)
-        or (self.searchBox and (self.searchBox:getX() - 12) or (self.width - PAD))
+    local balanceAnchor = self.shopButton or self.sendButton or self.searchBox
+    local limitX = balanceAnchor and (balanceAnchor:getX() - 12) or (self.width - PAD)
 
-    -- Moedas: bloco ao lado do botao da loja.
-    if self.shopButton then
+    -- Moedas: bloco ao lado dos controles da faixa de resumo.
+    if balanceAnchor then
         local balanceLabel = upperText(L("Summary_Balance"))
         local balanceValue = TM42.formatCoins(TM42.getWallet(summaryModData))
         local blockWidth = math.max(measureTextWidth(UIFont.Small, balanceLabel), measureTextWidth(UIFont.Medium, balanceValue))
-        local blockRight = self.shopButton:getX() - 14
+        local blockRight = balanceAnchor:getX() - 14
         local blockX = blockRight - blockWidth
         self:drawText(balanceLabel, blockRight - measureTextWidth(UIFont.Small, balanceLabel), labelY, COLORS.textDim.r, COLORS.textDim.g, COLORS.textDim.b, 1, UIFont.Small)
         self:drawText(balanceValue, blockRight - measureTextWidth(UIFont.Medium, balanceValue), valueY, COLORS.accent.r, COLORS.accent.g, COLORS.accent.b, 1, UIFont.Medium)
@@ -1711,7 +1712,9 @@ function TM42_Window:createChildren()
     self.gearButton:instantiate()
     self:addChild(self.gearButton)
 
-    self.shopButton = addButton(self, self.width - 360, self:titleBarHeight() + 10, S(90), FONT_HGT_SMALL + 10, upperText(L("Btn_Shop")), self, TM42_Window.onShopPressed, "primary")
+    if TM42.ShopEnabled then
+        self.shopButton = addButton(self, self.width - 360, self:titleBarHeight() + 10, S(90), FONT_HGT_SMALL + 10, upperText(L("Btn_Shop")), self, TM42_Window.onShopPressed, "primary")
+    end
     self.sendButton = addButton(self, self.width - 260, self:titleBarHeight() + 10, S(90), FONT_HGT_SMALL + 10, upperText(L("Btn_Send")), self, TM42_Window.onSendPressed, "primary")
 
     self.body = ISPanel:new(0, bodyY, self.width, bodyHeight)
@@ -4509,7 +4512,9 @@ function TM42_ShopWindow:createChildren()
     end
     self:addChild(self.searchBox)
 
-    self.marketButton = addButton(self, 0, 0, S(100), FONT_HGT_SMALL + 10, upperText(L("Market_Button")), self, TM42_ShopWindow.onMarketPressed, "primary")
+    if TM42.isMarketEnabled() then
+        self.marketButton = addButton(self, 0, 0, S(100), FONT_HGT_SMALL + 10, upperText(L("Market_Button")), self, TM42_ShopWindow.onMarketPressed, "primary")
+    end
 
     self:applyLayout(true)
     self:refreshItems()
@@ -4797,6 +4802,7 @@ function TM42_ShopWindow:close()
 end
 
 function TM42.openShopUI()
+    if not TM42.ShopEnabled then return end
     if TM42_ShopWindow.instance then
         TM42_ShopWindow.instance:bringToTop()
         return
@@ -6416,6 +6422,7 @@ function TM42_MarketWindow:close()
 end
 
 function TM42.openMarketUI()
+    if not TM42.isMarketEnabled() then return end
     if TM42_MarketWindow.instance then
         TM42_MarketWindow.instance:bringToTop()
         return
