@@ -1,4 +1,5 @@
-if isServer() then return end
+local SHOW_SHOP_BUTTON = false
+if isServer() or not SHOW_SHOP_BUTTON then return end
 
 require "ISUI/ISButton"
 

@@ -144,6 +144,34 @@ local missions = A.chain({
 
 `step_2` will automatically require `step_1`.
 
+## Discovery trails
+
+In the mission editor, create a trail and choose **Discovery** as its type.
+In Lua definitions, give its missions the same `sequenceID` and set
+`trailKind = "discovery"`. Use a stable sequence ID and stable mission IDs.
+
+The trail appears after the first quest in it is discovered. Other quests in
+that trail appear as `???` in its list, and discovery is required before the
+player can accept them. Existing quest prerequisites still apply. The header
+counts discovered trails after **Ready to claim**.
+
+For a mod that loads after `TheMission42`, use the server-side API after its
+own discovery condition succeeds:
+
+```lua
+require "TM42_API"
+
+if isServer() and TM42.API.isCompatible(3) then
+    local ok, changedOrReason = TM42.API.unlockMission(player, "your_quest_id")
+end
+```
+
+The API takes the connected player and a mission ID. It returns
+`true, true` when it unlocks the quest or its trail, `true, false` when both
+were already discovered, or `false, reason` on rejection. TheMission stores
+discovery in its multiplayer player history and sends the updated state to
+that player's quest UI.
+
 ## Reward Pools
 
 Reward pools live in `42/media/lua/shared/TM42_MissionRewards.lua`.

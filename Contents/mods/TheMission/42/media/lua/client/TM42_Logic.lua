@@ -569,15 +569,16 @@ end
 
 -- XP enviado pelo servidor (que ja somou no personagem dele): avisa na tela e confere se chegou aqui.
 function TM42.deliverServerXp(player, args)
-    local amount = TM42.sanitizeXpAmount(args.amount)
-    if not player or amount <= 0 then
+    local amount = tonumber(args.amount)
+    if not player or not amount or amount <= 0 then
         return false
     end
-    if not TM42.reconcileXp(player, args.perk, amount, { target = args.target, delta = args.delta }) then
-        print("TM42: could not reconcile XP perk=" .. tostring(args.perk) .. " amount=" .. tostring(amount))
+    if not TM42.reconcileXp(player, args.perk, tonumber(args.target)) then
+        print("TM42: could not verify XP perk=" .. tostring(args.perk) .. " amount=" .. tostring(amount))
         return false
     end
-    notify(player, "good", "IGUI_TM42_Halo_Xp", tostring(amount), TM42.getPerkDisplayName(args.perk))
+    local displayAmount = math.floor(amount * 100 + 0.5) / 100
+    notify(player, "good", "IGUI_TM42_Halo_Xp", tostring(displayAmount), TM42.getPerkDisplayName(args.perk))
     return true
 end
 
@@ -852,6 +853,7 @@ local function onServerCommand(module, command, args)
         syncState.lastSyncRevision = revision or syncState.lastSyncRevision
         TM42.replaceCompletedHistory(modData, args and args.completed or nil, args and args.resetAt or nil)
         TM42.replaceRefillCooldowns(modData, args and args.cooldowns or nil)
+        modData[TM42.Keys.discoveries] = TM42.copyDiscoveries(args and args.discoveries)
         modData[TM42.Keys.pendingRewardClaims] = type(args and args.pendingClaims) == "table" and args.pendingClaims or {}
         TM42.setWallet(modData, args and args.wallet)
         TM42.applyMissionState(player, modData, args and args.state or nil)
@@ -859,6 +861,20 @@ local function onServerCommand(module, command, args)
         syncClientMissionState(player)
         updatePersistSignature(player, modData)
         ensureTrackerVisible(player, modData)
+        refreshUI()
+        return
+    end
+
+    if command == "WalletRewardPending" then
+        notify(player, "neutral", "IGUI_TM42_Halo_RewardPending")
+        refreshUI()
+        return
+    end
+
+    if command == "FactionMissionReward" then
+        if args and tonumber(args.coins) and tonumber(args.coins) > 0 then
+            notify(player, "good", "IGUI_TM42_Halo_Coins", TM42.formatCoins(args.coins))
+        end
         refreshUI()
         return
     end

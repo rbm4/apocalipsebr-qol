@@ -70,6 +70,8 @@ if isClient() then
     return
 end
 
+local WalletRewards = require "TM42_WalletRewards"
+
 -- Garante que o estado necessario exista antes de continuar o fluxo.
 local function ensureMissionSystemReady(forceRebuild)
     if not TM42 or not TM42.ensureRegistryReady or not TM42.rebuildMissionRegistry then
@@ -149,13 +151,14 @@ local function copyRewardClaims(source)
                     delivered[#rewards] = math.max(0, math.floor(tonumber(claim.delivered and claim.delivered[index]) or 0))
                 end
             end
-            if #rewards > 0 then
+            if #rewards > 0 or claim.payCoins == true then
                 claims[tostring(missionID)] = {
                     rewards = rewards,
                     delivered = delivered,
                     requiredItemsConsumed = claim.requiredItemsConsumed == true,
                     payCoins = claim.payCoins == true,
-                    payXp = claim.payXp == true
+                    payXp = claim.payXp == true,
+                    payment = claim.payment
                 }
             end
         end
@@ -193,6 +196,8 @@ local function normalizeHistoryRecord(entry)
             cooldowns = TM42.copyRefillCooldowns(entry.cooldowns),
             state = copyMissionState(entry.state),
             claims = copyRewardClaims(entry.claims),
+            discoveries = TM42.copyDiscoveries(entry.discoveries),
+            walletRewardRounds = entry.walletRewardRounds,
             wallet = math.max(0, math.floor(tonumber(entry.wallet) or 0)),
             syncRevision = math.max(0, tonumber(entry.syncRevision) or 0),
             name = type(entry.name) == "string" and entry.name ~= "" and string.sub(entry.name, 1, 64) or nil,
@@ -615,6 +620,7 @@ local function applyAuthoritativeHistory(playerModData, historyRecord)
     TM42.replaceCompletedHistory(playerModData, historyRecord.completed, historyRecord.resetAt)
     TM42.replaceRefillCooldowns(playerModData, historyRecord.cooldowns)
     playerModData[TM42.Keys.pendingRewardClaims] = buildPendingClaimMap(historyRecord.claims)
+    playerModData[TM42.Keys.discoveries] = TM42.copyDiscoveries(historyRecord.discoveries)
     TM42.setWallet(playerModData, historyRecord.wallet)
 end
 
@@ -628,8 +634,36 @@ local function sendSyncData(player, historyRecord)
         cooldowns = historyRecord.cooldowns or {},
         state = historyRecord.state or {},
         pendingClaims = buildPendingClaimMap(historyRecord.claims),
+        discoveries = historyRecord.discoveries or {},
         wallet = math.max(0, math.floor(tonumber(historyRecord.wallet) or 0))
     })
+end
+
+-- true, changed (false for a repeated unlock) or false, reason.
+function TM42.API.unlockMission(player, missionID)
+    if not isServer() then return false, "server_only" end
+    if not player or not instanceof(player, "IsoPlayer") then return false, "invalid_player" end
+    local onlineID = player:getOnlineID()
+    if onlineID < 0 or getPlayerByOnlineID(onlineID) ~= player then return false, "invalid_player" end
+    if type(missionID) ~= "string" then return false, "invalid_mission" end
+    if not ensureMissionCatalogLoaded() or not ensureMissionSystemReady(false) then
+        return false, "catalog_unavailable"
+    end
+
+    local mission = TM42.getMissionById(missionID)
+    if not mission or not TM42.isMissionVisibleToPlayer(mission, player) then return false, "mission_not_found" end
+    if not TM42.isDiscoverySequence(mission.sequenceID) then return false, "not_discovery_mission" end
+
+    local _, record = getHistoryRecord(getGlobalHistory(), player)
+    local discoveries = record.discoveries or TM42.copyDiscoveries()
+    if discoveries.missions[mission.id] and discoveries.sequences[mission.sequenceID] then return true, false end
+
+    discoveries.missions[mission.id] = true
+    discoveries.sequences[mission.sequenceID] = true
+    record.discoveries = discoveries
+    TM42.getModData(player)[TM42.Keys.discoveries] = TM42.copyDiscoveries(discoveries)
+    sendSyncData(player, record)
+    return true, true
 end
 
 -- Sincroniza, salva, aplica ou restaura estado entre cliente, servidor e modData.
@@ -1547,6 +1581,77 @@ local globalOnSync = nil
 local handleFactionMissionCommand = nil
 local factionMissionOnSync = nil
 
+local function reportWalletRewardPending(player, key, reason)
+    print("TM42: wallet reward pending key=" .. key .. " reason=" .. tostring(reason))
+    if WalletRewards.isOnline(player) then
+        sendServerCommand(player, TM42.Module, "WalletRewardPending", {})
+    end
+end
+
+local function finishPersonalReward(player, globalHistory, historyKey, historyRecord, mission, paidCoins, giveXp, xpPerk, xpAmount)
+    local playerModData = TM42.getModData(player)
+    restoreAuthoritativeMissionState(player, playerModData, historyRecord)
+    if paidCoins > 0 then
+        local rounds = historyRecord.walletRewardRounds or {}
+        rounds[mission.id] = (rounds[mission.id] or 0) + 1
+        historyRecord.walletRewardRounds = rounds
+    end
+    historyRecord.claims[mission.id] = nil
+    local completedHistory = historyRecord.completed or {}
+
+    if mission.isOneTime then
+        completedHistory[mission.id] = true
+        historyRecord.completed = completedHistory
+        historyRecord.resetAt = historyRecord.resetAt or TM42.getRealWorldTimestamp()
+    end
+
+    if TM42.isRefillMission(mission) then
+        TM42.markMissionCooldown(playerModData, mission)
+        historyRecord.cooldowns = TM42.copyRefillCooldowns(TM42.ensureRefillCooldowns(playerModData))
+    end
+
+    historyRecord.state = removeMissionFromState(historyRecord.state, mission.id)
+    globalHistory[historyKey] = historyRecord
+    TM42.clearMissionStateForMission(playerModData, mission)
+    playerModData[TM42.Keys.pendingRewardClaims] = buildPendingClaimMap(historyRecord.claims)
+    if player.transmitModData then
+        player:transmitModData()
+    end
+
+    local paidXp = 0
+    local paidXpPerk = nil
+    if giveXp then
+        local xpInfo = TM42.applyXpServer(player, xpPerk, xpAmount)
+        if xpInfo and xpInfo.delta and xpInfo.delta > 0 then
+            paidXp = xpInfo.delta
+            paidXpPerk = xpPerk
+            sendServerCommand(player, TM42.Module, "GrantXp", {
+                missionID = mission.id, perk = paidXpPerk, amount = paidXp, target = xpInfo.after
+            })
+        end
+    end
+
+    sendServerCommand(player, TM42.Module, "MissionSuccess", {
+        missionID = mission.id,
+        coins = paidCoins,
+        xp = paidXp,
+        xpPerk = paidXpPerk
+    })
+    sendSyncData(player, historyRecord)
+
+    -- API publica: avisa outros mods (ex.: Faccoes) que a missao foi concluida e paga.
+    if TM42.API and TM42.API.fireMissionCompleted then
+        TM42.API.fireMissionCompleted({
+            player = player,
+            missionID = mission.id,
+            coins = paidCoins,
+            xp = paidXp
+        })
+    end
+
+    print("TM42: player " .. historyKey .. " completed " .. mission.id)
+end
+
 -- Callback: reage ao evento ou acao 'onClientCommand' dentro do fluxo do TheMission.
 local function onClientCommand(module, command, player, args)
     if module ~= TM42.Module or not player then
@@ -1776,6 +1881,11 @@ local function onClientCommand(module, command, player, args)
             return
         end
 
+        if historyRecord.claims[mission.id] then
+            sendMissionRejected(player, historyRecord, mission.id, "reward_delivery_pending")
+            return
+        end
+
         restoreAuthoritativeMissionState(player, playerModData, historyRecord)
         TM42.clearMissionStateForMission(playerModData, mission)
         -- Abandonar missao de trilha libera a escolha de trilha (a trava fica no historico).
@@ -1858,7 +1968,7 @@ local function onClientCommand(module, command, player, args)
         return
     end
 
-    if TM42.isMissionCoolingDown(playerModData, mission) then
+    if not rewardClaim and TM42.isMissionCoolingDown(playerModData, mission) then
         sendMissionRejected(player, historyRecord, mission.id, "cooldown")
         print("TM42: cooldown completion blocked for " .. historyKey .. " on " .. mission.id)
         return
@@ -1866,7 +1976,7 @@ local function onClientCommand(module, command, player, args)
 
     local acceptedAt = TM42.getMissionAcceptedAt(playerModData, mission)
     local acceptedBeforeReset = acceptedAt and historyRecord.resetAt and acceptedAt <= historyRecord.resetAt
-    if not TM42.isMissionUnlocked(playerModData, mission) and not acceptedBeforeReset then
+    if not rewardClaim and not TM42.isMissionUnlocked(playerModData, mission) and not acceptedBeforeReset then
         sendMissionRejected(player, historyRecord, mission.id, "locked")
         print("TM42: locked mission completion blocked for " .. historyKey .. " on " .. mission.id)
         return
@@ -1890,7 +2000,8 @@ local function onClientCommand(module, command, player, args)
     end
 
     local resolvedRewards = rewardClaim and rewardClaim.rewards or TM42.resolveMissionRewards(mission)
-    local coinReward = math.max(0, math.floor(tonumber(mission.coins) or 0))
+    local coinReward = rewardClaim and rewardClaim.payment and rewardClaim.payment.amount
+        or math.max(0, math.floor(tonumber(mission.coins) or 0))
     local xpPerk, xpAmount = TM42.getMissionXp(mission)
     local plan = TM42.getRewardPlan(mission)
     -- O que entregar: tudo que e "sempre" + a escolha do jogador (itens, moedas ou XP).
@@ -1928,19 +2039,19 @@ local function onClientCommand(module, command, player, args)
         return
     end
 
-    if giveItems then
-        if not rewardClaim then
-            rewardClaim = {
-                rewards = resolvedRewards,
-                delivered = {},
-                requiredItemsConsumed = mission.type ~= "gather" or mission.consumeRequiredItems == true,
-                payCoins = giveCoins,
-                payXp = giveXp
-            }
-            historyRecord.claims[mission.id] = rewardClaim
-            globalHistory[historyKey] = historyRecord
-        end
+    if not rewardClaim and (giveItems or giveCoins) then
+        rewardClaim = {
+            rewards = giveItems and resolvedRewards or {},
+            delivered = {},
+            requiredItemsConsumed = mission.type ~= "gather" or mission.consumeRequiredItems == true,
+            payCoins = giveCoins,
+            payXp = giveXp
+        }
+        historyRecord.claims[mission.id] = rewardClaim
+        globalHistory[historyKey] = historyRecord
+    end
 
+    if giveItems then
         local deliveredAll = giveMissionRewards(player, mission, resolvedRewards, rewardClaim)
         globalHistory[historyKey] = historyRecord
         applyAuthoritativeHistory(playerModData, historyRecord)
@@ -1954,68 +2065,29 @@ local function onClientCommand(module, command, player, args)
         end
     end
 
-    -- Moedas e XP so saem depois que os itens foram entregues (uma unica vez).
-    local paidCoins = 0
-    if giveCoins then
-        historyRecord.wallet = math.max(0, math.floor(tonumber(historyRecord.wallet) or 0)) + coinReward
-        paidCoins = coinReward
-        globalHistory[historyKey] = historyRecord
-        applyAuthoritativeHistory(playerModData, historyRecord)
+    if not giveCoins then
+        finishPersonalReward(player, globalHistory, historyKey, historyRecord, mission, 0, giveXp, xpPerk, xpAmount)
+        return
     end
 
-    historyRecord.claims[mission.id] = nil
-
-    if mission.isOneTime then
-        completedHistory[mission.id] = true
-        historyRecord.completed = completedHistory
-        historyRecord.resetAt = historyRecord.resetAt or TM42.getRealWorldTimestamp()
+    local rounds = historyRecord.walletRewardRounds
+    local round = ((rounds and rounds[mission.id]) or 0) + 1
+    local key = WalletRewards.key("personal", mission.id, round)
+    local paymentClaim = rewardClaim
+    WalletRewards.submit(player, paymentClaim, coinReward, key, function(paidCoins)
+        if not WalletRewards.isOnline(player) or player:isDead() then return end
+        local liveKey, liveRecord = getHistoryRecord(globalHistory, player)
+        local currentClaim = liveRecord.claims[mission.id]
+        if currentClaim and currentClaim.payment == paymentClaim.payment then
+            finishPersonalReward(player, globalHistory, liveKey, liveRecord, mission, paidCoins, giveXp, xpPerk, xpAmount)
+        end
+    end, function(reason)
+        reportWalletRewardPending(player, key, reason)
+    end)
+    local currentRecord = globalHistory[historyKey]
+    if currentRecord == historyRecord then
+        sendSyncData(player, historyRecord)
     end
-
-    if TM42.isRefillMission(mission) then
-        TM42.markMissionCooldown(playerModData, mission)
-        historyRecord.cooldowns = TM42.copyRefillCooldowns(TM42.ensureRefillCooldowns(playerModData))
-    end
-
-    historyRecord.state = removeMissionFromState(historyRecord.state, mission.id)
-    globalHistory[historyKey] = historyRecord
-    TM42.clearMissionStateForMission(playerModData, mission)
-    playerModData[TM42.Keys.pendingRewardClaims] = buildPendingClaimMap(historyRecord.claims)
-    if player.transmitModData then
-        player:transmitModData()
-    end
-
-    local paidXp = 0
-    local paidXpPerk = nil
-    if giveXp then
-        paidXp = xpAmount
-        paidXpPerk = xpPerk
-        -- O servidor soma o XP no personagem dele (quem manda no XP) e avisa o cliente, que confere se chegou.
-        local xpInfo = TM42.applyXpServer and TM42.applyXpServer(player, xpPerk, xpAmount) or nil
-        sendServerCommand(player, TM42.Module, "GrantXp", {
-            missionID = mission.id, perk = xpPerk, amount = xpAmount,
-            target = xpInfo and xpInfo.after or nil, delta = xpInfo and xpInfo.delta or nil
-        })
-    end
-
-    sendServerCommand(player, TM42.Module, "MissionSuccess", {
-        missionID = mission.id,
-        coins = paidCoins,
-        xp = paidXp,
-        xpPerk = paidXpPerk
-    })
-    sendSyncData(player, historyRecord)
-
-    -- API publica: avisa outros mods (ex.: Faccoes) que a missao foi concluida e paga.
-    if TM42.API and TM42.API.fireMissionCompleted then
-        TM42.API.fireMissionCompleted({
-            player = player,
-            missionID = mission.id,
-            coins = paidCoins,
-            xp = paidXp
-        })
-    end
-
-    print("TM42: player " .. historyKey .. " completed " .. mission.id)
 end
 
 -- Emboscada (reach + ambushCount): o servidor controla contagem, spawn e extermino.
@@ -2277,15 +2349,15 @@ local function deliverGlobalReward(player, mission)
     end
 
     local globalHistory = getGlobalHistory()
-    local historyKey, record = getHistoryRecord(globalHistory, player)
+    local historyKey = getHistoryRecord(globalHistory, player)
     local entry = mission.participants[historyKey]
     if not entry or entry.claimed == true then
         return false
     end
 
     local rewards = mission.rewards or {}
+    entry.claim = type(entry.claim) == "table" and entry.claim or { delivered = {} }
     if #rewards > 0 then
-        entry.claim = type(entry.claim) == "table" and entry.claim or { delivered = {} }
         local deliveredAll = giveMissionRewards(player, { id = "global:" .. tostring(mission.serial) }, rewards, entry.claim)
         if not deliveredAll then
             print("TM42: global reward pending for " .. tostring(historyKey) .. " (items not fully delivered)")
@@ -2294,17 +2366,25 @@ local function deliverGlobalReward(player, mission)
     end
 
     local coins = math.max(0, math.floor(tonumber(mission.coins) or 0))
-    if coins > 0 and entry.coinsPaid ~= true then
-        record.wallet = math.min(TM42.MAX_WALLET, math.max(0, math.floor(tonumber(record.wallet) or 0)) + coins)
-        entry.coinsPaid = true
-        pushWalletToPlayer(globalHistory, historyKey, record, player)
+    local function finish(paidCoins)
+        entry.claimed = true
+        entry.coinsPaid = paidCoins > 0
+        entry.claim = nil
+        if WalletRewards.isOnline(player) then
+            sendServerCommand(player, TM42.Module, "GlobalReward",
+                { coins = paidCoins, items = #rewards, serial = mission.serial })
+            sendGlobalTo(player, getGlobalStore(), nil)
+        end
+        return true
     end
 
-    entry.claimed = true
-    entry.claim = nil
-    sendServerCommand(player, TM42.Module, "GlobalReward", { coins = coins, items = #rewards, serial = mission.serial })
-    print("TM42: global reward delivered to " .. tostring(historyKey) .. " (global " .. tostring(mission.serial) .. ")")
-    return true
+    if (coins > 0 or entry.claim.payment) and entry.coinsPaid ~= true then
+        local key = WalletRewards.key("global", mission.serial, mission.startedAt)
+        return WalletRewards.submit(player, entry.claim, coins, key, finish, function(reason)
+            reportWalletRewardPending(player, key, reason)
+        end)
+    end
+    return finish(coins)
 end
 
 -- A recompensa NAO e mais entregue sozinha: itens pesados podiam sobrecarregar (e matar) quem
@@ -2617,15 +2697,15 @@ local function deliverFactionReward(player, faction, templateId)
     end
 
     local globalHistory = getGlobalHistory()
-    local historyKey, record = getHistoryRecord(globalHistory, player)
+    local historyKey = getHistoryRecord(globalHistory, player)
     local entry = mission.participants[historyKey]
     if not entry or entry.claimed == true then
         return false
     end
 
     local rewards = mission.rewards or {}
+    entry.claim = type(entry.claim) == "table" and entry.claim or { delivered = {} }
     if #rewards > 0 then
-        entry.claim = type(entry.claim) == "table" and entry.claim or { delivered = {} }
         local deliveredAll = giveMissionRewards(player,
             { id = "faction:" .. tostring(templateId) .. ":" .. tostring(mission.serial) }, rewards, entry.claim)
         if not deliveredAll then
@@ -2635,19 +2715,25 @@ local function deliverFactionReward(player, faction, templateId)
     end
 
     local coins = math.max(0, math.floor(tonumber(mission.coins) or 0))
-    if coins > 0 and entry.coinsPaid ~= true then
-        record.wallet = math.min(TM42.MAX_WALLET, math.max(0, math.floor(tonumber(record.wallet) or 0)) + coins)
-        entry.coinsPaid = true
-        pushWalletToPlayer(globalHistory, historyKey, record, player)
+    local function finish(paidCoins)
+        entry.claimed = true
+        entry.coinsPaid = paidCoins > 0
+        entry.claim = nil
+        if WalletRewards.isOnline(player) then
+            sendServerCommand(player, TM42.Module, "FactionMissionReward",
+                { id = templateId, coins = paidCoins, items = #rewards, factionXp = math.max(0, math.floor(tonumber(mission.factionXp) or 0)) })
+            sendFactionMissionsTo(player)
+        end
+        return true
     end
 
-    entry.claimed = true
-    entry.claim = nil
-    sendServerCommand(player, TM42.Module, "FactionMissionReward",
-        { id = templateId, coins = coins, items = #rewards, factionXp = math.max(0, math.floor(tonumber(mission.factionXp) or 0)) })
-    print("TM42: faction reward delivered to " .. tostring(historyKey) .. " faction=" .. tostring(faction)
-        .. " mission=" .. tostring(templateId))
-    return true
+    if (coins > 0 or entry.claim.payment) and entry.coinsPaid ~= true then
+        local key = WalletRewards.key("faction", templateId, mission.serial, faction, mission.startedAt)
+        return WalletRewards.submit(player, entry.claim, coins, key, finish, function(reason)
+            reportWalletRewardPending(player, key, reason)
+        end)
+    end
+    return finish(coins)
 end
 
 -- Avisa o mod Faccoes (uma unica vez por rodada) que a faccao concluiu a missao.

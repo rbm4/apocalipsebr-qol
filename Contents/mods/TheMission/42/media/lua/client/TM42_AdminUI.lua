@@ -2247,12 +2247,12 @@ end
 -- Tipo (season/profession/story) de uma trilha existente; a trilha manda sobre o que foi salvo.
 local function sequenceKindOf(sequenceID, savedKind)
     if sequenceID ~= nil and sequenceID ~= "" then
+        if TM42.isDiscoverySequence(sequenceID) then return "discovery" end
         if isProfessionTrail(sequenceID) then return "profession" end
         if isStoryTrail(sequenceID) then return "story" end
         if isWeeklyTrail(sequenceID) then return "weekly" end
     end
-    if savedKind == "profession" or savedKind == "story" or savedKind == "weekly" then return savedKind end
-    return "season"
+    return TM42.normalizeTrailKind(savedKind) or "season"
 end
 
 
@@ -2518,6 +2518,7 @@ function TM42_MissionEditorWindow:createChildren()
     self.kindCombo:addOptionWithData(L("Kind_Profession"), "profession")
     self.kindCombo:addOptionWithData(L("Kind_Story"), "story")
     self.kindCombo:addOptionWithData(L("Kind_Weekly"), "weekly")
+    self.kindCombo:addOptionWithData(L("Kind_Discovery"), "discovery")
     self.sequenceHint = initChild(self.body, TM42_AdminHint:new(""))
 
     self.tierLabel = addLabel(self.body, fieldX, 0, L("Field_Tier"), COLORS.text, UIFont.Small)
@@ -3607,7 +3608,8 @@ function TM42_MissionEditorWindow:applySequenceOrder()
         self.kindCombo:setSelectedData(sequenceKindOf(sequenceID, nil))
     end
     -- Missao nova: herda o nivel da ultima da sequencia (ou comeca no nivel 1).
-    if sequenceID ~= "" and not self.originalMission and (self.tierCombo:getSelectedData() or 0) == 0 then
+    if sequenceID ~= "" and self.kindCombo:getSelectedData() ~= "discovery"
+        and not self.originalMission and (self.tierCombo:getSelectedData() or 0) == 0 then
         local last = self:getLastMissionOfSequence(sequenceID)
         self.tierCombo:setSelectedData(last and last.sequenceTier or 1)
     end
@@ -3694,7 +3696,7 @@ function TM42_MissionEditorWindow:buildMissionPayload()
         consumeRequiredItems = self.consumeCombo:getSelectedData() == "consume",
         prerequisiteMissionID = self.prerequisiteCombo:getSelectedData(),
         sequenceID = self:getChosenSequence(),
-        trailKind = (self:getChosenSequence() ~= "" and (self.kindCombo:getSelectedData() == "profession" or self.kindCombo:getSelectedData() == "story" or self.kindCombo:getSelectedData() == "weekly")) and self.kindCombo:getSelectedData() or nil,
+        trailKind = self:getChosenSequence() ~= "" and TM42.normalizeTrailKind(self.kindCombo:getSelectedData()) or nil,
         story = storyText,
         storyImage = self.storyImageEntry:getText(),
         sequenceTier = (self:getChosenSequence() ~= "" and (self.tierCombo:getSelectedData() or 0) > 0) and self.tierCombo:getSelectedData() or nil,

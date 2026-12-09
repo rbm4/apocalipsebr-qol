@@ -414,10 +414,7 @@ function Catalog.sanitizeMission(source, existingMission, generatedId)
         end
         -- Tipo da trilha: "profession" ou temporada (vazio). Se a sequencia ja tem outras missoes,
         -- o tipo delas manda (nao se mistura temporada com profissao na mesma trilha).
-        local kind = nil
-        if source.trailKind == "profession" or source.trailKind == "story" or source.trailKind == "weekly" then
-            kind = source.trailKind
-        end
+        local kind = TM42.normalizeTrailKind(source.trailKind)
         local hasOthers = false
         for _, other in ipairs(TM42.Missions or {}) do
             if other.sequenceID == sequenceID and other.id ~= mission.id then
@@ -426,7 +423,9 @@ function Catalog.sanitizeMission(source, existingMission, generatedId)
             end
         end
         if hasOthers then
-            if TM42.isProfessionSequence(sequenceID) then
+            if TM42.isDiscoverySequence(sequenceID) then
+                kind = "discovery"
+            elseif TM42.isProfessionSequence(sequenceID) then
                 kind = "profession"
             elseif TM42.isStorySequence(sequenceID) then
                 kind = "story"

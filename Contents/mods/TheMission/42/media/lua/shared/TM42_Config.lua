@@ -24,6 +24,7 @@ TM42.Keys = {
     completedResetAt = "TM42_CompletedResetAt",
     refillCooldowns = "TM42_RefillCooldowns",
     pendingRewardClaims = "TM42_PendingRewardClaims",
+    discoveries = "TM42_Discoveries",
     rewardClaims = "TM42_RewardClaims",
     wallet = "TM42_Wallet",
     persistenceRevision = "TM42_PersistenceRevision",
@@ -113,6 +114,7 @@ TM42.ProfessionSequences = TM42.ProfessionSequences or {
 
 -- Trilhas de profissao criadas pelo editor (campo trailKind das missoes), refeito a cada rebuild.
 TM42.DynamicProfessionSequences = TM42.DynamicProfessionSequences or {}
+TM42.DiscoverySequences = TM42.DiscoverySequences or {}
 
 function TM42.isProfessionSequence(sequenceID)
     return TM42.ProfessionSequences[sequenceID] == true
@@ -736,6 +738,7 @@ end
 
 -- Remove ou limpa estado temporario/permanente ligado as missoes.
 local function resetMissionRegistry()
+    TM42.DiscoverySequences = {}
     TM42.Missions = {}
     TM42.MissionsById = {}
     TM42.MissionsByType = {}
@@ -806,6 +809,13 @@ function TM42.isPlayerAtGotoTarget(player, mission)
 end
 
 -- Normaliza ou formata valores para manter dados e texto dentro do padrao esperado.
+function TM42.normalizeTrailKind(kind)
+    if kind == "profession" or kind == "story" or kind == "weekly" or kind == "discovery" then
+        return kind
+    end
+    return nil
+end
+
 local function normalizeMissionDefinition(sourceMission, sourceName)
     if type(sourceMission) ~= "table" then
         return nil
@@ -840,11 +850,7 @@ local function normalizeMissionDefinition(sourceMission, sourceName)
         mission.sequenceID = nil
     end
     -- Tipo da trilha: "profession" = trilha de profissao; vazio = missao de temporada.
-    if mission.sequenceID and (mission.trailKind == "profession" or mission.trailKind == "story" or mission.trailKind == "weekly") then
-        mission.trailKind = mission.trailKind
-    else
-        mission.trailKind = nil
-    end
+    mission.trailKind = mission.sequenceID and TM42.normalizeTrailKind(mission.trailKind) or nil
     -- Historia: anotacao narrativa (texto) e imagem do capitulo (caminho de textura).
     if type(mission.story) ~= "string" then
         mission.story = nil
@@ -1191,6 +1197,8 @@ function TM42.rebuildMissionRegistry(force)
         for _, mission in ipairs(TM42.Missions or {}) do
             if mission.sequenceID and mission.trailKind == "profession" then
                 dynamic[mission.sequenceID] = true
+            elseif mission.sequenceID and mission.trailKind == "discovery" then
+                TM42.DiscoverySequences[mission.sequenceID] = true
             end
         end
         TM42.DynamicProfessionSequences = dynamic
@@ -1325,12 +1333,37 @@ function TM42.getMissionsBySequence(sequenceID, player)
     return result
 end
 
--- Lista de sequencias existentes: { id, name, count }, pela ordem da primeira missao.
-function TM42.getSequences(player)
+function TM42.isDiscoverySequence(sequenceID)
+    return sequenceID ~= nil and TM42.DiscoverySequences[sequenceID] == true
+end
+
+function TM42.copyDiscoveries(source)
+    source = type(source) == "table" and source or {}
+    local discoveries = { missions = {}, sequences = {} }
+    for key, target in pairs(discoveries) do
+        for id, value in pairs(type(source[key]) == "table" and source[key] or {}) do
+            if type(id) == "string" and value == true then target[id] = true end
+        end
+    end
+    return discoveries
+end
+
+function TM42.getMissionDiscoveryState(modData, mission)
+    if not TM42.isDiscoverySequence(mission.sequenceID) then return "open" end
+    local discoveries = modData and modData[TM42.Keys.discoveries]
+    if not discoveries or not discoveries.sequences or not discoveries.sequences[mission.sequenceID] then
+        return "hidden"
+    end
+    return discoveries.missions and discoveries.missions[mission.id] and "open" or "unknown"
+end
+
+-- Without player modData this also serves the admin editor's full catalog.
+function TM42.getSequences(player, modData)
     local order, byId = {}, {}
     for _, mission in ipairs(TM42.Missions or {}) do
         local sequenceID = mission.sequenceID
-        if sequenceID and (player == nil or TM42.isMissionVisibleToPlayer(mission, player)) then
+        if sequenceID and (player == nil or TM42.isMissionVisibleToPlayer(mission, player))
+            and (modData == nil or TM42.getMissionDiscoveryState(modData, mission) ~= "hidden") then
             local entry = byId[sequenceID]
             if not entry then
                 entry = { id = sequenceID, name = TM42.getSequenceDisplayName(sequenceID), count = 0, first = mission.sortOrder }
@@ -2212,7 +2245,7 @@ end
 
 -- Verifica uma condicao e devolve true/false para controlar a regra da missao.
 function TM42.isMissionUnlocked(modData, mission)
-    if not mission then
+    if not mission or TM42.getMissionDiscoveryState(modData, mission) ~= "open" then
         return false
     end
 

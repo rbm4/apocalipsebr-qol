@@ -43,6 +43,7 @@ local function getModTitleBarHeight(window, vanillaHeight)
     return math.max(vanillaHeight or 0, FONT_HGT_MEDIUM + 12)
 end
 local PAD = 8
+local SHOW_COIN_CONTROLS = false
 -- Escala pelo tamanho de fonte escolhido no jogo: com fonte maior, o tamanho
 -- minimo cresce junto para nenhum texto/coluna quebrar.
 local UI_SCALE = math.max(1, FONT_HGT_SMALL / 16)
@@ -413,7 +414,7 @@ local UI_TEXT = {
     Choice_Items = { "Receber itens", "Take items" },
     Choice_Coins = { "Receber %1 moedas", "Take %1 coins" },
     Choice_Items_Label = { "Itens: %1", "Items: %1" },
-    Choice_Coins_Label = { "Moedas: %1 (guardadas no saldo do The Mission)", "Coins: %1 (kept in your The Mission balance)" },
+    Choice_Coins_Label = { "Moedas: %1", "Coins: %1" },
     Reward_And = { "E", "AND" },
     Choice_Xp = { "Receber %1 XP", "Take %1 XP" },
     Choice_Items_Short = { "Itens", "Items" },
@@ -1504,11 +1505,11 @@ function TM42_Window:drawSummary(top)
     drawHLine(self, 1, top + height - 1, self.width - 2, 1)
 
     local stats = self.stats or {}
-    local _, summaryModData = getLocalMission()
     local items = {
         { label = L("Summary_Active"), value = tostring(stats.active or 0) .. " / " .. tostring(stats.max or 0), color = COLORS.textMain },
         { label = L("Summary_Done"), value = tostring(stats.done or 0), color = COLORS.textMain },
-        { label = L("Summary_Ready"), value = tostring(stats.ready or 0), color = (stats.ready or 0) > 0 and COLORS.success or COLORS.textDim }
+        { label = L("Summary_Ready"), value = tostring(stats.ready or 0), color = (stats.ready or 0) > 0 and COLORS.success or COLORS.textDim },
+        { label = L("Summary_Discovered"), value = tostring(stats.discovered or 0), color = COLORS.textMain }
     }
 
     local x = PAD + 6
@@ -1518,7 +1519,8 @@ function TM42_Window:drawSummary(top)
     local limitX = balanceAnchor and (balanceAnchor:getX() - 12) or (self.width - PAD)
 
     -- Moedas: bloco ao lado dos controles da faixa de resumo.
-    if balanceAnchor then
+    if SHOW_COIN_CONTROLS and balanceAnchor then
+        local _, summaryModData = getLocalMission()
         local balanceLabel = upperText(L("Summary_Balance"))
         local balanceValue = TM42.formatCoins(TM42.getWallet(summaryModData))
         local blockWidth = math.max(measureTextWidth(UIFont.Small, balanceLabel), measureTextWidth(UIFont.Medium, balanceValue))
@@ -1715,7 +1717,9 @@ function TM42_Window:createChildren()
     if TM42.ShopEnabled then
         self.shopButton = addButton(self, self.width - 360, self:titleBarHeight() + 10, S(90), FONT_HGT_SMALL + 10, upperText(L("Btn_Shop")), self, TM42_Window.onShopPressed, "primary")
     end
-    self.sendButton = addButton(self, self.width - 260, self:titleBarHeight() + 10, S(90), FONT_HGT_SMALL + 10, upperText(L("Btn_Send")), self, TM42_Window.onSendPressed, "primary")
+    if SHOW_COIN_CONTROLS then
+        self.sendButton = addButton(self, self.width - 260, self:titleBarHeight() + 10, S(90), FONT_HGT_SMALL + 10, upperText(L("Btn_Send")), self, TM42_Window.onSendPressed, "primary")
+    end
 
     self.body = ISPanel:new(0, bodyY, self.width, bodyHeight)
     self.body:noBackground()
@@ -1874,7 +1878,8 @@ local function getAllVisibleMissions(player, modData)
         for _, mission in ipairs(TM42.getVisibleMissionsByType(category.id, player) or {}) do
             -- Capitulos de historia ainda nao liberados nao aparecem na lista geral.
             local hiddenStory = TM42.getStoryChapterState and TM42.getStoryChapterState(modData, mission, player) ~= "open"
-            if mission and mission.id and not seen[mission.id] and not hiddenStory then
+            if mission and mission.id and not seen[mission.id] and not hiddenStory
+                and TM42.getMissionDiscoveryState(modData, mission) == "open" then
                 seen[mission.id] = true
                 missions[#missions + 1] = mission
             end
@@ -1992,14 +1997,16 @@ function TM42_Window:populateCategoryList()
         }
     end
 
-    local season, weekly, professions = {}, {}, {}
-    for _, sequence in ipairs(TM42.getSequences and TM42.getSequences(player) or {}) do
+    local season, weekly, professions, discovered = {}, {}, {}, {}
+    for _, sequence in ipairs(TM42.getSequences(player, modData or {})) do
         local row = {
             id = "seq:" .. sequence.id,
             name = sequence.name,
             count = sequence.count
         }
-        if TM42.isProfessionSequence and TM42.isProfessionSequence(sequence.id) then
+        if TM42.isDiscoverySequence(sequence.id) then
+            discovered[#discovered + 1] = row
+        elseif TM42.isProfessionSequence and TM42.isProfessionSequence(sequence.id) then
             -- Trilha de profissao mostra o progresso (feitas/total).
             local done = 0
             if modData then
@@ -2111,6 +2118,12 @@ function TM42_Window:populateCategoryList()
         professions[1].band = { id = "professions", label = L("Band_Professions"), sub = L("Group_ProfessionsSub"), color = COLORS.accent, gap = true }
         for _, row in ipairs(professions) do rows[#rows + 1] = row end
     end
+
+    if #discovered > 0 then
+        discovered[1].band = { id = "discovery", label = L("Summary_Discovered"), color = BAND_TEAL, gap = true }
+        for _, row in ipairs(discovered) do rows[#rows + 1] = row end
+    end
+    if self.stats then self.stats.discovered = #discovered end
 
     -- Cada linha pertence ao grupo da ultima faixa (band) vista. Grupo minimizado: so a faixa
     -- aparece (a primeira linha vira "linha oculta", de altura zero, que carrega a faixa).
@@ -2231,16 +2244,15 @@ function TM42_Window:populateMissionList(modData, preferredMissionID)
     elseif categoryId then
         for index, mission in ipairs(self:getMissionsForCategory(categoryId, modData, player)) do
             local storyState = TM42.getStoryChapterState and TM42.getStoryChapterState(modData, mission, player) or "open"
-            if storyState == "next" then
-                -- Proximo capitulo: so um cartao "???", sem nome, texto nem recompensa (nao entra na busca).
+            local discovery = TM42.getMissionDiscoveryState(modData, mission)
+            local placeholder = discovery == "unknown" and categoryId == "seq:" .. mission.sequenceID
+            if placeholder or (discovery == "open" and storyState == "next") then
                 if query == "" then
-                    local entry = buildMissionEntry(mission, modData, player)
-                    entry.order = index
-                    entry.storyHidden = true
-                    entry.locked = true
-                    entries[#entries + 1] = entry
+                    entries[#entries + 1] = {
+                        mission = mission, order = index, storyHidden = true, locked = true, undiscovered = placeholder
+                    }
                 end
-            elseif storyState == "open" and matchesSearch(mission, query) then
+            elseif discovery == "open" and storyState == "open" and matchesSearch(mission, query) then
                 local entry = buildMissionEntry(mission, modData, player)
                 entry.order = index
                 entries[#entries + 1] = entry
@@ -2616,7 +2628,7 @@ function TM42_Window:drawMissionItem(list, y, item, alt)
     local subtitle = entry.global and (globalKillOnly and L("Global_Objective", TM42.formatCoins(entry.global.target)) or L("Global_ObjectiveMixed")) or TM42.getMissionTargetText(mission)
     local subtitleColor = COLORS.textMuted
     if entry.storyHidden then
-        subtitle = L("Story_Hidden_Sub")
+        subtitle = entry.undiscovered and "" or L("Story_Hidden_Sub")
     elseif entry.locked then
         local prerequisiteTitle = getPrerequisiteTitle(mission)
         if entry.blockingTier then
@@ -3027,7 +3039,8 @@ function TM42_DetailPanel:drawContent(x, y)
         drawGlyph(self, x, y + 1, lockSize, { letter = "?" }, 1, UIFont.Medium)
         local lockY = drawWrapped(self, UIFont.Medium, L("Story_Hidden_Title"), x + lockSize + 10, y, width - lockSize - 10, nil, COLORS.textDim, FONT_HGT_MEDIUM + 1)
         y = math.max(y + lockSize, lockY) + 14
-        return drawWrapped(self, UIFont.Small, L("Story_Hidden_Body"), x, y, width, nil, COLORS.textBody, FONT_HGT_SMALL + 3)
+        local description = L(entry.undiscovered and "Discovery_Hidden_Body" or "Story_Hidden_Body")
+        return drawWrapped(self, UIFont.Small, description, x, y, width, nil, COLORS.textBody, FONT_HGT_SMALL + 3)
     end
 
     -- Imagem do capitulo (quando a missao tem uma e o arquivo existe), logo abaixo do titulo.

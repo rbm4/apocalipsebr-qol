@@ -17,6 +17,7 @@
 -- Historico:
 --   1 - getBalance, canAfford, debit, credit, onMissionCompleted.
 --   2 - getPlayerFactionName, onFactionMissionCompleted (missoes coletivas de faccao).
+--   3 - unlockMission para descobrir uma missao e a trilha dela no servidor.
 TM42 = TM42 or {}
 
 require "TM42_Config"
@@ -25,7 +26,7 @@ require "TM42_Wallet"
 TM42.API = TM42.API or {}
 local API = TM42.API
 
-API.VERSION = 2
+API.VERSION = 3
 
 -- Devolve o numero da versao da API (inteiro).
 function API.getVersion()
@@ -87,6 +88,10 @@ function API.debit(player, amount, reason)
 end
 
 function API.credit(player, amount, reason)
+    return false, "server_only"
+end
+
+function API.unlockMission(player, missionID)
     return false, "server_only"
 end
 

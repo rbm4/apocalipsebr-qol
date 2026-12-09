@@ -274,16 +274,6 @@ local function readPerkXp(player, perk)
     return tonumber(value)
 end
 
--- Confere, depois de alguns quadros, se o XP realmente subiu. A chamada global addXp pode "funcionar"
--- sem erro e mesmo assim nao somar nada (ex.: versao do jogo que mudou a funcao): nesse caso o XP
--- e aplicado direto no personagem, para a missao nunca pagar "XP fantasma".
-local xpChecks = {}
-local xpCheckRegistered = false
--- Espera em tempo real (4 s) antes de conferir: em servidor o XP volta por rede e pode demorar; conferir
--- cedo demais somaria o XP duas vezes. Sem relogio, cai para 400 quadros.
-local XP_CHECK_TICKS = 400
-local XP_CHECK_DELAY_MS = 4000
-
 local function xpClockMs()
     if getTimestampMs then
         local ok, value = pcall(getTimestampMs)
@@ -294,87 +284,19 @@ local function xpClockMs()
     return nil
 end
 
-local function runXpChecks()
-    local keep = {}
-    local clock = xpClockMs()
-    for _, check in ipairs(xpChecks) do
-        check.ticks = check.ticks - 1
-        local waiting
-        if clock and check.dueMs then
-            waiting = clock < check.dueMs
-        else
-            waiting = check.ticks > 0
-        end
-        if waiting then
-            keep[#keep + 1] = check
-        else
-            local after = readPerkXp(check.player, check.perk)
-            if after ~= nil and after <= check.before + 0.0001 then
-                local ok = pcall(function()
-                    check.player:getXp():AddXP(check.perk, check.amount)
-                end)
-                local final = readPerkXp(check.player, check.perk)
-                print("TM42: addXp did not raise XP for " .. tostring(check.perkId) .. "; direct AddXP applied="
-                    .. tostring(ok) .. " before=" .. tostring(check.before) .. " after=" .. tostring(final))
-            end
-        end
-    end
-    xpChecks = keep
-    if #xpChecks == 0 and xpCheckRegistered and Events and Events.OnTick and Events.OnTick.Remove then
-        Events.OnTick.Remove(runXpChecks)
-        xpCheckRegistered = false
-    end
-end
-
-local function queueXpCheck(player, perk, perkId, amount, before)
-    if not (Events and Events.OnTick and Events.OnTick.Add) then
-        return
-    end
-    local clock = xpClockMs()
-    xpChecks[#xpChecks + 1] = {
-        player = player, perk = perk, perkId = perkId, amount = amount, before = before,
-        ticks = XP_CHECK_TICKS, dueMs = clock and (clock + XP_CHECK_DELAY_MS) or nil
-    }
-    if not xpCheckRegistered then
-        Events.OnTick.Add(runXpChecks)
-        xpCheckRegistered = true
-    end
-end
-
--- Entrega o XP ao personagem local. Devolve true quando a chamada foi feita.
+-- Recompensas de missao usam XP fixo. O overload de dois argumentos aplica
+-- multiplicadores e exige um jogador local, o que exclui o servidor dedicado.
 function TM42.applyXp(player, perkId, amount)
     amount = TM42.sanitizeXpAmount(amount)
     local perk = TM42.findPerk(perkId)
     if not player or not perk or amount <= 0 then
         return false
     end
-    local before = readPerkXp(player, perk)
-    local called = false
-    if addXp then
-        called = pcall(function()
-            addXp(player, perk, amount)
-        end)
-    end
-    if not called then
-        -- addXp ausente ou deu erro: soma direto no personagem.
-        called = pcall(function()
-            player:getXp():AddXP(perk, amount)
-        end)
-        return called
-    end
-    if before ~= nil then
-        queueXpCheck(player, perk, perkId, amount, before)
-    end
-    return true
+    return pcall(function()
+        player:getXp():AddXP(perk, amount, true)
+    end)
 end
 
--- ---------------------------------------------------------------------------
--- XP em multijogador: o SERVIDOR soma o XP no personagem dele (quem manda no XP) e o CLIENTE confere
--- se o valor chegou; so aplica no personagem local se faltar. Assim o XP fica nos dois lados e nunca
--- e somado duas vezes nem "retirado" depois.
--- ---------------------------------------------------------------------------
-
--- Servidor: soma o XP direto no personagem. Devolve { before, after, delta } (valores nil se nao der para ler).
 function TM42.applyXpServer(player, perkId, amount)
     amount = TM42.sanitizeXpAmount(amount)
     local perk = TM42.findPerk(perkId)
@@ -382,17 +304,23 @@ function TM42.applyXpServer(player, perkId, amount)
         return nil
     end
     local before = readPerkXp(player, perk)
-    local ok = pcall(function()
-        player:getXp():AddXP(perk, amount)
+    local ok, err = pcall(function()
+        player:getXp():AddXP(perk, amount, false, false, true)
     end)
-    local after = readPerkXp(player, perk)
-    if (not ok or (before ~= nil and after ~= nil and after <= before + 0.0001)) and addXp then
-        pcall(function()
-            addXp(player, perk, amount)
-        end)
-        after = readPerkXp(player, perk)
+    if not ok then
+        print("TM42: could not award server XP perk=" .. tostring(perkId) .. " error=" .. tostring(err))
+        return nil
     end
+    local after = readPerkXp(player, perk)
     local delta = (before ~= nil and after ~= nil) and (after - before) or nil
+    if delta and delta > 0 and addXp then
+        -- Build 42's server addXp also refreshes the engine's XP checker.
+        -- A zero grant refreshes its baseline without adding more XP.
+        local refreshed, refreshError = pcall(addXp, player, perk, 0)
+        if not refreshed then
+            print("TM42: could not refresh server XP baseline: " .. tostring(refreshError))
+        end
+    end
     print("TM42: server XP perk=" .. tostring(perkId) .. " amount=" .. tostring(amount) .. " before=" .. tostring(before)
         .. " after=" .. tostring(after) .. " delta=" .. tostring(delta))
     return { before = before, after = after, delta = delta }
@@ -400,92 +328,44 @@ end
 
 local xpSyncJobs = {}
 local xpSyncRegistered = false
-local XP_SYNC_FIRST_MS = 3000
-local XP_SYNC_SECOND_MS = 12000
-local XP_SYNC_TICKS_FIRST = 300
-local XP_SYNC_TICKS_SECOND = 900
+local XP_SYNC_DELAY_MS = 3000
+local XP_SYNC_TICKS = 300
 
 local function runXpSyncJobs()
     local keep = {}
     local clock = xpClockMs()
     for _, job in ipairs(xpSyncJobs) do
         job.ticks = job.ticks - 1
-        local waiting
-        if clock and job.dueMs then
-            waiting = clock < job.dueMs
+        local now = readPerkXp(job.player, job.perk)
+        local synced = now ~= nil and now >= job.target - 0.0001
+        local expired = clock and job.dueMs and clock >= job.dueMs
+            or (not clock or not job.dueMs) and job.ticks <= 0
+        if synced or expired then
+            print("TM42: client XP perk=" .. tostring(job.perkId) .. " synced=" .. tostring(synced)
+                .. " now=" .. tostring(now) .. " target=" .. tostring(job.target))
         else
-            waiting = job.ticks > 0
-        end
-        if waiting then
             keep[#keep + 1] = job
-        else
-            local now = readPerkXp(job.player, job.perk)
-            if job.stage == 1 then
-                local synced = job.syncedAtArrival
-                if not synced and now ~= nil and job.base ~= nil then
-                    local gained = now - job.base
-                    if job.delta ~= nil and job.delta > 0 then
-                        synced = gained >= job.delta * 0.9
-                    else
-                        synced = gained > 0.0001
-                    end
-                end
-                local applied = false
-                if not synced and now ~= nil then
-                    -- O servidor nao repassou o XP ao cliente: aplica no personagem local (uma unica vez).
-                    applied = pcall(function()
-                        job.player:getXp():AddXP(job.perk, job.amount)
-                    end)
-                end
-                local after = readPerkXp(job.player, job.perk)
-                print("TM42: client XP perk=" .. tostring(job.perkId) .. " synced=" .. tostring(synced == true)
-                    .. " appliedLocally=" .. tostring(applied) .. " base=" .. tostring(job.base)
-                    .. " now=" .. tostring(now) .. " after=" .. tostring(after) .. " target=" .. tostring(job.target))
-                -- Segunda conferencia: avisa no log se o valor voltou para tras (ajuda a achar quem desfaz o XP).
-                job.stage = 2
-                job.expected = after
-                job.ticks = XP_SYNC_TICKS_SECOND
-                job.dueMs = clock and (clock + XP_SYNC_SECOND_MS - XP_SYNC_FIRST_MS) or nil
-                keep[#keep + 1] = job
-            else
-                if now ~= nil and job.expected ~= nil and now < job.expected - 0.5 then
-                    print("TM42: WARNING client XP went back perk=" .. tostring(job.perkId)
-                        .. " expected>=" .. tostring(job.expected) .. " now=" .. tostring(now))
-                end
-            end
         end
     end
     xpSyncJobs = keep
-    if #xpSyncJobs == 0 and xpSyncRegistered and Events and Events.OnTick and Events.OnTick.Remove then
+    if #xpSyncJobs == 0 and xpSyncRegistered then
         Events.OnTick.Remove(runXpSyncJobs)
         xpSyncRegistered = false
     end
 end
 
--- Cliente: confere (depois de alguns segundos) se o XP enviado pelo servidor chegou ao personagem local.
--- info = { target = XP total no servidor depois da soma, delta = quanto o servidor somou } (pode ser nil).
-function TM42.reconcileXp(player, perkId, amount, info)
-    amount = TM42.sanitizeXpAmount(amount)
+-- O cliente aguarda a sincronizacao nativa de XP e apenas registra o resultado.
+function TM42.reconcileXp(player, perkId, target)
     local perk = TM42.findPerk(perkId)
-    if not player or not perk or amount <= 0 then
+    if not player or not perk or type(target) ~= "number" then
         return false
-    end
-    info = type(info) == "table" and info or {}
-    local base = readPerkXp(player, perk)
-    local target = tonumber(info.target)
-    local delta = tonumber(info.delta)
-    if base == nil then
-        -- Nao da para ler o XP: cai para o jeito antigo (aplica direto).
-        return TM42.applyXp(player, perkId, amount)
     end
     local clock = xpClockMs()
     xpSyncJobs[#xpSyncJobs + 1] = {
-        player = player, perk = perk, perkId = perkId, amount = amount,
-        base = base, target = target, delta = delta,
-        syncedAtArrival = target ~= nil and base >= target - 0.5,
-        stage = 1, ticks = XP_SYNC_TICKS_FIRST, dueMs = clock and (clock + XP_SYNC_FIRST_MS) or nil
+        player = player, perk = perk, perkId = perkId, target = target,
+        ticks = XP_SYNC_TICKS, dueMs = clock and clock + XP_SYNC_DELAY_MS or nil
     }
-    if not xpSyncRegistered and Events and Events.OnTick and Events.OnTick.Add then
+    if not xpSyncRegistered then
         Events.OnTick.Add(runXpSyncJobs)
         xpSyncRegistered = true
     end
