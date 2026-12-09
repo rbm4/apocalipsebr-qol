@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<clothingItem>
+	<m_GUID>560a4435-e634-4e40-85e9-6104ece6b056</m_GUID>
+	<m_MaleModel>skinned\clothes\bigskirt_m</m_MaleModel>
+	<m_FemaleModel>skinned\clothes\bigskirt_f</m_FemaleModel>
+	<m_Static>false</m_Static>
+	<m_AllowRandomHue>false</m_AllowRandomHue>
+	<m_AllowRandomTint>true</m_AllowRandomTint>
+	<m_AttachBone></m_AttachBone>
+	<textureChoices>clothes\dress_textures\skirtknees</textureChoices>
+</clothingItem>

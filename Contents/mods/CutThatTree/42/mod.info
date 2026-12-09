@@ -1,0 +1,7 @@
+name=Cut That Tree!
+id=CutThatTree
+description=Adds an interactive timing minigame for chopping trees.
+modversion=1.0
+versionMin=42.17
+poster=poster.png
+icon=icon.png

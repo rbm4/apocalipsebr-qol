@@ -1,0 +1,30 @@
+module Cos
+{
+
+   imports
+	{
+	Base 
+	}
+
+ 
+ item nezuko
+    {
+        DisplayCategory = Clothing,
+        ItemType = base:clothing,
+        Icon = nezuko,
+        BodyLocation = base:shoes,
+        ClothingItem = nezuko,
+        BloodLocation = Trousers;Jumper;Hands;Shoes,
+        NeckProtectionModifier = 0,
+        StompPower = 1,
+        CanHaveHoles = false,
+        RunSpeedModifier = 1,
+        CombatSpeedModifier = 1,
+        ScratchDefense = 0,
+        BiteDefense = 0,
+        Insulation = 0.55,
+        WindResistance = 0.5,
+        WorldStaticModel = 2dbox,
+    }
+	
+}

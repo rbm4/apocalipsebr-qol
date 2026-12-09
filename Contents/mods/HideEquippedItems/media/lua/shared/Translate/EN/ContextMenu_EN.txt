@@ -1,0 +1,5 @@
+ContextMenu_EN = {
+    ContextMenu_SWHEData_Equipped = "Equipped Items",
+    ContextMenu_SWHEData_Hide = "Hide",
+    ContextMenu_SWHEData_Show = "Show",
+}

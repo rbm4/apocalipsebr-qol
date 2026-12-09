@@ -1,0 +1,81 @@
+module Base
+{
+    item Shirt_Lumberjack_TINT
+    {
+        DisplayCategory = Clothing,
+        ItemType = base:clothing,
+        Icon = ShirtLumberjackGrey,
+        BloodLocation = ShirtLongSleeves,
+        BodyLocation = base:sweater,
+        ClothingItem = Shirt_Lumberjack_TINT,
+        FabricType = Cotton,
+        Insulation = 0.65,
+        ScratchDefense = 5,
+        WindResistance = 0.5,
+        WorldStaticModel = Shirt_Ground,
+        Tags = base:canbedyed;base:ripclothingcotton,
+        Researchablerecipes = SewShirt;SewShirtSleeveless,
+    }
+	item Shirt_Lumberjack_Green
+    {
+        DisplayCategory = Clothing,
+        ItemType = base:clothing,
+        Icon = ShirtLumberjackGreen,
+        BloodLocation = ShirtLongSleeves,
+        BodyLocation = base:sweater,
+        ClothingItem = Shirt_Lumberjack_Green,
+        FabricType = Cotton,
+        Insulation = 0.65,
+        ScratchDefense = 5,
+        WindResistance = 0.5,
+        WorldStaticModel = Shirt_Ground,
+        Tags = base:ripclothingcotton,
+        Researchablerecipes = SewShirt;SewShirtSleeveless,
+    }
+	item Shirt_Lumberjack
+    {
+        DisplayCategory = Clothing,
+        ItemType = base:clothing,
+        IconsForTexture = ShirtLumberjackBlue;ShirtLumberjackGreen;ShirtLumberjackGrey;ShirtLumberjackRed;ShirtLumberjackYellow,
+        BloodLocation = ShirtLongSleeves,
+        BodyLocation = base:sweater,
+        ClothingItem = Shirt_Lumberjack,
+        FabricType = Cotton,
+        Insulation = 0.65,
+        ScratchDefense = 5,
+        WindResistance = 0.5,
+        WorldStaticModel = Shirt_Ground,
+        Tags = base:ripclothingcotton,
+        Researchablerecipes = SewShirt;SewShirtSleeveless,
+    }
+	item Shirt_HawaiianTINT
+    {
+        DisplayCategory = Clothing,
+        ItemType = base:clothing,
+        Icon = ShirtHawaiianWhite,
+        BloodLocation = Shirt,
+        BodyLocation = base:sweater,
+        ClothingItem = Shirt_HawaiianTINT,
+        FabricType = Cotton,
+        Insulation = 0.1,
+        WindResistance = 0.05,
+        WorldStaticModel = TShirt_Ground,
+        Tags = base:canbedyed;base:ripclothingcotton,
+        Researchablerecipes = SewShirt;SewShirtSleeveless,
+    }
+	item Shirt_HawaiianRed
+    {
+        DisplayCategory = Clothing,
+        ItemType = base:clothing,
+        Icon = ShirtHawaiianRed,
+        BloodLocation = Shirt,
+        BodyLocation = base:sweater,
+        ClothingItem = Shirt_HawaiianRed,
+        FabricType = Cotton,
+        Insulation = 0.1,
+        WindResistance = 0.05,
+        WorldStaticModel = TShirt_Ground,
+        Tags = base:ripclothingcotton,
+        Researchablerecipes = SewShirt;SewShirtSleeveless,
+    }
+}

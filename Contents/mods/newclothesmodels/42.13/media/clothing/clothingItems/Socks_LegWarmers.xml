@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<clothingItem>
+	<m_MaleModel>skinned\clothes\biggaiters_m</m_MaleModel>
+	<m_FemaleModel>skinned\clothes\biggaiters_f</m_FemaleModel>
+	<m_GUID>aaf3194d-6e6f-454f-a690-cbca734165bc</m_GUID>
+	<m_Static>false</m_Static>
+	<m_AllowRandomTint>true</m_AllowRandomTint>
+	<m_AttachBone></m_AttachBone>
+	<textureChoices>clothes\shoes_socks_textres\m_legwarmers_white</textureChoices>
+	<textureChoices>alt_legwarmers</textureChoices>
+</clothingItem>

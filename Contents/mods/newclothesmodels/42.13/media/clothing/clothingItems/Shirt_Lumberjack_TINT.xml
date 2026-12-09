@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<clothingItem>
+	<m_MaleModel>skinned\clothes\bigbuttonedshirt_m</m_MaleModel>
+	<m_FemaleModel>skinned\clothes\bigbuttonedshirt_f</m_FemaleModel>
+	<m_GUID>e218e455-e5d3-42a8-b59f-911145acd4a3</m_GUID>
+	<m_Static>false</m_Static>
+	<m_AllowRandomTint>true</m_AllowRandomTint>
+	<m_AttachBone></m_AttachBone>
+	<m_Masks>3</m_Masks>
+	<m_Masks>5</m_Masks>
+	<m_Masks>13</m_Masks>
+	<m_Masks>14</m_Masks>
+	<textureChoices>clothes\shirt_tshirt_textures\shirt_lumberjackgrey</textureChoices>
+</clothingItem>

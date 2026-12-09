@@ -1,0 +1,8 @@
+module Base
+{
+    model 2dbox
+    {
+        mesh = WorldItems/Clothing/3dbox,
+        scale = 1
+    }
+}

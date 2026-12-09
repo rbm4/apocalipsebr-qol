@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<clothingItem>
+	<m_MaleModel>skinned\clothes\bigshirt_m</m_MaleModel>
+	<m_FemaleModel>skinned\clothes\bigshirt_F</m_FemaleModel>
+	<m_GUID>54914735-8632-4dfb-9b59-dea559bdddfc</m_GUID>
+	<m_Static>false</m_Static>
+	<m_AllowRandomHue>false</m_AllowRandomHue>
+	<m_AllowRandomTint>false</m_AllowRandomTint>
+	<m_AttachBone></m_AttachBone>
+	<m_DecalGroup>TShirtPunk</m_DecalGroup>
+	<textureChoices>clothes\shirt_tshirt_textures\tshirt_black</textureChoices>
+	<textureChoices>clothes\shirt_tshirt_textures\tshirt_white</textureChoices>
+</clothingItem>

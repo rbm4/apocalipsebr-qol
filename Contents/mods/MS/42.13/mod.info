@@ -1,0 +1,9 @@
+name=ModernStatus
+id=ModernStatus
+poster=poster.png
+icon=icon1.png
+author=Rocco, Afyrmo
+modversion=2.4.2
+versionMin=42.13.0
+require=\NeatUI_Framework
+description=Customizable status HUD with switchable styles, quick actions, and support for many player stats. <LINE><LINE> B42.13+ Variant. <LINE> Legacy variant will be shown here if you downgrade PZ to B42.0.2-B42.12.x.

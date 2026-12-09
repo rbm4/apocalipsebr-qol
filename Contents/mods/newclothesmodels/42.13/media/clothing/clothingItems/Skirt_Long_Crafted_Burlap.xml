@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<clothingItem>
+	<m_GUID>3c29730d-85cd-4014-a545-0761c800596c</m_GUID>
+	<m_MaleModel>skinned\clothes\bigskirt_m</m_MaleModel>
+	<m_FemaleModel>skinned\clothes\bigskirt_f</m_FemaleModel>
+	<m_Static>false</m_Static>
+	<m_AllowRandomHue>false</m_AllowRandomHue>
+	<m_AllowRandomTint>false</m_AllowRandomTint>
+	<m_AttachBone></m_AttachBone>
+	<textureChoices>clothes\dress_textures\skirt_long_crafted_burlap</textureChoices>
+</clothingItem>

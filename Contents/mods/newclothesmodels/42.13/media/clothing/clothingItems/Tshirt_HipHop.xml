@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<clothingItem>
+	<m_MaleModel>skinned\clothes\bigshirt_m</m_MaleModel>
+	<m_FemaleModel>skinned\clothes\bigshirt_f</m_FemaleModel>
+	<m_GUID>cee1cfd4-8409-4ea0-8cd8-c826812a7161</m_GUID>
+	<m_Static>false</m_Static>
+	<m_AttachBone></m_AttachBone>
+	<m_DecalGroup>TShirtHipHop</m_DecalGroup>
+	<textureChoices>clothes\shirt_tshirt_textures\tshirt_black</textureChoices>
+	<textureChoices>clothes\shirt_tshirt_textures\tshirt_white</textureChoices>
+</clothingItem>

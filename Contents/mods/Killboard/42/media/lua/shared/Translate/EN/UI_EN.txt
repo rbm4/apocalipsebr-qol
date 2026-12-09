@@ -1,0 +1,18 @@
+UI_EU = {
+	UI_Killboard_btn_clear = "CLEAR",
+	UI_Killboard_Filter_ALL = "KILLS",
+	UI_Killboard_Filter_PVE = "PVE",
+	UI_Killboard_Filter_PVP = "PVP",
+	UI_Killboard_Filter_TIME = "LIFETIME",
+	UI_Killboard_Filter_KILLS_TIME = "KILLS / TIME",
+	UI_Killboard_Filter_PVE_TIME = "PVE / TIME",
+	UI_Killboard_Filter_DEATHS = "DEATHS",
+	UI_Killboard_Filter_KD = "K/D",
+	UI_Killboard_Filter_REC = "RECORD",
+	UI_Killboard_Filter_FACTION = "FACTIONS",
+	UI_Killboard_ToggleWindow = "Open / Close Killboard",
+	UI_Killboard_TimeFormat = "Lifetime format",
+	UI_Killboard_TimeFormat_Cmpt = "2 mo. 16 d.",
+	UI_Killboard_TimeFormat_Cmpt2 = "2 mo  16 d",
+	UI_Killboard_TimeFormat_Days = "76 days"
+}

@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<clothingItem>
+	<m_GUID>b527cc9d-eb1c-488f-b4b9-d46ad0e4cf99</m_GUID>
+	<m_MaleModel>skinned\clothes\biggaiters_m</m_MaleModel>
+	<m_FemaleModel>skinned\clothes\biggaiters_f</m_FemaleModel>
+	<m_AltMaleModel></m_AltMaleModel>
+	<m_AltFemaleModel></m_AltFemaleModel>
+	<m_Static>false</m_Static>
+	<m_AllowRandomHue>false</m_AllowRandomHue>
+	<m_AllowRandomTint>false</m_AllowRandomTint>
+	<m_AttachBone></m_AttachBone>
+	<textureChoices>clothes\shoes_socks_textres\gaiter_left</textureChoices>
+	<m_SpawnWith>ef04af6c-b862-4630-a2b1-4b03e975b1ce</m_SpawnWith>
+</clothingItem>

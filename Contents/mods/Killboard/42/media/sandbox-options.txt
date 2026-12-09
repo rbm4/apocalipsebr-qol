@@ -1,0 +1,81 @@
+VERSION = 1,
+
+option AsKillboardTable.PlayersPerPage = {
+	type = integer, default = 30, min = 3, max = 100,
+	page = RateTable, translation = AsKillboard_MaxPlayerPerPage,
+}
+
+option AsKillboardTable.ExtraDatabaseSlots = {
+	type = integer, default = 10, min = 0, max = 100,
+	page = RateTable, translation = AsKillboard_ExtraDatabaseSlots,
+}
+
+option AsKillboardTable.MinKillsPVE = {
+	type = integer, default = 1, min = 0, max = 10000,
+	page = RateTable, translation = AsKillboard_MinKillsPVE,
+}
+
+option AsKillboardTable.MinKillsPVP = {
+	type = integer, default = 1, min = 0, max = 100,
+	page = RateTable, translation = AsKillboard_MinKillsPVP,
+}
+
+option AsKillboardTable.MinHoursSurvived = {
+	type = double, default = 0, min = 0, max = 8640,
+	page = RateTable, translation = AsKillboard_MinHoursSurvived,
+}
+
+option AsKillboardTable.MinDeaths = {
+	type = integer, default = 1, min = 1, max = 1000,
+	page = RateTable, translation = AsKillboard_MinDeaths,
+}
+
+option AsKillboardTable.PlayerTickRate = {
+	type = enum, default = 1, numValues = 2,
+	page = RateTable, translation = AsKillboard_Player_Tick_Rate,
+}
+
+option AsKillboardTable.ServerTickRate = {
+	type = enum, default = 1, numValues = 3,
+	page = RateTable, translation = AsKillboard_Server_Tick_Rate,
+}
+
+option AsKillboardTable.DeadDeleteInGmHours = {
+	type = integer, default = 24, min = -1, max = 8640,
+	page = RateTable, translation = AsKillboard_DeadDeleteInGmHours,
+}
+
+option AsKillboardTable.EnablePvPTracking = {
+	type = boolean, default = true,
+	page = RateTable, translation = AsKillboard_EnablePvPTracking,
+}
+
+option AsKillboardTable.ShowPVP = {
+	type = boolean, default = true,
+	page = RateTable, translation = AsKillboard_ShowPVP,
+}
+
+option AsKillboardTable.ShowTimeSurvived = {
+	type = boolean, default = true,
+	page = RateTable, translation = AsKillboard_ShowTimeSurvived,
+}
+
+option AsKillboardTable.ShowDeaths = {
+	type = boolean, default = true,
+	page = RateTable, translation = AsKillboard_ShowDeaths,
+}
+
+option AsKillboardTable.ShowKD = {
+	type = boolean, default = true,
+	page = RateTable, translation = AsKillboard_ShowKD,
+}
+
+option AsKillboardTable.ShowRecord = {
+	type = boolean, default = true,
+	page = RateTable, translation = AsKillboard_ShowRecord,
+}
+
+option AsKillboardTable.ShowFactions = {
+	type = boolean, default = true,
+	page = RateTable, translation = AsKillboard_ShowFactions,
+}
