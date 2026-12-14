@@ -5,6 +5,12 @@ export, player-position report, skill/XP export or online-player heartbeat.
 
 `../server/ZKC_ServerHandler.lua` receives server `OnZombieDead`, verifies a real
 connected player attacker and buffers counts for the trusted character life.
+The default score is 1, plus 3 for a sprinter and 1 for every 2 armor hits
+recorded by Regions on the server zombie. Nemesis has a flat score of 51.
+Armor uses the consumed hit counter, capped by the zombie's armor capacity.
+Silent Hill monsters add 2 points, and Pyramid Head adds another 10. They use the
+same sprinter and consumed armor bonuses. ZKC checks these optional mods at death
+and also works with the pack alone.
 `../shared/ZKC_Config.lua` sets a 30-second wall-clock flush/retry interval and a
 512-entry bound. Only nonempty batches are published; new kills remain separate
 from a frozen batch awaiting acknowledgement.

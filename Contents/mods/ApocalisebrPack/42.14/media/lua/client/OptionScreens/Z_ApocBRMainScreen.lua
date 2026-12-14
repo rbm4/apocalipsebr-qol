@@ -61,10 +61,10 @@ local SERVER_THEMES = {
 ApocBRMainMenu.servers = ApocBRMainMenu.servers or {
     { id = "apoc-1", name = "UI_ApocBR_Server_One", descriptionKey = "UI_ApocBR_Server_One_Description",
         ip = "apocalipse.cloud", port = "16261", proxyPort = 16261 },
-    { id = "apoc-2", name = "UI_ApocBR_Server_Two", descriptionKey = "UI_ApocBR_Server_Two_Description",
-        ip = "server2.apocalipse.cloud", port = "16261", proxyPort = 16265 },
-    { id = "apoc-extraction", name = "UI_ApocBR_Server_Three", descriptionKey = "UI_ApocBR_Server_Extraction_Description",
-        ip = "extracao.apocalipse.cloud", port = "16263", proxyPort = 16263 },
+    -- { id = "apoc-2", name = "UI_ApocBR_Server_Two", descriptionKey = "UI_ApocBR_Server_Two_Description",
+    --     ip = "server2.apocalipse.cloud", port = "16261", proxyPort = 16265 },
+    -- { id = "apoc-extraction", name = "UI_ApocBR_Server_Three", descriptionKey = "UI_ApocBR_Server_Extraction_Description",
+    --     ip = "extracao.apocalipse.cloud", port = "16263", proxyPort = 16263 },
 }
 
 function ApocBRMainMenu.registerServers(servers)
@@ -907,23 +907,10 @@ local function measureMenu(screen, width, height)
         contentBottom = math.min(contentBottom, control:getY())
     end
 
-    local warningWidth = math.min(width - gap * 2, 1200)
-    local warningTextWidth = warningWidth - 32
-    local warningTitle, warningText = {}, {}
-    if not screen.apocBRLocalServer then
-        warningTitle = wrapText(getText("UI_ApocBR_Server_SwitchWarning_Title"), UIFont.Medium, warningTextWidth)
-        warningText = wrapText(getText("UI_ApocBR_Server_SwitchWarning_Text"), UIFont.Small, warningTextWidth)
-    end
-    local warningTitleLineHeight = textManager:getFontHeight(UIFont.Medium)
-    local warningTextLineHeight = textManager:getFontHeight(UIFont.Small)
-    local warningHeight = #warningTitle > 0
-        and 26 + #warningTitle * warningTitleLineHeight + #warningText * warningTextLineHeight or 0
     local cards = screen.apocBRCards
-    local hasCards = #cards > 0
-    local warningGap = hasCards and warningHeight > 0 and math.min(16, gap) or 0
-    local cardBottom = contentBottom - gap - warningGap - warningHeight
-    -- Keep a usable card viewport when large fonts take up more warning space.
-    local minimumCardHeight = hasCards and math.max(132, warningTitleLineHeight + warningTextLineHeight + 44) or 0
+    local cardBottom = contentBottom - gap
+    local minimumCardHeight = #cards > 0 and math.max(132,
+        textManager:getFontHeight(UIFont.Medium) + textManager:getFontHeight(UIFont.Small) + 44) or 0
     local controls = screen.apocBRControls
     local dashboard = screen.apocBRDashboard
     local controlsHeight, maxLogoWidth = 0, width
@@ -943,11 +930,10 @@ local function measureMenu(screen, width, height)
     local logoWidth = logo:getWidth() * scale
     local logoHeight = logo:getHeight() * scale
     local cardTop = gap * 2 + math.max(logoHeight, controlsHeight)
-    local availableCardHeight = math.max(1, math.floor(cardBottom - cardTop))
-    local cardHeight, cardY = 0, math.floor((cardTop + cardBottom) / 2)
-    if hasCards then
+    if #cards > 0 then
+        local availableCardHeight = math.max(1, math.floor(cardBottom - cardTop))
         local cardWidth = math.floor((width - gap * (#cards + 1)) / #cards)
-        if screen.apocBRLocalServer then cardWidth = math.min(cardWidth, 540) end
+        if #cards == 1 then cardWidth = math.min(cardWidth, 540) end
         local startX = math.floor((width - cardWidth * #cards - gap * (#cards - 1)) / 2)
         local requiredHeight = 0
         for _, card in ipairs(cards) do
@@ -961,8 +947,8 @@ local function measureMenu(screen, width, height)
                 requiredHeight = math.max(requiredHeight, card.contentLayout.requiredHeight)
             end
         end
-        cardHeight = math.min(availableCardHeight, math.max(475, requiredHeight))
-        cardY = math.floor(cardTop + (availableCardHeight - cardHeight) / 2)
+        local cardHeight = math.min(availableCardHeight, math.max(475, requiredHeight))
+        local cardY = math.floor(cardTop + (availableCardHeight - cardHeight) / 2)
         for index, card in ipairs(cards) do
             card:setX(startX + (index - 1) * (cardWidth + gap))
             card:setY(cardY)
@@ -975,16 +961,13 @@ local function measureMenu(screen, width, height)
     return {
         width = width, height = height, logoY = gap, logoWidth = logoWidth, logoHeight = logoHeight,
         footerY = footerY, footerWidth = footerWidth, footerHeight = footerHeight,
-        warningY = cardY + cardHeight + warningGap, warningWidth = warningWidth, warningHeight = warningHeight,
-        warningTitle = warningTitle, warningTitleLineHeight = warningTitleLineHeight,
-        warningText = warningText, warningTextLineHeight = warningTextLineHeight,
     }
 end
 
 local function updateLoginPresentation(screen, layout)
     local attempt = screen.apocBRLogin
     local menuVisible = screen.bottomPanel:isVisible()
-    if not menuVisible and not (attempt and attempt.nativeVisible and not attempt.nativePrompt) then return 0 end
+    if not menuVisible and not (attempt and attempt.nativeVisible and not attempt.nativePrompt) then return end
 
     local blend = screen.apocBRLoginBlend or 0
     local step = math.min(50, math.max(0, UIManager.getMillisSinceLastRender())) / LOGIN_TRANSITION_MS
@@ -1019,7 +1002,6 @@ local function updateLoginPresentation(screen, layout)
             updateJoypadFocus(joypadData)
         end
     end
-    return cardOpacity
 end
 
 local function layoutMenu(screen)
@@ -1049,15 +1031,7 @@ local function layoutMenu(screen)
             layout.logoWidth, layout.logoHeight, 1, 1, 1, 1)
     end
 
-    local cardOpacity = updateLoginPresentation(screen, layout)
-    if cardOpacity == 0 or layout.warningHeight == 0 then return end
-    local warningX = (width - layout.warningWidth) / 2
-    screen:drawRect(warningX, layout.warningY, layout.warningWidth, layout.warningHeight, 0.88 * cardOpacity, 0.04, 0.045, 0.06)
-    screen:drawRectBorder(warningX, layout.warningY, layout.warningWidth, layout.warningHeight, 0.9 * cardOpacity, 1, 0.66, 0.28)
-    local y = drawLines(screen, layout.warningTitle, width / 2, layout.warningY + 10,
-        UIFont.Medium, layout.warningTitleLineHeight, 1, 0.72, 0.36, cardOpacity, true)
-    drawLines(screen, layout.warningText, width / 2, y + 6,
-        UIFont.Small, layout.warningTextLineHeight, 0.92, 0.92, 0.92, cardOpacity, true)
+    updateLoginPresentation(screen, layout)
 end
 
 Events.OnMainMenuEnter.Add(function()

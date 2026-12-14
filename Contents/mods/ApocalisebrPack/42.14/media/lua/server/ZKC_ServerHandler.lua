@@ -5,10 +5,13 @@ require "ApocBR/BackendMessages"
 
 ZKC_ServerHandler = ZKC_ServerHandler or {}
 local Service = ZKC_ServerHandler
+local MAX_COUNT = 2147483647
+local SPEED_SPRINTER = 1 -- IsoZombie.SPEED_SPRINTER
 local entries, unresolved = {}, {}
 local entryCount, unresolvedCount = 0, 0
 local nextCheck = 0
 local lastWarning = -30000
+local silentHillName
 
 local function warn(reason)
     local now = getTimestampMs()
@@ -30,6 +33,38 @@ local function contextFor(player)
     return nil
 end
 
+local function killValue(zombie)
+    local flags = zombie:getModData()
+    if flags.ApocNemesisBoss == true then
+        return 1 + ZKC_Config.nemesisBonus
+    end
+
+    local value = 1
+    if zombie:getSpeedType() == SPEED_SPRINTER then
+        value = value + ZKC_Config.sprinterBonus
+    end
+
+    if silentHillName == nil then
+        local ok, outfits = pcall(require, "SHM_MonsterOutfits")
+        silentHillName = ok and type(outfits) == "table" and type(outfits.name) == "function" and outfits.name or false
+    end
+    local monster = silentHillName and silentHillName(zombie)
+    if monster then
+        value = value + ZKC_Config.silentHillBonus
+        if monster == "PyramidHead" then
+            value = value + ZKC_Config.pyramidHeadBonus
+        end
+    end
+
+    -- Regions mirrors consumed armor hits onto the server zombie.
+    local hits = flags.Apocalipse_TSY_ToughnessHitCounter
+    local maxHits = flags.Apocalipse_TSY_ToughnessMaxHits
+    if type(hits) == "number" and hits > 0 and type(maxHits) == "number" and maxHits > 0 then
+        value = value + math.floor(math.min(hits, maxHits, MAX_COUNT) / ZKC_Config.armorHitsPerPoint)
+    end
+    return value
+end
+
 local function add(context, count)
     local key = context.session .. ":" .. context.characterId
     local entry = entries[key]
@@ -43,7 +78,7 @@ local function add(context, count)
         entries[key] = entry
         entryCount = entryCount + 1
     end
-    if entry.pending > 2147483647 - count then
+    if entry.pending > MAX_COUNT - count then
         warn("pending kill count limit reached; excess kills dropped")
         return
     end
@@ -126,21 +161,25 @@ local function onZombieDead(zombie)
     if not ZKC_Config.enabled or not zombie then return end
     local player = zombie:getAttackedBy()
     if not player or not instanceof(player, "IsoPlayer") or not connected(player) then return end
+    local value = killValue(zombie)
+    local pending = unresolved[player] or 0
+    if pending > MAX_COUNT - value then
+        warn("unbound kill count limit reached; excess kills dropped")
+        value = 0
+    end
     local context = contextFor(player)
     if context then
-        local count = (unresolved[player] or 0) + 1
         if unresolved[player] then unresolved[player] = nil; unresolvedCount = unresolvedCount - 1 end
-        add(context, count)
+        add(context, pending + value)
     else
         if not unresolved[player] then
             if entryCount + unresolvedCount >= ZKC_Config.maxEntries then
                 warn("capacity reached; unbound kills dropped")
                 return
             end
-            unresolved[player] = 0
             unresolvedCount = unresolvedCount + 1
         end
-        if unresolved[player] < 2147483647 then unresolved[player] = unresolved[player] + 1 end
+        unresolved[player] = pending + value
     end
 end
 
