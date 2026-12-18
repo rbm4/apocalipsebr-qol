@@ -1,6 +1,0 @@
-name=The Mission B42
-id=TheMission42
-description=Missoes persistentes, recompensas diretas e interface redimensionavel para Build 42.
-poster=poster.png
-versionMin=42.22.2
-require=ApocalipseBR-Wallet

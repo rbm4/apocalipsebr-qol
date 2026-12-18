@@ -1,7 +1,7 @@
 function SpawnPoints()
 	return {
 		unemployed = {
-			{ posX = 4675, posY = 8608, posZ = 0 }
+			{ posX = 13245, posY = 1341, posZ = 1 }
 		}
 	}
 end

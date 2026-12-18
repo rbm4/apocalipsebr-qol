@@ -7,6 +7,15 @@ if type(api) ~= "table" or type(api.status) ~= "function" then
     return
 end
 
+-- The pack may be active indirectly as a dependency or pre-warmup mod.
+-- Only the launcher's explicit profile selection controls this presentation.
+if api.status().customMenuEnabled == false then
+    return
+end
+
+require "OptionScreens/ApocBRProxyLease"
+local proxyLease = ApocBRProxyLease
+
 local function supportsProxy()
     if not api.requestProxyStatus or not api.requestProxyActivation
             or not api.pollProxy or not api.releaseProxyQuery then
@@ -789,22 +798,25 @@ local function createMenuControls(screen)
     controls:setHeight(checkbox:getBottom() + padding)
 
     local titleHeight = textManager:getFontHeight(UIFont.Large)
-    local dashboardWidth = math.max(320, textManager:MeasureStringX(UIFont.Large, dashboardTitle) + padding * 2,
+    local infoHeight = textManager:getFontHeight(UIFont.Small) * 2 + gap * 2
+    local dashboardWidth = math.max(420, textManager:MeasureStringX(UIFont.Large, dashboardTitle) + padding * 2,
         textManager:MeasureStringX(UIFont.Small, backLabel) + padding * 2 + 20)
-    local dashboard = ISPanel:new(0, 0, dashboardWidth, padding * 2 + titleHeight + gap + buttonHeight)
+    local dashboard = ISPanel:new(0, 0, dashboardWidth, padding * 2 + titleHeight + gap + infoHeight + buttonHeight)
     dashboard:initialise()
     dashboard.backgroundColor = controls.backgroundColor
     dashboard.prerender = function(self)
         ISPanel.prerender(self)
         self:drawTextCentre(dashboardTitle, self.width / 2, padding, 1, 1, 1, 1, UIFont.Large)
+        proxyLease.drawDashboard(self, padding, padding + titleHeight + gap)
     end
 
     local open = ISButton:new(padding, padding, controlWidth, buttonHeight, dashboardTitle, screen, function(target)
         target.bottomPanel:setVisible(false)
         dashboard:setVisible(true)
+        proxyLease.openDashboard()
     end)
     open:initialise()
-    local back = ISButton:new(padding, padding + titleHeight + gap, dashboardWidth - padding * 2, buttonHeight,
+    local back = ISButton:new(padding, padding + titleHeight + gap + infoHeight, dashboardWidth - padding * 2, buttonHeight,
         backLabel, screen, function(target) target.bottomPanel:setVisible(true) end)
     back:initialise()
     controls:addChild(open)
